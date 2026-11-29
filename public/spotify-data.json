@@ -1,6 +1,50 @@
 {
-  "lastUpdated": "2026-11-28T14:43:19.237Z",
+  "lastUpdated": "2026-11-29T04:31:44.205Z",
   "tracks": [
+    {
+      "id": "2Gmyw5Vg2X5YW2lM3OC7nD",
+      "name": "春を告げる",
+      "artist": "yama",
+      "album": "春を告げる",
+      "albumArt": "https://i.scdn.co/image/ab67616d0000b273b8785210c437d5a58506827b",
+      "playedAt": "2026-11-29T03:34:00.413Z",
+      "spotifyUrl": "https://open.spotify.com/track/2Gmyw5Vg2X5YW2lM3OC7nD",
+      "duration": 196497,
+      "previewUrl": ""
+    },
+    {
+      "id": "43CMcyGeImlZjy1oN0NVNG",
+      "name": "モエチャッカファイア",
+      "artist": "issey",
+      "album": "モエチャッカファイア",
+      "albumArt": "https://i.scdn.co/image/ab67616d0000b2732c3840e66768368e20042fe6",
+      "playedAt": "2026-11-29T03:30:43.413Z",
+      "spotifyUrl": "https://open.spotify.com/track/43CMcyGeImlZjy1oN0NVNG",
+      "duration": 155981,
+      "previewUrl": ""
+    },
+    {
+      "id": "4tjRvHjQu2fK8uEgXtjiTN",
+      "name": "グリズリーに襲われたら♡",
+      "artist": "kamiyado",
+      "album": "グリズリーに襲われたら♡",
+      "albumArt": "https://i.scdn.co/image/ab67616d0000b2733c52f5cc890d9a4e61cee252",
+      "playedAt": "2026-11-29T03:18:25.787Z",
+      "spotifyUrl": "https://open.spotify.com/track/4tjRvHjQu2fK8uEgXtjiTN",
+      "duration": 246936,
+      "previewUrl": ""
+    },
+    {
+      "id": "6BfvXZeFMQan4nSKT6tiRI",
+      "name": "I Love NYC",
+      "artist": "Andrew W.K.",
+      "album": "I Get Wet",
+      "albumArt": "https://i.scdn.co/image/ab67616d0000b273e4d5b8415d3861bba6572673",
+      "playedAt": "2026-11-29T00:08:15.702Z",
+      "spotifyUrl": "https://open.spotify.com/track/6BfvXZeFMQan4nSKT6tiRI",
+      "duration": 191200,
+      "previewUrl": ""
+    },
     {
       "id": "0PH3OkM1QnIyb44VhFVbca",
       "name": "BATTLE WITHOUT HONOR OR HUMANITY",
@@ -285,50 +329,6 @@
       "playedAt": "2026-11-27T09:05:16.537Z",
       "spotifyUrl": "https://open.spotify.com/track/6G8ghzF62TP7CkD1YBsIUT",
       "duration": 114871,
-      "previewUrl": ""
-    },
-    {
-      "id": "2XbryOVSaPXhpre0Yj4MUv",
-      "name": "Squid Sisters (The Fresh Remix)",
-      "artist": "MandoPony",
-      "album": "Songs for Gamers, Vol. 1",
-      "albumArt": "https://i.scdn.co/image/ab67616d0000b273860b382cdec10b0565373a4c",
-      "playedAt": "2026-11-27T09:03:21.240Z",
-      "spotifyUrl": "https://open.spotify.com/track/2XbryOVSaPXhpre0Yj4MUv",
-      "duration": 195375,
-      "previewUrl": ""
-    },
-    {
-      "id": "3qazo1nDoHIWHg8KHVmujW",
-      "name": "Song Of Storms",
-      "artist": "The Marcus Hedges Trend Orchestra",
-      "album": "Zelda: Link's Ocarina Orchestrated",
-      "albumArt": "https://i.scdn.co/image/ab67616d0000b273aa940b57213e789d913f8546",
-      "playedAt": "2026-11-27T09:00:05.353Z",
-      "spotifyUrl": "https://open.spotify.com/track/3qazo1nDoHIWHg8KHVmujW",
-      "duration": 82940,
-      "previewUrl": ""
-    },
-    {
-      "id": "2XNaPTYDeQcTqAaWoHKMEp",
-      "name": "Analyse",
-      "artist": "Thom Yorke",
-      "album": "The Eraser",
-      "albumArt": "https://i.scdn.co/image/ab67616d0000b273691b5e122dee32f6dcb7894b",
-      "playedAt": "2026-11-27T08:58:41.956Z",
-      "spotifyUrl": "https://open.spotify.com/track/2XNaPTYDeQcTqAaWoHKMEp",
-      "duration": 242786,
-      "previewUrl": ""
-    },
-    {
-      "id": "638PHAOYgcooFRkjjDBadh",
-      "name": "Pokémon Center Jazz",
-      "artist": "The Deku Trio, GameChops, Unplugged",
-      "album": "Pokémon Center Jazz",
-      "albumArt": "https://i.scdn.co/image/ab67616d0000b273daa28eae6acb923891cc1f83",
-      "playedAt": "2026-11-27T08:54:38.674Z",
-      "spotifyUrl": "https://open.spotify.com/track/638PHAOYgcooFRkjjDBadh",
-      "duration": 198620,
       "previewUrl": ""
     }
   ],
