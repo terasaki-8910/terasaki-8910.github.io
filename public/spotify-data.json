@@ -1,6 +1,138 @@
 {
-  "lastUpdated": "2026-11-29T14:43:36.032Z",
+  "lastUpdated": "2026-11-30T17:43:45.009Z",
   "tracks": [
+    {
+      "id": "7ejV5C1FCdNRRpasay9auU",
+      "name": "ロスト・デリュージョン",
+      "artist": "フロクロ",
+      "album": "ロスト・デリュージョン",
+      "albumArt": "https://i.scdn.co/image/ab67616d0000b2736ec6aae46f3246ee168c4769",
+      "playedAt": "2026-11-30T13:52:47.206Z",
+      "spotifyUrl": "https://open.spotify.com/track/7ejV5C1FCdNRRpasay9auU",
+      "duration": 186624,
+      "previewUrl": ""
+    },
+    {
+      "id": "43CMcyGeImlZjy1oN0NVNG",
+      "name": "モエチャッカファイア",
+      "artist": "issey",
+      "album": "モエチャッカファイア",
+      "albumArt": "https://i.scdn.co/image/ab67616d0000b2732c3840e66768368e20042fe6",
+      "playedAt": "2026-11-30T13:49:40.108Z",
+      "spotifyUrl": "https://open.spotify.com/track/43CMcyGeImlZjy1oN0NVNG",
+      "duration": 155981,
+      "previewUrl": ""
+    },
+    {
+      "id": "57d3ORRrQ1kj1HuHjtZOrW",
+      "name": "CAN-VERSE",
+      "artist": "花譜, ORESAMA",
+      "album": "CAN-VERSE",
+      "albumArt": "https://i.scdn.co/image/ab67616d0000b273d04b6503c2f1ef902211cbfb",
+      "playedAt": "2026-11-30T13:47:03.608Z",
+      "spotifyUrl": "https://open.spotify.com/track/57d3ORRrQ1kj1HuHjtZOrW",
+      "duration": 227509,
+      "previewUrl": ""
+    },
+    {
+      "id": "1AKIi40li4kyJHQKOuF3Qz",
+      "name": "POSTERITY",
+      "artist": "Ludwig Göransson",
+      "album": "Tenet (Original Motion Picture Soundtrack) [Deluxe Edition]",
+      "albumArt": "https://i.scdn.co/image/ab67616d0000b2737358257b7556ef64af569489",
+      "playedAt": "2026-11-30T13:34:50.721Z",
+      "spotifyUrl": "https://open.spotify.com/track/1AKIi40li4kyJHQKOuF3Qz",
+      "duration": 762216,
+      "previewUrl": ""
+    },
+    {
+      "id": "23MTJvKUft9qcg3v2z3qx4",
+      "name": "down 4 u - feat. Kizuna AI",
+      "artist": "Alaina Castillo, Kizuna AI",
+      "album": "parallel universe pt. 1",
+      "albumArt": "https://i.scdn.co/image/ab67616d0000b2734010642e9b5bfaea2da64ad3",
+      "playedAt": "2026-11-30T13:34:50.285Z",
+      "spotifyUrl": "https://open.spotify.com/track/23MTJvKUft9qcg3v2z3qx4",
+      "duration": 177613,
+      "previewUrl": ""
+    },
+    {
+      "id": "7u5XBHnht6dyoRXRBb5soK",
+      "name": "Iron Man 3",
+      "artist": "Brian Tyler",
+      "album": "Iron Man 3 (Original Motion Picture Soundtrack)",
+      "albumArt": "https://i.scdn.co/image/ab67616d0000b273c28c36e39012cc8edf813196",
+      "playedAt": "2026-11-30T09:52:55.626Z",
+      "spotifyUrl": "https://open.spotify.com/track/7u5XBHnht6dyoRXRBb5soK",
+      "duration": 143453,
+      "previewUrl": ""
+    },
+    {
+      "id": "5WvtnRZFOXj8TYgAiaWGlG",
+      "name": "モンスターファクトリー",
+      "artist": "Kizuna AI",
+      "album": "モンスターファクトリー",
+      "albumArt": "https://i.scdn.co/image/ab67616d0000b273fc87c325d06f4eace1e50352",
+      "playedAt": "2026-11-30T09:48:15.209Z",
+      "spotifyUrl": "https://open.spotify.com/track/5WvtnRZFOXj8TYgAiaWGlG",
+      "duration": 216900,
+      "previewUrl": ""
+    },
+    {
+      "id": "2TZbQZXOuR8osP2AK8yYMN",
+      "name": "Theme From Jurassic Park",
+      "artist": "John Williams",
+      "album": "Jurassic Park",
+      "albumArt": "https://i.scdn.co/image/ab67616d0000b27392f051ce3c585b5c2db21d52",
+      "playedAt": "2026-11-30T09:43:58.938Z",
+      "spotifyUrl": "https://open.spotify.com/track/2TZbQZXOuR8osP2AK8yYMN",
+      "duration": 207426,
+      "previewUrl": ""
+    },
+    {
+      "id": "5SXsXjVJCWeJuf7FHvgBYR",
+      "name": "The Avengers",
+      "artist": "Alan Silvestri",
+      "album": "The Avengers (Original Motion Picture Soundtrack)",
+      "albumArt": "https://i.scdn.co/image/ab67616d0000b273b0b9aaf0ef903add8f96ff6e",
+      "playedAt": "2026-11-30T09:34:52.138Z",
+      "spotifyUrl": "https://open.spotify.com/track/5SXsXjVJCWeJuf7FHvgBYR",
+      "duration": 123360,
+      "previewUrl": ""
+    },
+    {
+      "id": "2IE9mgjkkk7Lfj9wgzz8MT",
+      "name": "Suite New Day - from \"Spider-Man: Brand New Day\" Soundtrack",
+      "artist": "Michael Giacchino",
+      "album": "Spider-Man: Brand New Day (Original Motion Picture Soundtrack)",
+      "albumArt": "https://i.scdn.co/image/ab67616d0000b2733b4123d5765f3068a788fa30",
+      "playedAt": "2026-11-30T09:32:48.288Z",
+      "spotifyUrl": "https://open.spotify.com/track/2IE9mgjkkk7Lfj9wgzz8MT",
+      "duration": 374066,
+      "previewUrl": ""
+    },
+    {
+      "id": "42GBdIrdGnkvIc4tUH4sON",
+      "name": "やっちゃった",
+      "artist": "Hannya",
+      "album": "根こそぎ",
+      "albumArt": "https://i.scdn.co/image/ab67616d0000b27393a1c1967c96fcabf1982bb5",
+      "playedAt": "2026-11-30T09:27:53.660Z",
+      "spotifyUrl": "https://open.spotify.com/track/42GBdIrdGnkvIc4tUH4sON",
+      "duration": 234530,
+      "previewUrl": ""
+    },
+    {
+      "id": "4LlCnZLrF6Ri7bK5gwrpG5",
+      "name": "呪われた海賊たち",
+      "artist": "Antoine Barry",
+      "album": "パイレーツ・オブ・カリビアン",
+      "albumArt": "https://i.scdn.co/image/ab67616d0000b27359bd349ad0b72ea53d9cfcee",
+      "playedAt": "2026-11-30T00:38:12.719Z",
+      "spotifyUrl": "https://open.spotify.com/track/4LlCnZLrF6Ri7bK5gwrpG5",
+      "duration": 94418,
+      "previewUrl": ""
+    },
     {
       "id": "0Ab4eiURISCPq2ig7XPYcN",
       "name": "The Imperial March (Darth Vader's Theme)",
@@ -178,17 +310,6 @@
       "previewUrl": ""
     },
     {
-      "id": "43CMcyGeImlZjy1oN0NVNG",
-      "name": "モエチャッカファイア",
-      "artist": "issey",
-      "album": "モエチャッカファイア",
-      "albumArt": "https://i.scdn.co/image/ab67616d0000b2732c3840e66768368e20042fe6",
-      "playedAt": "2026-11-29T05:18:08.856Z",
-      "spotifyUrl": "https://open.spotify.com/track/43CMcyGeImlZjy1oN0NVNG",
-      "duration": 155981,
-      "previewUrl": ""
-    },
-    {
       "id": "2Gmyw5Vg2X5YW2lM3OC7nD",
       "name": "春を告げる",
       "artist": "yama",
@@ -208,127 +329,6 @@
       "playedAt": "2026-11-29T03:18:25.787Z",
       "spotifyUrl": "https://open.spotify.com/track/4tjRvHjQu2fK8uEgXtjiTN",
       "duration": 246936,
-      "previewUrl": ""
-    },
-    {
-      "id": "6BfvXZeFMQan4nSKT6tiRI",
-      "name": "I Love NYC",
-      "artist": "Andrew W.K.",
-      "album": "I Get Wet",
-      "albumArt": "https://i.scdn.co/image/ab67616d0000b273e4d5b8415d3861bba6572673",
-      "playedAt": "2026-11-29T00:08:15.702Z",
-      "spotifyUrl": "https://open.spotify.com/track/6BfvXZeFMQan4nSKT6tiRI",
-      "duration": 191200,
-      "previewUrl": ""
-    },
-    {
-      "id": "0PH3OkM1QnIyb44VhFVbca",
-      "name": "BATTLE WITHOUT HONOR OR HUMANITY",
-      "artist": "HOTEI",
-      "album": "エレクトリック・サムライ",
-      "albumArt": "https://i.scdn.co/image/ab67616d0000b2738068e6b8fdaefa1f2a1543ea",
-      "playedAt": "2026-11-28T12:26:42.371Z",
-      "spotifyUrl": "https://open.spotify.com/track/0PH3OkM1QnIyb44VhFVbca",
-      "duration": 149520,
-      "previewUrl": ""
-    },
-    {
-      "id": "2IE9mgjkkk7Lfj9wgzz8MT",
-      "name": "Suite New Day - from \"Spider-Man: Brand New Day\" Soundtrack",
-      "artist": "Michael Giacchino",
-      "album": "Spider-Man: Brand New Day (Original Motion Picture Soundtrack)",
-      "albumArt": "https://i.scdn.co/image/ab67616d0000b2733b4123d5765f3068a788fa30",
-      "playedAt": "2026-11-28T12:26:38.178Z",
-      "spotifyUrl": "https://open.spotify.com/track/2IE9mgjkkk7Lfj9wgzz8MT",
-      "duration": 374066,
-      "previewUrl": ""
-    },
-    {
-      "id": "1FL7eUG80aeUeyMO2N4btN",
-      "name": "Mission: Impossible Theme",
-      "artist": "Michael Giacchino",
-      "album": "Mission: Impossible III (Music From The Original Motion Picture Soundtrack)",
-      "albumArt": "https://i.scdn.co/image/ab67616d0000b273b85f6d3142ef01d48b94480e",
-      "playedAt": "2026-11-28T11:17:03.809Z",
-      "spotifyUrl": "https://open.spotify.com/track/1FL7eUG80aeUeyMO2N4btN",
-      "duration": 51800,
-      "previewUrl": ""
-    },
-    {
-      "id": "08QaHlMPWuO5PUxjl61bXn",
-      "name": "He's a Pirate",
-      "artist": "Klaus Badelt",
-      "album": "Pirates of the Caribbean: The Curse of the Black Pearl (Original Motion Picture Soundtrack)",
-      "albumArt": "https://i.scdn.co/image/ab67616d0000b27338786c7492ac252797bb2648",
-      "playedAt": "2026-11-28T11:16:11.511Z",
-      "spotifyUrl": "https://open.spotify.com/track/08QaHlMPWuO5PUxjl61bXn",
-      "duration": 90426,
-      "previewUrl": ""
-    },
-    {
-      "id": "5pG8H6NpMISSR6fHfq701c",
-      "name": "Columbia Pictures - Cover Version",
-      "artist": "Cinescore",
-      "album": "The Film Studio Fanfare Collection",
-      "albumArt": "https://i.scdn.co/image/ab67616d0000b273de1d76f43e79b2cbc6c73598",
-      "playedAt": "2026-11-28T11:14:40.588Z",
-      "spotifyUrl": "https://open.spotify.com/track/5pG8H6NpMISSR6fHfq701c",
-      "duration": 24273,
-      "previewUrl": ""
-    },
-    {
-      "id": "7Dh47mPzcB9Yn55RoL6Iqw",
-      "name": "Man of Steel - Flight",
-      "artist": "Mathias Fritsche",
-      "album": "Man of Steel - Flight",
-      "albumArt": "https://i.scdn.co/image/ab67616d0000b273eef8becc0c2e721bd0b2cb06",
-      "playedAt": "2026-11-28T11:14:15.841Z",
-      "spotifyUrl": "https://open.spotify.com/track/7Dh47mPzcB9Yn55RoL6Iqw",
-      "duration": 282000,
-      "previewUrl": ""
-    },
-    {
-      "id": "15X1ksqhe8cY1NlEZMl7X8",
-      "name": "海の見える街",
-      "artist": "Joe Hisaishi",
-      "album": "魔女の宅急便 サントラ音楽集",
-      "albumArt": "https://i.scdn.co/image/ab67616d0000b273559ab67b95bf2a8c19fd151e",
-      "playedAt": "2026-11-28T10:51:15.250Z",
-      "spotifyUrl": "https://open.spotify.com/track/15X1ksqhe8cY1NlEZMl7X8",
-      "duration": 180333,
-      "previewUrl": ""
-    },
-    {
-      "id": "0cm6cAtRu0C0sEZzDjZFsx",
-      "name": "Discombobulate",
-      "artist": "Hans Zimmer",
-      "album": "Sherlock Holmes (Original Motion Picture Soundtrack)",
-      "albumArt": "https://i.scdn.co/image/ab67616d0000b273796560c266f28ba4841a8df4",
-      "playedAt": "2026-11-28T10:43:44.597Z",
-      "spotifyUrl": "https://open.spotify.com/track/0cm6cAtRu0C0sEZzDjZFsx",
-      "duration": 145080,
-      "previewUrl": ""
-    },
-    {
-      "id": "1n8NKQRg8LVHy7oUhUgbFF",
-      "name": "Hedwig's Theme",
-      "artist": "John Williams",
-      "album": "Harry Potter and The Sorcerer's Stone Original Motion Picture Soundtrack",
-      "albumArt": "https://i.scdn.co/image/ab67616d0000b27313f982aa5c43146c3d2c1964",
-      "playedAt": "2026-11-28T10:41:19.012Z",
-      "spotifyUrl": "https://open.spotify.com/track/1n8NKQRg8LVHy7oUhUgbFF",
-      "duration": 309093,
-      "previewUrl": ""
-    },
-    {
-      "id": "6RxsExIM2y163Iy1Qst36S",
-      "name": "あの夏へ",
-      "artist": "Joe Hisaishi",
-      "album": "千と千尋の神隠し サウンドトラック",
-      "albumArt": "https://i.scdn.co/image/ab67616d0000b27326174e356765f36b1ba996be",
-      "playedAt": "2026-11-28T10:36:09.412Z",
-      "spotifyUrl": "https://open.spotify.com/track/6RxsExIM2y163Iy1Qst36S",
-      "duration": 189800,
       "previewUrl": ""
     }
   ],
