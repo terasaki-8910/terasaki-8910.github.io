@@ -1,6 +1,50 @@
 {
-  "lastUpdated": "2026-11-30T17:43:45.009Z",
+  "lastUpdated": "2026-12-01T08:04:00.428Z",
   "tracks": [
+    {
+      "id": "0U6lmEhmRVptZAX7HrauqG",
+      "name": "Main Title",
+      "artist": "Danny Elfman",
+      "album": "Spider-Man (Original Motion Picture Score)",
+      "albumArt": "https://i.scdn.co/image/ab67616d0000b273ab23e9dba2647c40e6b5feb5",
+      "playedAt": "2026-12-01T05:18:05.068Z",
+      "spotifyUrl": "https://open.spotify.com/track/0U6lmEhmRVptZAX7HrauqG",
+      "duration": 209906,
+      "previewUrl": ""
+    },
+    {
+      "id": "30MH35NPiE2zKSJY1nFv3N",
+      "name": "キューティーハニー",
+      "artist": "Kumi Koda",
+      "album": "secret",
+      "albumArt": "https://i.scdn.co/image/ab67616d0000b2731242f8dad5ec08d08dd499ef",
+      "playedAt": "2026-12-01T04:24:13.539Z",
+      "spotifyUrl": "https://open.spotify.com/track/30MH35NPiE2zKSJY1nFv3N",
+      "duration": 185633,
+      "previewUrl": ""
+    },
+    {
+      "id": "3P2aSkjcbUYbcYr13EFE8n",
+      "name": "空も飛べるはず",
+      "artist": "SPITZ",
+      "album": "CYCLE HIT 1991-1997 Spitz Complete Single Collection",
+      "albumArt": "https://i.scdn.co/image/ab67616d0000b27343a4feca9399f68cc2ba1200",
+      "playedAt": "2026-12-01T04:17:25.731Z",
+      "spotifyUrl": "https://open.spotify.com/track/3P2aSkjcbUYbcYr13EFE8n",
+      "duration": 271400,
+      "previewUrl": ""
+    },
+    {
+      "id": "57d3ORRrQ1kj1HuHjtZOrW",
+      "name": "CAN-VERSE",
+      "artist": "花譜, ORESAMA",
+      "album": "CAN-VERSE",
+      "albumArt": "https://i.scdn.co/image/ab67616d0000b273d04b6503c2f1ef902211cbfb",
+      "playedAt": "2026-12-01T04:12:53.746Z",
+      "spotifyUrl": "https://open.spotify.com/track/57d3ORRrQ1kj1HuHjtZOrW",
+      "duration": 227509,
+      "previewUrl": ""
+    },
     {
       "id": "7ejV5C1FCdNRRpasay9auU",
       "name": "ロスト・デリュージョン",
@@ -21,17 +65,6 @@
       "playedAt": "2026-11-30T13:49:40.108Z",
       "spotifyUrl": "https://open.spotify.com/track/43CMcyGeImlZjy1oN0NVNG",
       "duration": 155981,
-      "previewUrl": ""
-    },
-    {
-      "id": "57d3ORRrQ1kj1HuHjtZOrW",
-      "name": "CAN-VERSE",
-      "artist": "花譜, ORESAMA",
-      "album": "CAN-VERSE",
-      "albumArt": "https://i.scdn.co/image/ab67616d0000b273d04b6503c2f1ef902211cbfb",
-      "playedAt": "2026-11-30T13:47:03.608Z",
-      "spotifyUrl": "https://open.spotify.com/track/57d3ORRrQ1kj1HuHjtZOrW",
-      "duration": 227509,
       "previewUrl": ""
     },
     {
@@ -296,39 +329,6 @@
       "playedAt": "2026-11-29T07:36:27.592Z",
       "spotifyUrl": "https://open.spotify.com/track/5GVfeNCLfuPocegRHmwkfU",
       "duration": 115332,
-      "previewUrl": ""
-    },
-    {
-      "id": "3DxXiXqUjTeAJr0ivCUow1",
-      "name": "Golden Shangri-la",
-      "artist": "KARUT",
-      "album": "Blue Archive Original Soundtrack (Vol.7～Harmonizing for the Hearts of Each～)",
-      "albumArt": "https://i.scdn.co/image/ab67616d0000b273377d4df85d33929d7bc8ad25",
-      "playedAt": "2026-11-29T07:34:31.791Z",
-      "spotifyUrl": "https://open.spotify.com/track/3DxXiXqUjTeAJr0ivCUow1",
-      "duration": 107944,
-      "previewUrl": ""
-    },
-    {
-      "id": "2Gmyw5Vg2X5YW2lM3OC7nD",
-      "name": "春を告げる",
-      "artist": "yama",
-      "album": "春を告げる",
-      "albumArt": "https://i.scdn.co/image/ab67616d0000b273b8785210c437d5a58506827b",
-      "playedAt": "2026-11-29T03:34:00.413Z",
-      "spotifyUrl": "https://open.spotify.com/track/2Gmyw5Vg2X5YW2lM3OC7nD",
-      "duration": 196497,
-      "previewUrl": ""
-    },
-    {
-      "id": "4tjRvHjQu2fK8uEgXtjiTN",
-      "name": "グリズリーに襲われたら♡",
-      "artist": "kamiyado",
-      "album": "グリズリーに襲われたら♡",
-      "albumArt": "https://i.scdn.co/image/ab67616d0000b2733c52f5cc890d9a4e61cee252",
-      "playedAt": "2026-11-29T03:18:25.787Z",
-      "spotifyUrl": "https://open.spotify.com/track/4tjRvHjQu2fK8uEgXtjiTN",
-      "duration": 246936,
       "previewUrl": ""
     }
   ],
