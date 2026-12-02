@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T02:06:59.062Z",
+  "generatedAt": "2026-12-02T15:44:29.221Z",
   "user": "masatoT",
   "watched": [
     {
@@ -2412,6 +2412,37 @@
       "ratedAt": "2026-10-05T02:19:24.000Z"
     },
     {
+      "type": "show",
+      "kind": "anime",
+      "trakt": 112961,
+      "tmdb": 70878,
+      "slug": "eromanga-sensei",
+      "year": 2017,
+      "released": "2017-04-09",
+      "traktTitle": "Eromanga Sensei",
+      "details": {
+        "poster": "/fJZLob1SkfUQ7PXry6I345dIuVn.jpg",
+        "genres": [
+          "アニメーション",
+          "コメディ",
+          "ドラマ"
+        ],
+        "overview": "高校生兼ラノベ作家の和泉正宗には、引きこもりの妹がいる。和泉紗霧。一年前に妹になった彼女は、全く部屋から出てこない。そんなある日、衝撃の事実が正宗を襲う。彼の小説のイラストを描いてくれているイラストレーター『エロマンガ先生』、その正体が、なんと妹の紗霧だったのだ！一つ屋根の下でずっと引きこもっている可愛い妹が、いかがわしいPNで、えっちなイラストを描いていたなんて!?『俺の妹がこんなに可愛いわけがない』をしのぐ魅力的なキャラクターが多数登場！ライトノベル作家の兄と、イラストレーターの妹が織り成す、業界ドタバタコメディ！",
+        "overviewLang": "ja",
+        "title": "エロマンガ先生",
+        "originalTitle": "エロマンガ先生",
+        "runtime": 23,
+        "releaseDate": "2017-04-09",
+        "seasons": 1,
+        "episodes": 12
+      },
+      "plays": 1,
+      "lastWatchedAt": "2026-12-02T12:48:00.000Z",
+      "recordedOrder": null,
+      "rating": null,
+      "ratedAt": null
+    },
+    {
       "type": "movie",
       "kind": "movie",
       "trakt": 219867,
@@ -2735,6 +2766,37 @@
       "recordedOrder": null,
       "rating": 6,
       "ratedAt": "2026-11-27T05:27:09.000Z"
+    },
+    {
+      "type": "show",
+      "kind": "anime",
+      "trakt": 131598,
+      "tmdb": 85937,
+      "slug": "demon-slayer-kimetsu-no-yaiba",
+      "year": 2019,
+      "released": "2019-04-06",
+      "traktTitle": "Demon Slayer: Kimetsu no Yaiba",
+      "details": {
+        "poster": "/7Uj6vqmznWQ3w3hpQ1eIY9mMyMw.jpg",
+        "genres": [
+          "アニメーション",
+          "Action & Adventure",
+          "Sci-Fi & Fantasy"
+        ],
+        "overview": "時は大正、日本。炭を売る心優しき少年・炭治郎は、ある日鬼に家族を皆殺しにされてしまう。さらに唯一生き残った妹の禰豆子は鬼に変貌してしまった。絶望的な現実に打ちのめされる炭治郎だったが妹を人間に戻し、家族を殺した鬼を討つため、“鬼狩り”の道を進む決意をする。人と鬼とが織りなす哀しき兄妹の物語が、今、始まる――！",
+        "overviewLang": "ja",
+        "title": "鬼滅の刃",
+        "originalTitle": "鬼滅の刃",
+        "runtime": null,
+        "releaseDate": "2019-04-06",
+        "seasons": 5,
+        "episodes": 63
+      },
+      "plays": 1,
+      "lastWatchedAt": "2026-12-02T12:11:00.000Z",
+      "recordedOrder": null,
+      "rating": null,
+      "ratedAt": null
     },
     {
       "type": "movie",
@@ -3325,8 +3387,8 @@
         "seasons": 1,
         "episodes": 12
       },
-      "plays": 2,
-      "lastWatchedAt": "2026-11-27T05:22:00.000Z",
+      "plays": 3,
+      "lastWatchedAt": "2026-12-02T14:36:00.000Z",
       "recordedOrder": null,
       "rating": 7,
       "ratedAt": "2026-11-27T05:22:24.000Z"
@@ -4112,6 +4174,32 @@
         "episodes": 12
       },
       "listedAt": "2026-11-27T05:26:24.000Z",
+      "rating": null
+    },
+    {
+      "type": "movie",
+      "kind": "movie",
+      "trakt": 126922,
+      "tmdb": 203912,
+      "slug": "national-theatre-live-frankenstein-2011",
+      "year": 2011,
+      "released": "2011-03-17",
+      "traktTitle": "National Theatre Live: Frankenstein",
+      "details": {
+        "poster": "/8xyvEc5knCDuO8jEgdwBqeMvaau.jpg",
+        "genres": [
+          "ドラマ",
+          "ホラー",
+          "サイエンスフィクション"
+        ],
+        "overview": "Childlike in his innocence but grotesque in form, Frankenstein’s bewildered creature is cast out into a hostile universe by his horror-struck maker. Meeting with cruelty wherever he goes, the friendless Creature, increasingly desperate and vengeful, determines to track down his creator and strike a terrifying deal.  Urgent concerns of scientific responsibility, parental neglect, cognitive development and the nature of good and evil are embedded within this thrilling and deeply disturbing tale.",
+        "overviewLang": "en",
+        "title": "National Theatre Live: Frankenstein",
+        "originalTitle": "National Theatre Live: Frankenstein",
+        "runtime": 130,
+        "releaseDate": "2011-03-17"
+      },
+      "listedAt": "2026-12-02T09:15:14.000Z",
       "rating": null
     },
     {
@@ -4907,6 +4995,32 @@
         "episodes": 13
       },
       "listedAt": "2026-11-27T05:45:48.000Z",
+      "rating": null
+    },
+    {
+      "type": "movie",
+      "kind": "movie",
+      "trakt": 854887,
+      "tmdb": 1062722,
+      "slug": "frankenstein-2025",
+      "year": 2025,
+      "released": "2025-10-17",
+      "traktTitle": "Frankenstein",
+      "details": {
+        "poster": "/siIvWg36CiikM2f43GtiYxHXEDj.jpg",
+        "genres": [
+          "ドラマ",
+          "ファンタジー",
+          "ホラー"
+        ],
+        "overview": "ひとりの天才科学者と、その野心が創り出した恐ろしい怪物をめぐるメアリー・シェリーの古典小説の名作を、アカデミー賞受賞のギレルモ・デル・トロ監督が新たな視点で映像化。",
+        "overviewLang": "ja",
+        "title": "フランケンシュタイン",
+        "originalTitle": "Frankenstein",
+        "runtime": 150,
+        "releaseDate": "2025-10-17"
+      },
+      "listedAt": "2026-12-02T09:11:04.000Z",
       "rating": null
     },
     {
