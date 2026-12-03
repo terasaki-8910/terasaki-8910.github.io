@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T15:44:29.221Z",
+  "generatedAt": "2026-12-03T20:16:18.789Z",
   "user": "masatoT",
   "watched": [
     {
@@ -1096,8 +1096,8 @@
         "seasons": 2,
         "episodes": 26
       },
-      "plays": 1,
-      "lastWatchedAt": "2026-11-10T23:11:00.000Z",
+      "plays": 2,
+      "lastWatchedAt": "2026-12-03T06:14:00.000Z",
       "recordedOrder": null,
       "rating": 9,
       "ratedAt": "2026-11-10T23:11:45.000Z"
@@ -1129,8 +1129,8 @@
         "seasons": 1,
         "episodes": 13
       },
-      "plays": 1,
-      "lastWatchedAt": "2026-11-26T04:31:00.000Z",
+      "plays": 13,
+      "lastWatchedAt": "2026-12-03T07:50:00.000Z",
       "recordedOrder": null,
       "rating": 8,
       "ratedAt": "2026-11-26T04:31:50.000Z"
@@ -1511,6 +1511,38 @@
       "recordedOrder": null,
       "rating": 10,
       "ratedAt": "2026-10-05T13:36:30.000Z"
+    },
+    {
+      "type": "show",
+      "kind": "anime",
+      "trakt": 43623,
+      "tmdb": 43865,
+      "slug": "psycho-pass",
+      "year": 2012,
+      "released": "2012-10-12",
+      "traktTitle": "Psycho-Pass",
+      "details": {
+        "poster": "/aX6S3P8xiz9nJwXjaka5e9kT6f4.jpg",
+        "genres": [
+          "アニメーション",
+          "犯罪",
+          "Sci-Fi & Fantasy",
+          "Action & Adventure"
+        ],
+        "overview": "舞台は、人間のあらゆる心理状態や性格傾向の計測を可能とし、それを数値化する機能を持つ「シビュラシステム」が導入された西暦2112年の日本。人々はこの値を通称「PSYCHO-PASS」と呼び習わし、有害なストレスから解放された「理想的な人生」を送るため、その数値を指標として生きていた。その中でも、犯罪に関しての数値は「犯罪係数」として計測され、たとえ罪を犯していない者でも、規定値を超えれば「潜在犯」として裁かれていた。そのような監視社会においても発生する犯罪を抑圧するため、厚生省管轄の警察組織「公安局」の刑事は、シビュラシステムと有機的に接続されている特殊拳銃「ドミネーター」を用いて、治安維持活動を行っていた。本作品は、このような時代背景の中で働く公安局刑事課一係所属メンバーたちの活動と葛藤を描く",
+        "overviewLang": "ja",
+        "title": "PSYCHO-PASS サイコパス",
+        "originalTitle": "PSYCHO-PASS サイコパス",
+        "runtime": 28,
+        "releaseDate": "2012-10-12",
+        "seasons": 3,
+        "episodes": 41
+      },
+      "plays": 1,
+      "lastWatchedAt": "2026-12-03T08:38:00.000Z",
+      "recordedOrder": null,
+      "rating": null,
+      "ratedAt": null
     },
     {
       "type": "movie",
@@ -2945,6 +2977,36 @@
       "ratedAt": null
     },
     {
+      "type": "show",
+      "kind": "anime",
+      "trakt": 154895,
+      "tmdb": 95213,
+      "slug": "room-camp",
+      "year": 2020,
+      "released": "2020-01-06",
+      "traktTitle": "Room Camp",
+      "details": {
+        "poster": "/pIciB0LZdxBTYEo6a5be97LyTgc.jpg",
+        "genres": [
+          "アニメーション",
+          "コメディ"
+        ],
+        "overview": "野クル、旅に出る！ 野外活動サークル、略して野クル。部員はたったの3人。山梨県の片隅に校舎を構える本栖高校、さらにその隅にある部室棟の、「うなぎのねどこ」みたいな一角を部室として使用するゆるーいアウトドアサークル。今日も今日とて各務原なでしこが狭い部室で暇を潰していたところ、大垣千明と犬山あおいが突然「今から旅に出るぞ！」と告げる。おろおろするなでしこを連れ回し、野クルメンバーたちが山梨中を東奔西走。各地の名物を味わい尽くして繰り広げる女子高生の珍道中、旅のゴールはどこだ!?",
+        "overviewLang": "ja",
+        "title": "へやキャン△",
+        "originalTitle": "へやキャン△",
+        "runtime": 4,
+        "releaseDate": "2020-01-06",
+        "seasons": 1,
+        "episodes": 12
+      },
+      "plays": 4,
+      "lastWatchedAt": "2026-12-03T11:40:00.000Z",
+      "recordedOrder": null,
+      "rating": null,
+      "ratedAt": null
+    },
+    {
       "type": "movie",
       "kind": "movie",
       "trakt": 427989,
@@ -3181,6 +3243,37 @@
     {
       "type": "show",
       "kind": "anime",
+      "trakt": 184639,
+      "tmdb": 127714,
+      "slug": "uncle-from-another-world",
+      "year": 2022,
+      "released": "2022-07-06",
+      "traktTitle": "Uncle from Another World",
+      "details": {
+        "poster": "/fGXvKNhok7kAvi74HH1zmxSn5V7.jpg",
+        "genres": [
+          "アニメーション",
+          "コメディ",
+          "Sci-Fi & Fantasy"
+        ],
+        "overview": "2017年秋――。17歳のときにトラックにはねられ、それから17年の間ずっと昏睡状態だった叔父が目覚めた。病室を訪れた甥のたかふみが目にしたのは、意味不明な言葉をつぶやき、異世界「グランバハマル」から帰ってきたと話す叔父の姿だった。……叔父さんは、頭がおかしくなっていた。絶句するたかふみだったが、おじさんは異世界にいた証拠を見せると言って魔法を使う。おじさんの力を金にかえて食っていこうと心に決めたたかふみは、身寄りのない彼を引き取りルームシェアを始めることに。",
+        "overviewLang": "ja",
+        "title": "異世界おじさん",
+        "originalTitle": "異世界おじさん",
+        "runtime": 24,
+        "releaseDate": "2022-07-06",
+        "seasons": 1,
+        "episodes": 13
+      },
+      "plays": 13,
+      "lastWatchedAt": "2026-12-03T09:25:00.000Z",
+      "recordedOrder": null,
+      "rating": 10,
+      "ratedAt": "2026-12-03T09:25:59.000Z"
+    },
+    {
+      "type": "show",
+      "kind": "anime",
       "trakt": 190447,
       "tmdb": 137194,
       "slug": "shinepost",
@@ -3334,6 +3427,36 @@
       "ratedAt": "2026-11-27T05:30:15.000Z"
     },
     {
+      "type": "show",
+      "kind": "anime",
+      "trakt": 194931,
+      "tmdb": 198152,
+      "slug": "onimai-i-m-now-your-sister",
+      "year": 2023,
+      "released": "2023-01-05",
+      "traktTitle": "ONIMAI: I'm Now Your Sister!",
+      "details": {
+        "poster": "/s10vVsaJJpADsY4G2nFnL8H8AY8.jpg",
+        "genres": [
+          "アニメーション",
+          "コメディ"
+        ],
+        "overview": "引きこもりのダメニートな緒山まひろは、ある日目覚めると“女の子”になっていた！？鏡に映る美少女が自分だと分からず混乱するまひろのもとに、飛び級で大学に入学した天才科学者である妹・緒山みはりが現れ、飲み物に怪しげな薬を盛られていたことが判明する…！もう2年も外に出ないでいかがわしいゲーム三昧…たまには働いてもらわなきゃ!みはりによる“女の子になる薬”の経過観察として、突如女の子として暮らすことになったまひろにとって、トイレやお風呂、スカートやブラジャーなど“女の子の生活”は知らないことばかり...。さらに、みはりの中学時代の同級生である穂月かえでやその妹・もみじ達とも知り合い、まひろの日常はどんどん賑やかさを増していく。苦難の連続に、果たして“元”お兄ちゃんの運命やいかに…！？",
+        "overviewLang": "ja",
+        "title": "お兄ちゃんはおしまい！",
+        "originalTitle": "お兄ちゃんはおしまい！",
+        "runtime": 24,
+        "releaseDate": "2023-01-05",
+        "seasons": 1,
+        "episodes": 12
+      },
+      "plays": 2,
+      "lastWatchedAt": "2026-12-03T14:11:00.000Z",
+      "recordedOrder": null,
+      "rating": null,
+      "ratedAt": null
+    },
+    {
       "type": "movie",
       "kind": "movie",
       "trakt": 448646,
@@ -3387,11 +3510,11 @@
         "seasons": 1,
         "episodes": 12
       },
-      "plays": 3,
-      "lastWatchedAt": "2026-12-02T14:36:00.000Z",
+      "plays": 6,
+      "lastWatchedAt": "2026-12-03T06:50:00.000Z",
       "recordedOrder": null,
-      "rating": 7,
-      "ratedAt": "2026-11-27T05:22:24.000Z"
+      "rating": 9,
+      "ratedAt": "2026-12-03T15:54:24.000Z"
     },
     {
       "type": "show",
@@ -3657,6 +3780,36 @@
       "recordedOrder": 14495425449,
       "rating": 9,
       "ratedAt": "2026-10-05T02:13:10.000Z"
+    },
+    {
+      "type": "show",
+      "kind": "anime",
+      "trakt": 231932,
+      "tmdb": 249854,
+      "slug": "mono",
+      "year": 2025,
+      "released": "2025-04-13",
+      "traktTitle": "mono",
+      "details": {
+        "poster": "/lXsY3KHZptNv7MhMrUYXWjamh7m.jpg",
+        "genres": [
+          "アニメーション",
+          "コメディ"
+        ],
+        "overview": "高校の写真部員・雨宮さつきは大好きな部長の卒業により意気消沈していたが、親友でもう1人の部員の霧山アンからの激励により、再び部活動を頑張る決心をする。しかし、さつきが意気込んでオークションで購入した360°カメラが届かない。アンが出品者を調べると学校のすぐ傍に住んでいるらしい……。さつきとアンが出品者の住所を訪れるとそこには駄菓子屋が。2人はそこで漫画家の秋山春乃と出会い、「マンガのモデルになって欲しい」という依頼を受ける。元映画研究部の敷島桜子を加え写真部と合併した「シネフォト研究部」は、春乃の取材に協力することになるが……？",
+        "overviewLang": "ja",
+        "title": "mono",
+        "originalTitle": "mono",
+        "runtime": null,
+        "releaseDate": "2025-04-13",
+        "seasons": 1,
+        "episodes": 12
+      },
+      "plays": 1,
+      "lastWatchedAt": "2026-12-03T07:40:00.000Z",
+      "recordedOrder": null,
+      "rating": null,
+      "ratedAt": null
     },
     {
       "type": "movie",
@@ -4336,35 +4489,6 @@
         "releaseDate": "2012-10-05"
       },
       "listedAt": "2026-11-27T05:26:15.000Z",
-      "rating": null
-    },
-    {
-      "type": "show",
-      "kind": "anime",
-      "trakt": 43623,
-      "tmdb": 43865,
-      "slug": "psycho-pass",
-      "year": 2012,
-      "released": "2012-10-12",
-      "traktTitle": "Psycho-Pass",
-      "details": {
-        "poster": "/aX6S3P8xiz9nJwXjaka5e9kT6f4.jpg",
-        "genres": [
-          "アニメーション",
-          "犯罪",
-          "Sci-Fi & Fantasy",
-          "Action & Adventure"
-        ],
-        "overview": "舞台は、人間のあらゆる心理状態や性格傾向の計測を可能とし、それを数値化する機能を持つ「シビュラシステム」が導入された西暦2112年の日本。人々はこの値を通称「PSYCHO-PASS」と呼び習わし、有害なストレスから解放された「理想的な人生」を送るため、その数値を指標として生きていた。その中でも、犯罪に関しての数値は「犯罪係数」として計測され、たとえ罪を犯していない者でも、規定値を超えれば「潜在犯」として裁かれていた。そのような監視社会においても発生する犯罪を抑圧するため、厚生省管轄の警察組織「公安局」の刑事は、シビュラシステムと有機的に接続されている特殊拳銃「ドミネーター」を用いて、治安維持活動を行っていた。本作品は、このような時代背景の中で働く公安局刑事課一係所属メンバーたちの活動と葛藤を描く",
-        "overviewLang": "ja",
-        "title": "PSYCHO-PASS サイコパス",
-        "originalTitle": "PSYCHO-PASS サイコパス",
-        "runtime": 28,
-        "releaseDate": "2012-10-12",
-        "seasons": 3,
-        "episodes": 41
-      },
-      "listedAt": "2026-10-05T13:33:20.000Z",
       "rating": null
     },
     {
