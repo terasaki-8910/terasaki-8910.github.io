@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T20:16:18.789Z",
+  "generatedAt": "2026-12-05T02:00:09.857Z",
   "user": "masatoT",
   "watched": [
     {
@@ -1515,6 +1515,36 @@
     {
       "type": "show",
       "kind": "anime",
+      "trakt": 67893,
+      "tmdb": 53020,
+      "slug": "teekyu",
+      "year": 2012,
+      "released": "2012-10-07",
+      "traktTitle": "Teekyu",
+      "details": {
+        "poster": "/vqv9MS8LfboiUDoc00D0Qw0awCB.jpg",
+        "genres": [
+          "アニメーション",
+          "コメディ"
+        ],
+        "overview": "亀井戸高校テニス部の普通じゃない女の子4人の抱腹絶倒の日常。アホな先輩たちに振り回されるうちにツッコミっぽい立場になった後輩の「押本ユリ」、テニス部なのにテニスがほとんどできないボケマシーン2年生の「新庄かなえ」、予想不可能な関西風ド変態2年生「板東まりも」、何でもお金で解決しちゃう謎多き天然お嬢様2年生「高宮なすの」。",
+        "overviewLang": "ja",
+        "title": "てーきゅう",
+        "originalTitle": "てーきゅう",
+        "runtime": 2,
+        "releaseDate": "2012-10-07",
+        "seasons": 9,
+        "episodes": 108
+      },
+      "plays": 12,
+      "lastWatchedAt": "2026-12-04T12:16:00.000Z",
+      "recordedOrder": null,
+      "rating": null,
+      "ratedAt": null
+    },
+    {
+      "type": "show",
+      "kind": "anime",
       "trakt": 43623,
       "tmdb": 43865,
       "slug": "psycho-pass",
@@ -3001,7 +3031,7 @@
         "episodes": 12
       },
       "plays": 4,
-      "lastWatchedAt": "2026-12-03T11:40:00.000Z",
+      "lastWatchedAt": "2026-12-04T01:40:00.000Z",
       "recordedOrder": null,
       "rating": null,
       "ratedAt": null
@@ -3266,7 +3296,7 @@
         "episodes": 13
       },
       "plays": 13,
-      "lastWatchedAt": "2026-12-03T09:25:00.000Z",
+      "lastWatchedAt": "2026-12-04T16:44:00.000Z",
       "recordedOrder": null,
       "rating": 10,
       "ratedAt": "2026-12-03T09:25:59.000Z"
@@ -3296,11 +3326,11 @@
         "seasons": 1,
         "episodes": 12
       },
-      "plays": 1,
-      "lastWatchedAt": "2026-11-26T04:32:00.000Z",
+      "plays": 9,
+      "lastWatchedAt": "2026-12-04T01:41:00.000Z",
       "recordedOrder": null,
       "rating": 8,
-      "ratedAt": "2026-11-26T04:32:16.000Z"
+      "ratedAt": "2026-12-04T01:41:14.000Z"
     },
     {
       "type": "movie",
@@ -3488,6 +3518,37 @@
     {
       "type": "show",
       "kind": "anime",
+      "trakt": 196186,
+      "tmdb": 203040,
+      "slug": "konosuba-an-explosion-on-this-wonderful-world",
+      "year": 2023,
+      "released": "2023-04-06",
+      "traktTitle": "KONOSUBA – An Explosion on This Wonderful World!",
+      "details": {
+        "poster": "/xcPT8KuiYAKvhCRaYa9SOtiEWSO.jpg",
+        "genres": [
+          "アニメーション",
+          "コメディ",
+          "Action & Adventure"
+        ],
+        "overview": "紅魔の里――そこは、生まれつき魔力と知力が非常に高く、魔法使いとしての高い適性を持つ、紅い瞳をした紅魔族がすまう土地。そんな紅魔の里には教訓がある。「上級魔法を習得してこそ一人前。爆裂魔法はネタ魔法」けれど、“魔法学園レッドプリズン”で学ぶ同級生たちが上級魔法の習得を心待ちにするなか、紅魔族の少女・めぐみんは、ただひとり爆裂魔法の習得のため勉学に励んでいた。幼い頃に見た、あの光景に、あの人に、追いつくために――これは、最強の魔法にあこがれた、一人の少女の物語。",
+        "overviewLang": "ja",
+        "title": "この素晴らしい世界に爆焔を！",
+        "originalTitle": "この素晴らしい世界に爆焔を！",
+        "runtime": 24,
+        "releaseDate": "2023-04-06",
+        "seasons": 1,
+        "episodes": 12
+      },
+      "plays": 1,
+      "lastWatchedAt": "2026-12-04T17:10:00.000Z",
+      "recordedOrder": null,
+      "rating": null,
+      "ratedAt": null
+    },
+    {
+      "type": "show",
+      "kind": "anime",
       "trakt": 196271,
       "tmdb": 204112,
       "slug": "otaku-elf",
@@ -3510,11 +3571,11 @@
         "seasons": 1,
         "episodes": 12
       },
-      "plays": 6,
-      "lastWatchedAt": "2026-12-03T06:50:00.000Z",
+      "plays": 12,
+      "lastWatchedAt": "2026-12-04T12:10:00.000Z",
       "recordedOrder": null,
-      "rating": 9,
-      "ratedAt": "2026-12-03T15:54:24.000Z"
+      "rating": 8,
+      "ratedAt": "2026-12-04T02:33:43.000Z"
     },
     {
       "type": "show",
@@ -3665,6 +3726,38 @@
     {
       "type": "show",
       "kind": "anime",
+      "trakt": 198225,
+      "tmdb": 209867,
+      "slug": "frieren-beyond-journey-s-end",
+      "year": 2023,
+      "released": "2023-09-29",
+      "traktTitle": "Frieren: Beyond Journey's End",
+      "details": {
+        "poster": "/dhzbCznEzU67RXWYb53fyPe9Keb.jpg",
+        "genres": [
+          "アニメーション",
+          "Action & Adventure",
+          "ドラマ",
+          "Sci-Fi & Fantasy"
+        ],
+        "overview": "勇者ヒンメルたちと共に、10年に及ぶ冒険の末に魔王を打ち倒し、世界に平和をもたらした魔法使いフリーレン。千年以上生きるエルフである彼女は、ヒンメルたちと再会の約束をし、独り旅に出る。それから50年後、フリーレンはヒンメルのもとを訪ねるが、50年前と変わらぬ彼女に対し、ヒンメルは老い、人生は残りわずかだった。その後、死を迎えたヒンメルを目の当たりにし、これまで“人を知る”ことをしてこなかった自分を痛感し、それを悔いるフリーレンは、“人を知るため”の旅に出る。その旅路には、さまざまな人との出会い、さまざまな出来事が待っていた―。",
+        "overviewLang": "ja",
+        "title": "葬送のフリーレン",
+        "originalTitle": "葬送のフリーレン",
+        "runtime": 25,
+        "releaseDate": "2023-09-29",
+        "seasons": 1,
+        "episodes": 38
+      },
+      "plays": 3,
+      "lastWatchedAt": "2026-12-04T12:05:00.000Z",
+      "recordedOrder": null,
+      "rating": null,
+      "ratedAt": null
+    },
+    {
+      "type": "show",
+      "kind": "anime",
       "trakt": 207030,
       "tmdb": 223564,
       "slug": "the-100-girlfriends-who-really-really-really-really-really-love-you",
@@ -3780,6 +3873,38 @@
       "recordedOrder": 14495425449,
       "rating": 9,
       "ratedAt": "2026-10-05T02:13:10.000Z"
+    },
+    {
+      "type": "show",
+      "kind": "anime",
+      "trakt": 232308,
+      "tmdb": 249964,
+      "slug": "i-may-be-a-guild-receptionist-but-i-ll-solo-any-boss-to-clock-out-on-time",
+      "year": 2025,
+      "released": "2025-01-11",
+      "traktTitle": "I May Be a Guild Receptionist, but I'll Solo Any Boss to Clock Out on Time",
+      "details": {
+        "poster": "/2qXhOD3fGjVr8gguum9fqeibuNU.jpg",
+        "genres": [
+          "アニメーション",
+          "コメディ",
+          "Action & Adventure",
+          "Sci-Fi & Fantasy"
+        ],
+        "overview": "〈ギルドの受付嬢〉。業務内容は絶対安全。公務だから立場も安定。可愛い制服に身を包み、カウンター越しに笑顔で冒険者たちをご案内。受付時間が終わったら、のんびりと事務作業を済ませて定時に帰宅。愛しの我が家でくつろいで、さあ、明日も元気に働こう――。アリナ・クローバーは、そんな理想の職業に就いたはずだった。しかし。その実態は、理想とは程遠かった―ひとたびダンジョンの攻略が滞れば、カウンターは大混雑。めんどくさい対応を求める冒険者もちらほら。顔で笑って心で泣いて、厄介な顧客をやり過ごしても、今度は大量の書類仕事が待っている。やる気は残ってないけれど、明日に回せばなおしんどい。おかげで来る日も来る日も残業地獄…。ああ、もう我慢の限界!!アリナが不満を爆発させると、隠し持った一面が顔を出す。チームで挑むことすら危険なダンジョンにソロで乗り込み、銀に輝く大鎚（ウォーハンマー）で、強大なボスを叩き伏せる――。何を隠そう彼女こそ、正体不明、神出鬼没、街で噂の凄腕冒険者〈処刑人〉その人だったのだ!!でも、そのことは絶対に隠し通さなければならない。なぜなら受付嬢は副業禁止で、バレたら即刻クビだから…。アリナの平穏な暮らしは、守られるのか⁉",
+        "overviewLang": "ja",
+        "title": "ギルドの受付嬢ですが、残業は嫌なのでボスをソロ討伐しようと思います",
+        "originalTitle": "ギルドの受付嬢ですが、残業は嫌なのでボスをソロ討伐しようと思います",
+        "runtime": 24,
+        "releaseDate": "2025-01-11",
+        "seasons": 1,
+        "episodes": 12
+      },
+      "plays": 1,
+      "lastWatchedAt": "2026-12-04T14:09:00.000Z",
+      "recordedOrder": null,
+      "rating": null,
+      "ratedAt": null
     },
     {
       "type": "show",
@@ -4572,34 +4697,6 @@
     {
       "type": "show",
       "kind": "anime",
-      "trakt": 103359,
-      "tmdb": 65249,
-      "slug": "erased",
-      "year": 2016,
-      "released": "2016-01-08",
-      "traktTitle": "ERASED",
-      "details": {
-        "poster": "/2xo5jNOwXGP41umcmxzZgPxGpaI.jpg",
-        "genres": [
-          "アニメーション",
-          "ドラマ",
-          "謎"
-        ],
-        "overview": "漫画家としてデビューするも、いまひとつ結果を出せずに毎日を過ごす青年．藤沼悟。 彼は、彼の身にしか起こらない、ある不可思議な現象に不満を感じていた。 ーリバイバル（再上映） 何か「悪い事」が起こる直前まで時が巻き戻る現象。 それは、その原因が取り除かれるまで何度も繰り返される。 ……まるで、誰かに「お前が防げ」と強制サれているかのように。 しかし、ある日起きた事件をきっかけに、その現象に大きな変化が訪れる。 自らの過去に向き合う時、悟が目撃する真実とは？ そして、悟の未来はー？",
-        "overviewLang": "ja",
-        "title": "僕だけがいない街",
-        "originalTitle": "僕だけがいない街",
-        "runtime": 25,
-        "releaseDate": "2016-01-08",
-        "seasons": 1,
-        "episodes": 12
-      },
-      "listedAt": "2026-11-27T05:55:48.000Z",
-      "rating": null
-    },
-    {
-      "type": "show",
-      "kind": "anime",
       "trakt": 112705,
       "tmdb": 69291,
       "slug": "miss-kobayashi-s-dragon-maid",
@@ -5067,6 +5164,33 @@
         "episodes": 12
       },
       "listedAt": "2026-11-27T05:43:52.000Z",
+      "rating": null
+    },
+    {
+      "type": "show",
+      "kind": "anime",
+      "trakt": 231932,
+      "tmdb": 249854,
+      "slug": "mono",
+      "year": 2025,
+      "released": "2025-04-13",
+      "traktTitle": "mono",
+      "details": {
+        "poster": "/lXsY3KHZptNv7MhMrUYXWjamh7m.jpg",
+        "genres": [
+          "アニメーション",
+          "コメディ"
+        ],
+        "overview": "高校の写真部員・雨宮さつきは大好きな部長の卒業により意気消沈していたが、親友でもう1人の部員の霧山アンからの激励により、再び部活動を頑張る決心をする。しかし、さつきが意気込んでオークションで購入した360°カメラが届かない。アンが出品者を調べると学校のすぐ傍に住んでいるらしい……。さつきとアンが出品者の住所を訪れるとそこには駄菓子屋が。2人はそこで漫画家の秋山春乃と出会い、「マンガのモデルになって欲しい」という依頼を受ける。元映画研究部の敷島桜子を加え写真部と合併した「シネフォト研究部」は、春乃の取材に協力することになるが……？",
+        "overviewLang": "ja",
+        "title": "mono",
+        "originalTitle": "mono",
+        "runtime": null,
+        "releaseDate": "2025-04-13",
+        "seasons": 1,
+        "episodes": 12
+      },
+      "listedAt": "2026-12-04T07:37:10.000Z",
       "rating": null
     },
     {
