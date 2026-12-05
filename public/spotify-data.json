@@ -1,6 +1,94 @@
 {
-  "lastUpdated": "2026-12-04T20:02:50.967Z",
+  "lastUpdated": "2026-12-05T05:07:18.923Z",
   "tracks": [
+    {
+      "id": "407GWcB9QwD3aiX0M7RCFT",
+      "name": "GYB!!",
+      "artist": "Yu Serizawa, 高瀬くるみ, 久保田未夢, 高柳知葉, 香里有佐",
+      "album": "SHINEPOST Character Song Collection (TVアニメ「シャインポスト」)",
+      "albumArt": "https://i.scdn.co/image/ab67616d0000b273834f5b87ae6553ea296a05c6",
+      "playedAt": "2026-12-05T05:04:09.217Z",
+      "spotifyUrl": "https://open.spotify.com/track/407GWcB9QwD3aiX0M7RCFT",
+      "duration": 218573,
+      "previewUrl": ""
+    },
+    {
+      "id": "5vKeKeMQEOVVHvWoboCWdK",
+      "name": "おどる ひかり",
+      "artist": "Cody・Lee(李)",
+      "album": "おどる ひかり",
+      "albumArt": "https://i.scdn.co/image/ab67616d0000b27320315dc5e85587b1a833c688",
+      "playedAt": "2026-12-05T05:00:30.206Z",
+      "spotifyUrl": "https://open.spotify.com/track/5vKeKeMQEOVVHvWoboCWdK",
+      "duration": 281296,
+      "previewUrl": ""
+    },
+    {
+      "id": "1FL7eUG80aeUeyMO2N4btN",
+      "name": "Mission: Impossible Theme",
+      "artist": "Michael Giacchino",
+      "album": "Mission: Impossible III (Music From The Original Motion Picture Soundtrack)",
+      "albumArt": "https://i.scdn.co/image/ab67616d0000b273b85f6d3142ef01d48b94480e",
+      "playedAt": "2026-12-05T04:55:45.215Z",
+      "spotifyUrl": "https://open.spotify.com/track/1FL7eUG80aeUeyMO2N4btN",
+      "duration": 51800,
+      "previewUrl": ""
+    },
+    {
+      "id": "6NJQpFNkDCMaRBogIi9sOI",
+      "name": "Bellbottoms",
+      "artist": "The Jon Spencer Blues Explosion",
+      "album": "Orange",
+      "albumArt": "https://i.scdn.co/image/ab67616d0000b2736cda41c43601ec82ed81fd3a",
+      "playedAt": "2026-12-05T04:54:52.833Z",
+      "spotifyUrl": "https://open.spotify.com/track/6NJQpFNkDCMaRBogIi9sOI",
+      "duration": 317986,
+      "previewUrl": ""
+    },
+    {
+      "id": "4LlCnZLrF6Ri7bK5gwrpG5",
+      "name": "呪われた海賊たち",
+      "artist": "Antoine Barry",
+      "album": "パイレーツ・オブ・カリビアン",
+      "albumArt": "https://i.scdn.co/image/ab67616d0000b27359bd349ad0b72ea53d9cfcee",
+      "playedAt": "2026-12-05T04:49:34.400Z",
+      "spotifyUrl": "https://open.spotify.com/track/4LlCnZLrF6Ri7bK5gwrpG5",
+      "duration": 94418,
+      "previewUrl": ""
+    },
+    {
+      "id": "2soMoQzD2HlsVmys7Se3Pq",
+      "name": "The Mandalorian and Grogu",
+      "artist": "Ludwig Göransson",
+      "album": "Star Wars: The Mandalorian and Grogu (Original Motion Picture Soundtrack)",
+      "albumArt": "https://i.scdn.co/image/ab67616d0000b273ee087fe0797e9ac1b880a1c6",
+      "playedAt": "2026-12-05T04:47:59.525Z",
+      "spotifyUrl": "https://open.spotify.com/track/2soMoQzD2HlsVmys7Se3Pq",
+      "duration": 187221,
+      "previewUrl": ""
+    },
+    {
+      "id": "2IE9mgjkkk7Lfj9wgzz8MT",
+      "name": "Suite New Day - from \"Spider-Man: Brand New Day\" Soundtrack",
+      "artist": "Michael Giacchino",
+      "album": "Spider-Man: Brand New Day (Original Motion Picture Soundtrack)",
+      "albumArt": "https://i.scdn.co/image/ab67616d0000b2733b4123d5765f3068a788fa30",
+      "playedAt": "2026-12-05T04:44:51.627Z",
+      "spotifyUrl": "https://open.spotify.com/track/2IE9mgjkkk7Lfj9wgzz8MT",
+      "duration": 374066,
+      "previewUrl": ""
+    },
+    {
+      "id": "1c7alUM5wJn6O0rG3Gio7I",
+      "name": "メリッサ",
+      "artist": "PornoGraffitti",
+      "album": "PORNO GRAFFITTI BEST BLUE'S",
+      "albumArt": "https://i.scdn.co/image/ab67616d0000b27342d99967c387a76d54bed01f",
+      "playedAt": "2026-12-05T04:38:27.192Z",
+      "spotifyUrl": "https://open.spotify.com/track/1c7alUM5wJn6O0rG3Gio7I",
+      "duration": 274773,
+      "previewUrl": ""
+    },
     {
       "id": "7q6NnbDEs8X1SpJEF4FGmT",
       "name": "Cagayake!GIRLS",
@@ -112,17 +200,6 @@
       "previewUrl": ""
     },
     {
-      "id": "5vKeKeMQEOVVHvWoboCWdK",
-      "name": "おどる ひかり",
-      "artist": "Cody・Lee(李)",
-      "album": "おどる ひかり",
-      "albumArt": "https://i.scdn.co/image/ab67616d0000b27320315dc5e85587b1a833c688",
-      "playedAt": "2026-12-04T03:58:14.213Z",
-      "spotifyUrl": "https://open.spotify.com/track/5vKeKeMQEOVVHvWoboCWdK",
-      "duration": 281296,
-      "previewUrl": ""
-    },
-    {
       "id": "10mTwOZfJJZGrqB8LhbkEk",
       "name": "午夜の待ち合わせ",
       "artist": "Hello Sleepwalkers",
@@ -142,17 +219,6 @@
       "playedAt": "2026-12-03T11:47:30.389Z",
       "spotifyUrl": "https://open.spotify.com/track/53Uy2m8yielFV4bkGBybhZ",
       "duration": 233893,
-      "previewUrl": ""
-    },
-    {
-      "id": "2IE9mgjkkk7Lfj9wgzz8MT",
-      "name": "Suite New Day - from \"Spider-Man: Brand New Day\" Soundtrack",
-      "artist": "Michael Giacchino",
-      "album": "Spider-Man: Brand New Day (Original Motion Picture Soundtrack)",
-      "albumArt": "https://i.scdn.co/image/ab67616d0000b2733b4123d5765f3068a788fa30",
-      "playedAt": "2026-12-03T10:57:12.690Z",
-      "spotifyUrl": "https://open.spotify.com/track/2IE9mgjkkk7Lfj9wgzz8MT",
-      "duration": 374066,
       "previewUrl": ""
     },
     {
@@ -263,72 +329,6 @@
       "playedAt": "2026-12-03T09:32:27.214Z",
       "spotifyUrl": "https://open.spotify.com/track/3qLPnTQYkTObObPgncJQyS",
       "duration": 258812,
-      "previewUrl": ""
-    },
-    {
-      "id": "7EvzUhU6zpdJxAsjNQZ1gN",
-      "name": "メニメニマニマニ",
-      "artist": "高宮なすの(CV:鳴海杏子)",
-      "album": "メニメニマニマニ",
-      "albumArt": "https://i.scdn.co/image/ab67616d0000b2738c5d5a9becf242b34babda0a",
-      "playedAt": "2026-12-03T09:28:07.916Z",
-      "spotifyUrl": "https://open.spotify.com/track/7EvzUhU6zpdJxAsjNQZ1gN",
-      "duration": 269173,
-      "previewUrl": ""
-    },
-    {
-      "id": "7HpRzCOpC0AgRJwkxrk5bH",
-      "name": "奇縁ロマンス",
-      "artist": "NANAOAKARI",
-      "album": "奇縁ロマンス",
-      "albumArt": "https://i.scdn.co/image/ab67616d0000b2731d4d5506ac90071d44eba94d",
-      "playedAt": "2026-12-03T08:40:50.787Z",
-      "spotifyUrl": "https://open.spotify.com/track/7HpRzCOpC0AgRJwkxrk5bH",
-      "duration": 221686,
-      "previewUrl": ""
-    },
-    {
-      "id": "4WNU8rNjMnp3NbrUF80aqT",
-      "name": "Walt Disney Pictures - Cover Version",
-      "artist": "Cinescore",
-      "album": "The Film Studio Fanfare Collection",
-      "albumArt": "https://i.scdn.co/image/ab67616d0000b273de1d76f43e79b2cbc6c73598",
-      "playedAt": "2026-12-03T08:04:41.441Z",
-      "spotifyUrl": "https://open.spotify.com/track/4WNU8rNjMnp3NbrUF80aqT",
-      "duration": 34289,
-      "previewUrl": ""
-    },
-    {
-      "id": "0UBUg8NU4XJtQqzTPs8Pkr",
-      "name": "三原色",
-      "artist": "YOASOBI",
-      "album": "THE BOOK 2",
-      "albumArt": "https://i.scdn.co/image/ab67616d0000b2739c3625a413a9a79facea38c2",
-      "playedAt": "2026-12-03T07:50:54.844Z",
-      "spotifyUrl": "https://open.spotify.com/track/0UBUg8NU4XJtQqzTPs8Pkr",
-      "duration": 220253,
-      "previewUrl": ""
-    },
-    {
-      "id": "06XQvnJb53SUYmlWIhUXUi",
-      "name": "怪物",
-      "artist": "YOASOBI",
-      "album": "怪物",
-      "albumArt": "https://i.scdn.co/image/ab67616d0000b273b2efc5e5f5922ca1f1b88928",
-      "playedAt": "2026-12-02T17:18:02.636Z",
-      "spotifyUrl": "https://open.spotify.com/track/06XQvnJb53SUYmlWIhUXUi",
-      "duration": 206000,
-      "previewUrl": ""
-    },
-    {
-      "id": "56xCsaFsih5swf7IZXPYzU",
-      "name": "きゅうくらりん",
-      "artist": "いよわ",
-      "album": "きゅうくらりん",
-      "albumArt": "https://i.scdn.co/image/ab67616d0000b273e094c1bd11b4dde2cba4d8c7",
-      "playedAt": "2026-12-02T10:00:36.505Z",
-      "spotifyUrl": "https://open.spotify.com/track/56xCsaFsih5swf7IZXPYzU",
-      "duration": 217090,
       "previewUrl": ""
     }
   ],
