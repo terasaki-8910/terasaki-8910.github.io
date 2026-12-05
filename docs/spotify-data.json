@@ -1,6 +1,17 @@
 {
-  "lastUpdated": "2026-12-05T14:52:45.825Z",
+  "lastUpdated": "2026-12-05T23:35:45.942Z",
   "tracks": [
+    {
+      "id": "12usPU2WnqgCHAW1EK2dfd",
+      "name": "青のすみか",
+      "artist": "Tatsuya Kitani",
+      "album": "青のすみか",
+      "albumArt": "https://i.scdn.co/image/ab67616d0000b27387d3383ad8d19ab88aa83a4a",
+      "playedAt": "2026-12-05T12:23:27.063Z",
+      "spotifyUrl": "https://open.spotify.com/track/12usPU2WnqgCHAW1EK2dfd",
+      "duration": 196466,
+      "previewUrl": ""
+    },
     {
       "id": "0xvgkFHZV5odJFYOrRpAUO",
       "name": "帰り道",
@@ -318,17 +329,6 @@
       "playedAt": "2026-12-05T05:14:52.926Z",
       "spotifyUrl": "https://open.spotify.com/track/5zydI0vRlMI6mrEKgZR8zq",
       "duration": 255706,
-      "previewUrl": ""
-    },
-    {
-      "id": "17ak2L9hb5BXExDRRZ1owi",
-      "name": "CRAZY NOISY BIZARRE TOWN",
-      "artist": "THE DU",
-      "album": "CRAZY NOISY BIZARRE TOWN",
-      "albumArt": "https://i.scdn.co/image/ab67616d0000b2738bce9414e4ffe90cc7d91363",
-      "playedAt": "2026-12-05T05:10:36.717Z",
-      "spotifyUrl": "https://open.spotify.com/track/17ak2L9hb5BXExDRRZ1owi",
-      "duration": 186720,
       "previewUrl": ""
     }
   ],
