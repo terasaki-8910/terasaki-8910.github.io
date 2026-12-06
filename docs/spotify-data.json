@@ -1,6 +1,50 @@
 {
-  "lastUpdated": "2026-12-05T23:35:45.942Z",
+  "lastUpdated": "2026-12-06T14:51:44.048Z",
   "tracks": [
+    {
+      "id": "30lXCrnKs5TJJOuSVwiQn1",
+      "name": "Zoltraak",
+      "artist": "Evan Call",
+      "album": "TVアニメ『葬送のフリーレン』Original Soundtrack〜Pre-release〜",
+      "albumArt": "https://i.scdn.co/image/ab67616d0000b273eacd9c26eea0155c300d6f8c",
+      "playedAt": "2026-12-06T10:20:32.451Z",
+      "spotifyUrl": "https://open.spotify.com/track/30lXCrnKs5TJJOuSVwiQn1",
+      "duration": 140664,
+      "previewUrl": ""
+    },
+    {
+      "id": "1tzj2vY4twkNmZ5K3DUOPp",
+      "name": "Theme (from \"Spider Man\") [Original Television Series]",
+      "artist": "Michael Giacchino",
+      "album": "Spider-Man: Homecoming (Original Motion Picture Soundtrack)",
+      "albumArt": "https://i.scdn.co/image/ab67616d0000b273f69096c612e959561abe32f4",
+      "playedAt": "2026-12-06T10:18:11.265Z",
+      "spotifyUrl": "https://open.spotify.com/track/1tzj2vY4twkNmZ5K3DUOPp",
+      "duration": 39960,
+      "previewUrl": ""
+    },
+    {
+      "id": "2IE9mgjkkk7Lfj9wgzz8MT",
+      "name": "Suite New Day - from \"Spider-Man: Brand New Day\" Soundtrack",
+      "artist": "Michael Giacchino",
+      "album": "Spider-Man: Brand New Day (Original Motion Picture Soundtrack)",
+      "albumArt": "https://i.scdn.co/image/ab67616d0000b2733b4123d5765f3068a788fa30",
+      "playedAt": "2026-12-06T10:13:20.151Z",
+      "spotifyUrl": "https://open.spotify.com/track/2IE9mgjkkk7Lfj9wgzz8MT",
+      "duration": 374066,
+      "previewUrl": ""
+    },
+    {
+      "id": "4sqVzOGaeEGdWXEcdEyNkU",
+      "name": "Campus mode!! - Instrumental",
+      "artist": "初星学園",
+      "album": "Campus mode!!",
+      "albumArt": "https://i.scdn.co/image/ab67616d0000b27307a3ffd81272310aa692fdf9",
+      "playedAt": "2026-12-06T10:03:46.511Z",
+      "spotifyUrl": "https://open.spotify.com/track/4sqVzOGaeEGdWXEcdEyNkU",
+      "duration": 260015,
+      "previewUrl": ""
+    },
     {
       "id": "12usPU2WnqgCHAW1EK2dfd",
       "name": "青のすみか",
@@ -285,50 +329,6 @@
       "playedAt": "2026-12-05T05:31:21.909Z",
       "spotifyUrl": "https://open.spotify.com/track/7ajpbW6tBpqUI9foCtwlLw",
       "duration": 196235,
-      "previewUrl": ""
-    },
-    {
-      "id": "20ZBpp6gEOpAgFrfLLpI1z",
-      "name": "sister's noise",
-      "artist": "fripSide",
-      "album": "infinite synthesis 2",
-      "albumArt": "https://i.scdn.co/image/ab67616d0000b27318122fff6d832343218f2b75",
-      "playedAt": "2026-12-05T05:28:05.190Z",
-      "spotifyUrl": "https://open.spotify.com/track/20ZBpp6gEOpAgFrfLLpI1z",
-      "duration": 262600,
-      "previewUrl": ""
-    },
-    {
-      "id": "3kUWZiVYJ4YQOl0u7Y1Og8",
-      "name": "カワキヲアメク",
-      "artist": "美波",
-      "album": "カワキヲアメク",
-      "albumArt": "https://i.scdn.co/image/ab67616d0000b2732281f3aa39da2848f25175dd",
-      "playedAt": "2026-12-05T05:23:42.109Z",
-      "spotifyUrl": "https://open.spotify.com/track/3kUWZiVYJ4YQOl0u7Y1Og8",
-      "duration": 251933,
-      "previewUrl": ""
-    },
-    {
-      "id": "5CyHyrAW1RPip3ruorIWyo",
-      "name": "ワガママMIRROR HEART",
-      "artist": "大橋彩香",
-      "album": "PROGRESS",
-      "albumArt": "https://i.scdn.co/image/ab67616d0000b2733ab23da8ed9ed56ccd964fe4",
-      "playedAt": "2026-12-05T05:19:29.615Z",
-      "spotifyUrl": "https://open.spotify.com/track/5CyHyrAW1RPip3ruorIWyo",
-      "duration": 276200,
-      "previewUrl": ""
-    },
-    {
-      "id": "5zydI0vRlMI6mrEKgZR8zq",
-      "name": "そばかす",
-      "artist": "JUDY AND MARY",
-      "album": "THE POWER SOURCE",
-      "albumArt": "https://i.scdn.co/image/ab67616d0000b273cf8805ce8411879bc7673fb6",
-      "playedAt": "2026-12-05T05:14:52.926Z",
-      "spotifyUrl": "https://open.spotify.com/track/5zydI0vRlMI6mrEKgZR8zq",
-      "duration": 255706,
       "previewUrl": ""
     }
   ],
