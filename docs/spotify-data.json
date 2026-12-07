@@ -1,6 +1,50 @@
 {
-  "lastUpdated": "2026-12-06T14:51:44.048Z",
+  "lastUpdated": "2026-12-07T05:06:44.065Z",
   "tracks": [
+    {
+      "id": "6BfvXZeFMQan4nSKT6tiRI",
+      "name": "I Love NYC",
+      "artist": "Andrew W.K.",
+      "album": "I Get Wet",
+      "albumArt": "https://i.scdn.co/image/ab67616d0000b273e4d5b8415d3861bba6572673",
+      "playedAt": "2026-12-07T05:02:47.815Z",
+      "spotifyUrl": "https://open.spotify.com/track/6BfvXZeFMQan4nSKT6tiRI",
+      "duration": 191200,
+      "previewUrl": ""
+    },
+    {
+      "id": "57d3ORRrQ1kj1HuHjtZOrW",
+      "name": "CAN-VERSE",
+      "artist": "花譜, ORESAMA",
+      "album": "CAN-VERSE",
+      "albumArt": "https://i.scdn.co/image/ab67616d0000b273d04b6503c2f1ef902211cbfb",
+      "playedAt": "2026-12-07T04:58:59.124Z",
+      "spotifyUrl": "https://open.spotify.com/track/57d3ORRrQ1kj1HuHjtZOrW",
+      "duration": 227509,
+      "previewUrl": ""
+    },
+    {
+      "id": "1C1skAeFtnguXNlCYRQoCr",
+      "name": "ブレインロット",
+      "artist": "東京真中",
+      "album": "ブレインロット",
+      "albumArt": "https://i.scdn.co/image/ab67616d0000b273b473edd75d43dfd41d68b2d7",
+      "playedAt": "2026-12-07T04:54:08.036Z",
+      "spotifyUrl": "https://open.spotify.com/track/1C1skAeFtnguXNlCYRQoCr",
+      "duration": 122888,
+      "previewUrl": ""
+    },
+    {
+      "id": "10Eyo4juZQFthKqlJgGMdp",
+      "name": "怪盗",
+      "artist": "back number",
+      "album": "怪盗",
+      "albumArt": "https://i.scdn.co/image/ab67616d0000b273ae51734d04ef431b65a09a9a",
+      "playedAt": "2026-12-07T04:49:57.180Z",
+      "spotifyUrl": "https://open.spotify.com/track/10Eyo4juZQFthKqlJgGMdp",
+      "duration": 196226,
+      "previewUrl": ""
+    },
     {
       "id": "30lXCrnKs5TJJOuSVwiQn1",
       "name": "Zoltraak",
@@ -87,17 +131,6 @@
       "playedAt": "2026-12-05T08:08:28.776Z",
       "spotifyUrl": "https://open.spotify.com/track/6Vh03bkEfXqekWp7Y1UBRb",
       "duration": 200213,
-      "previewUrl": ""
-    },
-    {
-      "id": "6BfvXZeFMQan4nSKT6tiRI",
-      "name": "I Love NYC",
-      "artist": "Andrew W.K.",
-      "album": "I Get Wet",
-      "albumArt": "https://i.scdn.co/image/ab67616d0000b273e4d5b8415d3861bba6572673",
-      "playedAt": "2026-12-05T08:05:08.058Z",
-      "spotifyUrl": "https://open.spotify.com/track/6BfvXZeFMQan4nSKT6tiRI",
-      "duration": 191200,
       "previewUrl": ""
     },
     {
@@ -244,17 +277,6 @@
       "previewUrl": ""
     },
     {
-      "id": "57d3ORRrQ1kj1HuHjtZOrW",
-      "name": "CAN-VERSE",
-      "artist": "花譜, ORESAMA",
-      "album": "CAN-VERSE",
-      "albumArt": "https://i.scdn.co/image/ab67616d0000b273d04b6503c2f1ef902211cbfb",
-      "playedAt": "2026-12-05T06:44:34.814Z",
-      "spotifyUrl": "https://open.spotify.com/track/57d3ORRrQ1kj1HuHjtZOrW",
-      "duration": 227509,
-      "previewUrl": ""
-    },
-    {
       "id": "1oKoTnf5bERKjEiobXAuyN",
       "name": "summertime",
       "artist": "cinnamons, evening cinema",
@@ -307,28 +329,6 @@
       "playedAt": "2026-12-05T05:44:45.338Z",
       "spotifyUrl": "https://open.spotify.com/track/5zs4EN2bPqsDLk0YtPwus3",
       "duration": 199995,
-      "previewUrl": ""
-    },
-    {
-      "id": "1HdqMIGjLm8wkL4vWDcFPm",
-      "name": "スパークル",
-      "artist": "RADWIMPS",
-      "album": "人間開花",
-      "albumArt": "https://i.scdn.co/image/ab67616d0000b2731b70a19a834b7f15d33fe523",
-      "playedAt": "2026-12-05T05:38:12.607Z",
-      "spotifyUrl": "https://open.spotify.com/track/1HdqMIGjLm8wkL4vWDcFPm",
-      "duration": 410213,
-      "previewUrl": ""
-    },
-    {
-      "id": "7ajpbW6tBpqUI9foCtwlLw",
-      "name": "祝福",
-      "artist": "YOASOBI",
-      "album": "祝福",
-      "albumArt": "https://i.scdn.co/image/ab67616d0000b273c5993ff2f059a0a5a7f6270b",
-      "playedAt": "2026-12-05T05:31:21.909Z",
-      "spotifyUrl": "https://open.spotify.com/track/7ajpbW6tBpqUI9foCtwlLw",
-      "duration": 196235,
       "previewUrl": ""
     }
   ],
