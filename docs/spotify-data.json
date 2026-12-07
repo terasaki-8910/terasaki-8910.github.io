@@ -1,6 +1,72 @@
 {
-  "lastUpdated": "2026-12-07T05:06:44.065Z",
+  "lastUpdated": "2026-12-07T17:50:38.121Z",
   "tracks": [
+    {
+      "id": "7ejV5C1FCdNRRpasay9auU",
+      "name": "ロスト・デリュージョン",
+      "artist": "フロクロ",
+      "album": "ロスト・デリュージョン",
+      "albumArt": "https://i.scdn.co/image/ab67616d0000b2736ec6aae46f3246ee168c4769",
+      "playedAt": "2026-12-07T14:33:47.159Z",
+      "spotifyUrl": "https://open.spotify.com/track/7ejV5C1FCdNRRpasay9auU",
+      "duration": 186624,
+      "previewUrl": ""
+    },
+    {
+      "id": "5Y5ogKERtztymte4p1Jc93",
+      "name": "staple stable",
+      "artist": "物語シリーズ",
+      "album": "歌物語 Special Edition",
+      "albumArt": "https://i.scdn.co/image/ab67616d0000b2735e1df8ec8f6466df02ca9864",
+      "playedAt": "2026-12-07T10:00:22.524Z",
+      "spotifyUrl": "https://open.spotify.com/track/5Y5ogKERtztymte4p1Jc93",
+      "duration": 275266,
+      "previewUrl": ""
+    },
+    {
+      "id": "6v6nuS1DyxZmsATPVrVMEV",
+      "name": "あの日タイムマシン",
+      "artist": "Long Shot Party",
+      "album": "あの日タイムマシン",
+      "albumArt": "https://i.scdn.co/image/ab67616d0000b273d4042a5f04e9f2f9ec246101",
+      "playedAt": "2026-12-07T09:55:46.925Z",
+      "spotifyUrl": "https://open.spotify.com/track/6v6nuS1DyxZmsATPVrVMEV",
+      "duration": 238386,
+      "previewUrl": ""
+    },
+    {
+      "id": "0K8HZrpxySH9R001UPv8H5",
+      "name": "青い栞",
+      "artist": "Galileo Galilei",
+      "album": "サークルゲーム",
+      "albumArt": "https://i.scdn.co/image/ab67616d0000b27302536be14625a6688fa82466",
+      "playedAt": "2026-12-07T09:51:48.002Z",
+      "spotifyUrl": "https://open.spotify.com/track/0K8HZrpxySH9R001UPv8H5",
+      "duration": 338960,
+      "previewUrl": ""
+    },
+    {
+      "id": "4zH2qPi7heZjwZFS3PHgym",
+      "name": "アイウエ",
+      "artist": "MAISONdes, 美波, SAKURAmoti",
+      "album": "Noisy Love Songs - MAISONdes × URUSEIYATSURA Complete Collection -",
+      "albumArt": "https://i.scdn.co/image/ab67616d0000b27363b020b48d90b2a3c8fd9f45",
+      "playedAt": "2026-12-07T09:46:08.515Z",
+      "spotifyUrl": "https://open.spotify.com/track/4zH2qPi7heZjwZFS3PHgym",
+      "duration": 224066,
+      "previewUrl": ""
+    },
+    {
+      "id": "4q57oGT90FfPHf7vWp32Ho",
+      "name": "Judas",
+      "artist": "Lady Gaga",
+      "album": "Born This Way (Japan Special Edition Version)",
+      "albumArt": "https://i.scdn.co/image/ab67616d0000b2736d2bc35812c2d7f67d110e48",
+      "playedAt": "2026-12-07T05:06:57.380Z",
+      "spotifyUrl": "https://open.spotify.com/track/4q57oGT90FfPHf7vWp32Ho",
+      "duration": 249066,
+      "previewUrl": ""
+    },
     {
       "id": "6BfvXZeFMQan4nSKT6tiRI",
       "name": "I Love NYC",
@@ -263,72 +329,6 @@
       "playedAt": "2026-12-05T06:53:10.267Z",
       "spotifyUrl": "https://open.spotify.com/track/0GWNtMohuYUEHVZ40tcnHF",
       "duration": 238986,
-      "previewUrl": ""
-    },
-    {
-      "id": "5657i1LbjJ0HhJW23VcOT1",
-      "name": "My Soul, Your Beats!",
-      "artist": "Lia, VISUAL ARTS / Key",
-      "album": "My Soul, Your Beats!/Brave Song",
-      "albumArt": "https://i.scdn.co/image/ab67616d0000b27362ddd6f5ee9d075ea85af148",
-      "playedAt": "2026-12-05T06:49:10.774Z",
-      "spotifyUrl": "https://open.spotify.com/track/5657i1LbjJ0HhJW23VcOT1",
-      "duration": 275480,
-      "previewUrl": ""
-    },
-    {
-      "id": "1oKoTnf5bERKjEiobXAuyN",
-      "name": "summertime",
-      "artist": "cinnamons, evening cinema",
-      "album": "summertime",
-      "albumArt": "https://i.scdn.co/image/ab67616d0000b27364ba61907bffa667fae5ca4d",
-      "playedAt": "2026-12-05T06:40:46.851Z",
-      "spotifyUrl": "https://open.spotify.com/track/1oKoTnf5bERKjEiobXAuyN",
-      "duration": 251818,
-      "previewUrl": ""
-    },
-    {
-      "id": "5Olqp0fKkKQtu73jTtnPzC",
-      "name": "ウェカピポ",
-      "artist": "SOUL'd OUT",
-      "album": "SOUL'd OUT",
-      "albumArt": "https://i.scdn.co/image/ab67616d0000b273288fac96cc3e1e55d31143c6",
-      "playedAt": "2026-12-05T06:36:34.477Z",
-      "spotifyUrl": "https://open.spotify.com/track/5Olqp0fKkKQtu73jTtnPzC",
-      "duration": 250760,
-      "previewUrl": ""
-    },
-    {
-      "id": "6WMeDp0t2UJmy21PRKAOzx",
-      "name": "ヒトリゴト",
-      "artist": "ClariS",
-      "album": "ヒトリゴト",
-      "albumArt": "https://i.scdn.co/image/ab67616d0000b27334257c272ad39c28b6562e0f",
-      "playedAt": "2026-12-05T06:32:23.264Z",
-      "spotifyUrl": "https://open.spotify.com/track/6WMeDp0t2UJmy21PRKAOzx",
-      "duration": 235093,
-      "previewUrl": ""
-    },
-    {
-      "id": "64FVtsFlWHDlUb2usNeeZD",
-      "name": "ハナノイロ",
-      "artist": "nano.RIPE",
-      "album": "星の夜の脈の音の",
-      "albumArt": "https://i.scdn.co/image/ab67616d0000b273ff815a2f3f79698da364a481",
-      "playedAt": "2026-12-05T06:28:23.828Z",
-      "spotifyUrl": "https://open.spotify.com/track/64FVtsFlWHDlUb2usNeeZD",
-      "duration": 245933,
-      "previewUrl": ""
-    },
-    {
-      "id": "5zs4EN2bPqsDLk0YtPwus3",
-      "name": "心予報",
-      "artist": "Eve",
-      "album": "心予報",
-      "albumArt": "https://i.scdn.co/image/ab67616d0000b273731dd7eafee4d6e06d328583",
-      "playedAt": "2026-12-05T05:44:45.338Z",
-      "spotifyUrl": "https://open.spotify.com/track/5zs4EN2bPqsDLk0YtPwus3",
-      "duration": 199995,
       "previewUrl": ""
     }
   ],
