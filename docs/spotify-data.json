@@ -1,6 +1,28 @@
 {
-  "lastUpdated": "2026-12-07T17:50:38.121Z",
+  "lastUpdated": "2026-12-08T05:53:13.507Z",
   "tracks": [
+    {
+      "id": "1yT8dOE9VJfZFcYuVCEEF8",
+      "name": "One Shot",
+      "artist": "Alan Silvestri",
+      "album": "Avengers: Endgame (Original Motion Picture Soundtrack)",
+      "albumArt": "https://i.scdn.co/image/ab67616d0000b273ba70a3f1cc9aebbbc1fdfee1",
+      "playedAt": "2026-12-08T05:51:49.866Z",
+      "spotifyUrl": "https://open.spotify.com/track/1yT8dOE9VJfZFcYuVCEEF8",
+      "duration": 124173,
+      "previewUrl": ""
+    },
+    {
+      "id": "1F29bI3OCBrObJ9SZBIAOc",
+      "name": "Training The Supersoldier",
+      "artist": "Alan Silvestri",
+      "album": "Captain America: The First Avenger",
+      "albumArt": "https://i.scdn.co/image/ab67616d0000b273ef529a395ac460e574838673",
+      "playedAt": "2026-12-08T05:49:45.244Z",
+      "spotifyUrl": "https://open.spotify.com/track/1F29bI3OCBrObJ9SZBIAOc",
+      "duration": 66986,
+      "previewUrl": ""
+    },
     {
       "id": "7ejV5C1FCdNRRpasay9auU",
       "name": "ロスト・デリュージョン",
@@ -307,28 +329,6 @@
       "playedAt": "2026-12-05T07:05:17.065Z",
       "spotifyUrl": "https://open.spotify.com/track/4MW6Ub6yhcptOm4rK8h9aH",
       "duration": 216026,
-      "previewUrl": ""
-    },
-    {
-      "id": "2g1k9DguVUrZSPIVzcphlQ",
-      "name": "恋は渾沌の隷也",
-      "artist": "Ushirokarahaiyoritai G",
-      "album": "恋は渾沌の隷也",
-      "albumArt": "https://i.scdn.co/image/ab67616d0000b2732f2c2e38759d3898cffd9a61",
-      "playedAt": "2026-12-05T06:57:09.676Z",
-      "spotifyUrl": "https://open.spotify.com/track/2g1k9DguVUrZSPIVzcphlQ",
-      "duration": 238853,
-      "previewUrl": ""
-    },
-    {
-      "id": "0GWNtMohuYUEHVZ40tcnHF",
-      "name": "SPECIALZ",
-      "artist": "King Gnu",
-      "album": "SPECIALZ",
-      "albumArt": "https://i.scdn.co/image/ab67616d0000b2734ad6e7ba87518d193e08e578",
-      "playedAt": "2026-12-05T06:53:10.267Z",
-      "spotifyUrl": "https://open.spotify.com/track/0GWNtMohuYUEHVZ40tcnHF",
-      "duration": 238986,
       "previewUrl": ""
     }
   ],
