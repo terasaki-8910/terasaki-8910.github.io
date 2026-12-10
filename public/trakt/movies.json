@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T04:16:04.275Z",
+  "generatedAt": "2026-12-10T08:30:22.296Z",
   "user": "masatoT",
   "watched": [
     {
@@ -1247,6 +1247,38 @@
       },
       "plays": 9,
       "lastWatchedAt": "2026-10-11T12:01:00.000Z",
+      "recordedOrder": null,
+      "rating": null,
+      "ratedAt": null
+    },
+    {
+      "type": "show",
+      "kind": "anime",
+      "trakt": 42285,
+      "tmdb": 42509,
+      "slug": "steins-gate",
+      "year": 2011,
+      "released": "2011-04-06",
+      "traktTitle": "Steins;Gate",
+      "details": {
+        "poster": "/6iysgZr6Upm5RlAlVFo5f4D9euu.jpg",
+        "genres": [
+          "アニメーション",
+          "Sci-Fi & Fantasy",
+          "謎",
+          "コメディ"
+        ],
+        "overview": "舞台は2010年夏の秋葉原。厨二病から抜け出せない大学生である岡部倫太郎は、「未来ガジェット研究所」を立ち上げ、用途不明の発明品を日々生み出していた。 だが、ある日、偶然にも過去へとメールが送れる「タイムマシン」を作り出す。 世紀の発明と興奮を抑えきれずに、興味本位で過去への干渉を繰り返す。 その結果、世界を巻き込む大きな悲劇が、岡部たちに訪れることになるのだが… 悲劇を回避するために、岡部の孤独な戦いが始まる。果たして彼は、運命を乗り越えることができるのか！？",
+        "overviewLang": "ja",
+        "title": "STEINS;GATE",
+        "originalTitle": "Steins;Gate",
+        "runtime": 24,
+        "releaseDate": "2011-04-06",
+        "seasons": 1,
+        "episodes": 24
+      },
+      "plays": 1,
+      "lastWatchedAt": "2026-12-09T05:50:00.000Z",
       "recordedOrder": null,
       "rating": null,
       "ratedAt": null
@@ -3296,7 +3328,7 @@
         "episodes": 13
       },
       "plays": 13,
-      "lastWatchedAt": "2026-12-07T14:08:00.000Z",
+      "lastWatchedAt": "2026-12-09T16:04:00.000Z",
       "recordedOrder": null,
       "rating": 10,
       "ratedAt": "2026-12-03T09:25:59.000Z"
@@ -4478,35 +4510,6 @@
         "releaseDate": "2011-03-17"
       },
       "listedAt": "2026-12-02T09:15:14.000Z",
-      "rating": null
-    },
-    {
-      "type": "show",
-      "kind": "anime",
-      "trakt": 42285,
-      "tmdb": 42509,
-      "slug": "steins-gate",
-      "year": 2011,
-      "released": "2011-04-06",
-      "traktTitle": "Steins;Gate",
-      "details": {
-        "poster": "/6iysgZr6Upm5RlAlVFo5f4D9euu.jpg",
-        "genres": [
-          "アニメーション",
-          "Sci-Fi & Fantasy",
-          "謎",
-          "コメディ"
-        ],
-        "overview": "舞台は2010年夏の秋葉原。厨二病から抜け出せない大学生である岡部倫太郎は、「未来ガジェット研究所」を立ち上げ、用途不明の発明品を日々生み出していた。 だが、ある日、偶然にも過去へとメールが送れる「タイムマシン」を作り出す。 世紀の発明と興奮を抑えきれずに、興味本位で過去への干渉を繰り返す。 その結果、世界を巻き込む大きな悲劇が、岡部たちに訪れることになるのだが… 悲劇を回避するために、岡部の孤独な戦いが始まる。果たして彼は、運命を乗り越えることができるのか！？",
-        "overviewLang": "ja",
-        "title": "STEINS;GATE",
-        "originalTitle": "Steins;Gate",
-        "runtime": 24,
-        "releaseDate": "2011-04-06",
-        "seasons": 1,
-        "episodes": 24
-      },
-      "listedAt": "2026-11-27T05:55:43.000Z",
       "rating": null
     },
     {
