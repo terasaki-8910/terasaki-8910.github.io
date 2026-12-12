@@ -1,47 +1,8 @@
 {
-  "lastUpdated": "2026-12-11T19:12:59.813Z",
+  "lastUpdated": "2026-12-12T17:54:22.916Z",
   "login": "terasaki-8910",
   "totalContributions": 3244,
   "weeks": [
-    {
-      "contributionDays": [
-        {
-          "date": "2025-12-07",
-          "contributionCount": 0,
-          "color": "#ebedf0"
-        },
-        {
-          "date": "2025-12-08",
-          "contributionCount": 0,
-          "color": "#ebedf0"
-        },
-        {
-          "date": "2025-12-09",
-          "contributionCount": 0,
-          "color": "#ebedf0"
-        },
-        {
-          "date": "2025-12-10",
-          "contributionCount": 0,
-          "color": "#ebedf0"
-        },
-        {
-          "date": "2025-12-11",
-          "contributionCount": 0,
-          "color": "#ebedf0"
-        },
-        {
-          "date": "2025-12-12",
-          "contributionCount": 0,
-          "color": "#ebedf0"
-        },
-        {
-          "date": "2025-12-13",
-          "contributionCount": 1,
-          "color": "#9be9a8"
-        }
-      ]
-    },
     {
       "contributionDays": [
         {
@@ -2069,44 +2030,18 @@
           "color": "#ebedf0"
         }
       ]
+    },
+    {
+      "contributionDays": [
+        {
+          "date": "2026-12-13",
+          "contributionCount": 0,
+          "color": "#ebedf0"
+        }
+      ]
     }
   ],
   "days": [
-    {
-      "date": "2025-12-07",
-      "contributionCount": 0,
-      "color": "#ebedf0"
-    },
-    {
-      "date": "2025-12-08",
-      "contributionCount": 0,
-      "color": "#ebedf0"
-    },
-    {
-      "date": "2025-12-09",
-      "contributionCount": 0,
-      "color": "#ebedf0"
-    },
-    {
-      "date": "2025-12-10",
-      "contributionCount": 0,
-      "color": "#ebedf0"
-    },
-    {
-      "date": "2025-12-11",
-      "contributionCount": 0,
-      "color": "#ebedf0"
-    },
-    {
-      "date": "2025-12-12",
-      "contributionCount": 0,
-      "color": "#ebedf0"
-    },
-    {
-      "date": "2025-12-13",
-      "contributionCount": 1,
-      "color": "#9be9a8"
-    },
     {
       "date": "2025-12-14",
       "contributionCount": 0,
@@ -3924,6 +3859,11 @@
     },
     {
       "date": "2026-12-12",
+      "contributionCount": 0,
+      "color": "#ebedf0"
+    },
+    {
+      "date": "2026-12-13",
       "contributionCount": 0,
       "color": "#ebedf0"
     }
