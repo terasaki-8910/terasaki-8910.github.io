@@ -1,20 +1,12 @@
 {
-  "lastUpdated": "2026-12-11T09:05:58.387Z",
+  "lastUpdated": "2026-12-12T05:43:55.314Z",
   "player": {
     "personaname": "masa669a",
     "avatarUrl": "https://avatars.steamstatic.com/3bfbc1d2795d6c6c4e7bfd5f05132fa8010d68c8_full.jpg",
     "profileUrl": "https://steamcommunity.com/id/modadadadaaaagnsb/"
   },
   "ownedGamesCount": 52,
-  "recentlyPlayed": [
-    {
-      "appid": 2717220,
-      "name": "雀魂 -じゃんたま-",
-      "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/2717220/eb4606d3c5887c5cbf42974f7ef4cee7530c9860.jpg",
-      "playtime2weeksMinutes": 110,
-      "playtimeForeverMinutes": 860
-    }
-  ],
+  "recentlyPlayed": [],
   "library": [
     {
       "appid": 1449850,
@@ -457,7 +449,7 @@
           "description": "Caught 90 kinds of Pals",
           "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1623730/1e563b90a76ab22e938ddac69e039311cd129ab8.jpg",
           "unlockedAt": "2024-02-02T11:36:25.000Z",
-          "percent": 45.2
+          "percent": 45.3
         },
         {
           "name": "Hillside Sovereign",
