@@ -1,13 +1,24 @@
 {
-  "lastUpdated": "2026-12-16T08:14:42.303Z",
+  "lastUpdated": "2026-12-16T20:33:29.511Z",
   "tracks": [
+    {
+      "id": "4cPwi7lcWxRQNEb4xC77fC",
+      "name": "TAIDADA",
+      "artist": "ZUTOMAYO",
+      "album": "TAIDADA",
+      "albumArt": "https://i.scdn.co/image/ab67616d0000b273b0af801025f43d05000913a9",
+      "playedAt": "2026-12-16T13:31:35.212Z",
+      "spotifyUrl": "https://open.spotify.com/track/4cPwi7lcWxRQNEb4xC77fC",
+      "duration": 226026,
+      "previewUrl": ""
+    },
     {
       "id": "35FZOpWTDoUSQFR7tLR7ks",
       "name": "丘にいる",
       "artist": "Kabanagu",
       "album": "図の図",
       "albumArt": "https://i.scdn.co/image/ab67616d0000b273a41280f8395c3226ee240e23",
-      "playedAt": "2026-12-16T07:09:08.406Z",
+      "playedAt": "2026-12-16T09:04:29.627Z",
       "spotifyUrl": "https://open.spotify.com/track/35FZOpWTDoUSQFR7tLR7ks",
       "duration": 149130,
       "previewUrl": ""
@@ -318,17 +329,6 @@
       "playedAt": "2026-12-15T10:37:14.542Z",
       "spotifyUrl": "https://open.spotify.com/track/5zc1HxKqQjGf9j46p1JM5P",
       "duration": 154421,
-      "previewUrl": ""
-    },
-    {
-      "id": "03xt11xuwiqUQBMYKwEWKz",
-      "name": "モニタリング (feat. 初音ミク)",
-      "artist": "DECO*27, Hatsune Miku",
-      "album": "TRANSFORM",
-      "albumArt": "https://i.scdn.co/image/ab67616d0000b273b7e849ad4bf6a4089757a8a9",
-      "playedAt": "2026-12-15T10:34:39.546Z",
-      "spotifyUrl": "https://open.spotify.com/track/03xt11xuwiqUQBMYKwEWKz",
-      "duration": 176960,
       "previewUrl": ""
     }
   ],
