@@ -1,6 +1,39 @@
 {
-  "lastUpdated": "2026-12-17T12:02:47.864Z",
+  "lastUpdated": "2026-12-17T21:36:38.407Z",
   "tracks": [
+    {
+      "id": "4MW6Ub6yhcptOm4rK8h9aH",
+      "name": "ぴ",
+      "artist": "NANAOAKARI",
+      "album": "ぴ",
+      "albumArt": "https://i.scdn.co/image/ab67616d0000b273adffc1f50e1727bf745dd661",
+      "playedAt": "2026-12-17T16:16:50.257Z",
+      "spotifyUrl": "https://open.spotify.com/track/4MW6Ub6yhcptOm4rK8h9aH",
+      "duration": 216026,
+      "previewUrl": ""
+    },
+    {
+      "id": "7ejV5C1FCdNRRpasay9auU",
+      "name": "ロスト・デリュージョン",
+      "artist": "フロクロ",
+      "album": "ロスト・デリュージョン",
+      "albumArt": "https://i.scdn.co/image/ab67616d0000b2736ec6aae46f3246ee168c4769",
+      "playedAt": "2026-12-17T16:08:32.808Z",
+      "spotifyUrl": "https://open.spotify.com/track/7ejV5C1FCdNRRpasay9auU",
+      "duration": 186624,
+      "previewUrl": ""
+    },
+    {
+      "id": "0cKzdSLtXsDr71IwIFsFom",
+      "name": "ちっちゃな私",
+      "artist": "マサラダ",
+      "album": "ちっちゃな私",
+      "albumArt": "https://i.scdn.co/image/ab67616d0000b273e383956831d273035f68c267",
+      "playedAt": "2026-12-17T12:51:51.748Z",
+      "spotifyUrl": "https://open.spotify.com/track/0cKzdSLtXsDr71IwIFsFom",
+      "duration": 229970,
+      "previewUrl": ""
+    },
     {
       "id": "7996vwXg0kRNxpIfa4zNEm",
       "name": "目撃！テト31世 (feat. 重音テト & 雨衣)",
@@ -10,28 +43,6 @@
       "playedAt": "2026-12-17T11:40:23.060Z",
       "spotifyUrl": "https://open.spotify.com/track/7996vwXg0kRNxpIfa4zNEm",
       "duration": 141871,
-      "previewUrl": ""
-    },
-    {
-      "id": "0cKzdSLtXsDr71IwIFsFom",
-      "name": "ちっちゃな私",
-      "artist": "マサラダ",
-      "album": "ちっちゃな私",
-      "albumArt": "https://i.scdn.co/image/ab67616d0000b273e383956831d273035f68c267",
-      "playedAt": "2026-12-17T11:38:00.664Z",
-      "spotifyUrl": "https://open.spotify.com/track/0cKzdSLtXsDr71IwIFsFom",
-      "duration": 229970,
-      "previewUrl": ""
-    },
-    {
-      "id": "7ejV5C1FCdNRRpasay9auU",
-      "name": "ロスト・デリュージョン",
-      "artist": "フロクロ",
-      "album": "ロスト・デリュージョン",
-      "albumArt": "https://i.scdn.co/image/ab67616d0000b2736ec6aae46f3246ee168c4769",
-      "playedAt": "2026-12-17T10:04:18.497Z",
-      "spotifyUrl": "https://open.spotify.com/track/7ejV5C1FCdNRRpasay9auU",
-      "duration": 186624,
       "previewUrl": ""
     },
     {
@@ -318,17 +329,6 @@
       "playedAt": "2026-12-17T01:00:59.161Z",
       "spotifyUrl": "https://open.spotify.com/track/6NYbDTmstd7JSUWl2hVBqR",
       "duration": 229133,
-      "previewUrl": ""
-    },
-    {
-      "id": "4cPwi7lcWxRQNEb4xC77fC",
-      "name": "TAIDADA",
-      "artist": "ZUTOMAYO",
-      "album": "TAIDADA",
-      "albumArt": "https://i.scdn.co/image/ab67616d0000b273b0af801025f43d05000913a9",
-      "playedAt": "2026-12-16T13:31:35.212Z",
-      "spotifyUrl": "https://open.spotify.com/track/4cPwi7lcWxRQNEb4xC77fC",
-      "duration": 226026,
       "previewUrl": ""
     }
   ],
