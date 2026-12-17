@@ -1,6 +1,182 @@
 {
-  "lastUpdated": "2026-12-16T20:33:29.511Z",
+  "lastUpdated": "2026-12-17T03:51:47.348Z",
   "tracks": [
+    {
+      "id": "6UN73IYd0hZxLi8wFPMQij",
+      "name": "Players",
+      "artist": "Coi Leray",
+      "album": "Players",
+      "albumArt": "https://i.scdn.co/image/ab67616d0000b2735626453d29a0124dea22fb1b",
+      "playedAt": "2026-12-17T02:09:16.481Z",
+      "spotifyUrl": "https://open.spotify.com/track/6UN73IYd0hZxLi8wFPMQij",
+      "duration": 139560,
+      "previewUrl": ""
+    },
+    {
+      "id": "70TGNwQDvF5b6GQWlYPr8p",
+      "name": "BAND4BAND (feat. Lil Baby)",
+      "artist": "Central Cee, Lil Baby",
+      "album": "CAN'T RUSH GREATNESS",
+      "albumArt": "https://i.scdn.co/image/ab67616d0000b27358513cbc1bba4cd4c5f472ce",
+      "playedAt": "2026-12-17T02:06:56.378Z",
+      "spotifyUrl": "https://open.spotify.com/track/70TGNwQDvF5b6GQWlYPr8p",
+      "duration": 140720,
+      "previewUrl": ""
+    },
+    {
+      "id": "27NovPIUIRrOZoCHxABJwK",
+      "name": "INDUSTRY BABY (feat. Jack Harlow)",
+      "artist": "Lil Nas X, Jack Harlow",
+      "album": "INDUSTRY BABY (feat. Jack Harlow)",
+      "albumArt": "https://i.scdn.co/image/ab67616d0000b2738a09f10b028a8bb55bfed9b8",
+      "playedAt": "2026-12-17T02:04:35.151Z",
+      "spotifyUrl": "https://open.spotify.com/track/27NovPIUIRrOZoCHxABJwK",
+      "duration": 212000,
+      "previewUrl": ""
+    },
+    {
+      "id": "1YXot2MLAG9sttepCtBRM7",
+      "name": "踊り子",
+      "artist": "Vaundy",
+      "album": "replica",
+      "albumArt": "https://i.scdn.co/image/ab67616d0000b273e0c3a68b9981c2e7b25f9737",
+      "playedAt": "2026-12-17T01:53:01.226Z",
+      "spotifyUrl": "https://open.spotify.com/track/1YXot2MLAG9sttepCtBRM7",
+      "duration": 229328,
+      "previewUrl": ""
+    },
+    {
+      "id": "35FZOpWTDoUSQFR7tLR7ks",
+      "name": "丘にいる",
+      "artist": "Kabanagu",
+      "album": "図の図",
+      "albumArt": "https://i.scdn.co/image/ab67616d0000b273a41280f8395c3226ee240e23",
+      "playedAt": "2026-12-17T01:46:42.644Z",
+      "spotifyUrl": "https://open.spotify.com/track/35FZOpWTDoUSQFR7tLR7ks",
+      "duration": 149130,
+      "previewUrl": ""
+    },
+    {
+      "id": "2Zb7wnGUnNPCas2E0wWSQ5",
+      "name": "Ni**as In Paris",
+      "artist": "JAŸ-Z, Kanye West",
+      "album": "Watch The Throne (Deluxe)",
+      "albumArt": "https://i.scdn.co/image/ab67616d0000b27370cf055d00ab1ec0290d3d5a",
+      "playedAt": "2026-12-17T01:46:11.359Z",
+      "spotifyUrl": "https://open.spotify.com/track/2Zb7wnGUnNPCas2E0wWSQ5",
+      "duration": 219333,
+      "previewUrl": ""
+    },
+    {
+      "id": "3zkyus0njMCL6phZmNNEeN",
+      "name": "LET GO",
+      "artist": "Central Cee",
+      "album": "LET GO",
+      "albumArt": "https://i.scdn.co/image/ab67616d0000b273a34b1f605e894e688b3184f2",
+      "playedAt": "2026-12-17T01:31:51.976Z",
+      "spotifyUrl": "https://open.spotify.com/track/3zkyus0njMCL6phZmNNEeN",
+      "duration": 174246,
+      "previewUrl": ""
+    },
+    {
+      "id": "3yfqSUWxFvZELEM4PmlwIR",
+      "name": "The Real Slim Shady",
+      "artist": "Eminem",
+      "album": "The Marshall Mathers LP",
+      "albumArt": "https://i.scdn.co/image/ab67616d0000b273dbb3dd82da45b7d7f31b1b42",
+      "playedAt": "2026-12-17T01:28:47.007Z",
+      "spotifyUrl": "https://open.spotify.com/track/3yfqSUWxFvZELEM4PmlwIR",
+      "duration": 284200,
+      "previewUrl": ""
+    },
+    {
+      "id": "4xhsWYTOGcal8zt0J161CU",
+      "name": "Lovin On Me",
+      "artist": "Jack Harlow",
+      "album": "Lovin On Me",
+      "albumArt": "https://i.scdn.co/image/ab67616d0000b2733a5390aae0708eefa335b4bf",
+      "playedAt": "2026-12-17T01:24:02.312Z",
+      "spotifyUrl": "https://open.spotify.com/track/4xhsWYTOGcal8zt0J161CU",
+      "duration": 138411,
+      "previewUrl": ""
+    },
+    {
+      "id": "722tgOgdIbNe3BEyLnejw4",
+      "name": "Black Skinhead",
+      "artist": "Kanye West",
+      "album": "Yeezus",
+      "albumArt": "https://i.scdn.co/image/ab67616d0000b2731dacfbc31cc873d132958af9",
+      "playedAt": "2026-12-17T01:21:43.394Z",
+      "spotifyUrl": "https://open.spotify.com/track/722tgOgdIbNe3BEyLnejw4",
+      "duration": 188013,
+      "previewUrl": ""
+    },
+    {
+      "id": "5w3CtwPT5e0k8zg2LyjvNN",
+      "name": "Commitment Issues",
+      "artist": "Central Cee",
+      "album": "Commitment Issues",
+      "albumArt": "https://i.scdn.co/image/ab67616d0000b2733f0ffedb55fde5b0be289d7d",
+      "playedAt": "2026-12-17T01:15:11.936Z",
+      "spotifyUrl": "https://open.spotify.com/track/5w3CtwPT5e0k8zg2LyjvNN",
+      "duration": 150663,
+      "previewUrl": ""
+    },
+    {
+      "id": "2MbdDtCv5LUVjYy9RuGTgC",
+      "name": "WHATS POPPIN (feat. DaBaby, Tory Lanez & Lil Wayne) - Remix",
+      "artist": "Jack Harlow, Tory Lanez, DaBaby, Lil Wayne",
+      "album": "WHATS POPPIN (feat. DaBaby, Tory Lanez & Lil Wayne) [Remix]",
+      "albumArt": "https://i.scdn.co/image/ab67616d0000b273a3d47958d824c257a13aec3b",
+      "playedAt": "2026-12-17T01:12:40.776Z",
+      "spotifyUrl": "https://open.spotify.com/track/2MbdDtCv5LUVjYy9RuGTgC",
+      "duration": 227478,
+      "previewUrl": ""
+    },
+    {
+      "id": "7z5G2LOdV8okZn4yWg3q5g",
+      "name": "Night Away (Dance) (feat. Tion Wayne)",
+      "artist": "A1 x J1, Tion Wayne",
+      "album": "Night Away (Dance) (feat. Tion Wayne)",
+      "albumArt": "https://i.scdn.co/image/ab67616d0000b273aa556ac3fabe4cf28f6e622e",
+      "playedAt": "2026-12-17T01:08:52.769Z",
+      "spotifyUrl": "https://open.spotify.com/track/7z5G2LOdV8okZn4yWg3q5g",
+      "duration": 175774,
+      "previewUrl": ""
+    },
+    {
+      "id": "5CpnjR6DE6X3PFvmKqrw1l",
+      "name": "Hate It Or Luv It",
+      "artist": "Central Cee",
+      "album": "Wild West",
+      "albumArt": "https://i.scdn.co/image/ab67616d0000b273d16a93cdb74601421fdf2761",
+      "playedAt": "2026-12-17T01:05:56.498Z",
+      "spotifyUrl": "https://open.spotify.com/track/5CpnjR6DE6X3PFvmKqrw1l",
+      "duration": 152112,
+      "previewUrl": ""
+    },
+    {
+      "id": "72v1J97VEDEoAq66SQW0yh",
+      "name": "Entrapreneur",
+      "artist": "Central Cee",
+      "album": "Entrapreneur",
+      "albumArt": "https://i.scdn.co/image/ab67616d0000b273fa75bd991e58a0692a33c5af",
+      "playedAt": "2026-12-17T01:03:23.863Z",
+      "spotifyUrl": "https://open.spotify.com/track/72v1J97VEDEoAq66SQW0yh",
+      "duration": 144253,
+      "previewUrl": ""
+    },
+    {
+      "id": "6NYbDTmstd7JSUWl2hVBqR",
+      "name": "Sprinter",
+      "artist": "Dave, Central Cee",
+      "album": "Sprinter",
+      "albumArt": "https://i.scdn.co/image/ab67616d0000b273dd9f1f94f2f9a10310a3d525",
+      "playedAt": "2026-12-17T01:00:59.161Z",
+      "spotifyUrl": "https://open.spotify.com/track/6NYbDTmstd7JSUWl2hVBqR",
+      "duration": 229133,
+      "previewUrl": ""
+    },
     {
       "id": "4cPwi7lcWxRQNEb4xC77fC",
       "name": "TAIDADA",
@@ -10,17 +186,6 @@
       "playedAt": "2026-12-16T13:31:35.212Z",
       "spotifyUrl": "https://open.spotify.com/track/4cPwi7lcWxRQNEb4xC77fC",
       "duration": 226026,
-      "previewUrl": ""
-    },
-    {
-      "id": "35FZOpWTDoUSQFR7tLR7ks",
-      "name": "丘にいる",
-      "artist": "Kabanagu",
-      "album": "図の図",
-      "albumArt": "https://i.scdn.co/image/ab67616d0000b273a41280f8395c3226ee240e23",
-      "playedAt": "2026-12-16T09:04:29.627Z",
-      "spotifyUrl": "https://open.spotify.com/track/35FZOpWTDoUSQFR7tLR7ks",
-      "duration": 149130,
       "previewUrl": ""
     },
     {
@@ -164,171 +329,6 @@
       "playedAt": "2026-12-16T04:23:23.211Z",
       "spotifyUrl": "https://open.spotify.com/track/4MW6Ub6yhcptOm4rK8h9aH",
       "duration": 216026,
-      "previewUrl": ""
-    },
-    {
-      "id": "3qLPnTQYkTObObPgncJQyS",
-      "name": "irony",
-      "artist": "ClariS",
-      "album": "BIRTHDAY",
-      "albumArt": "https://i.scdn.co/image/ab67616d0000b273e1d983fdd7ad9a41aa78c010",
-      "playedAt": "2026-12-16T00:36:40.839Z",
-      "spotifyUrl": "https://open.spotify.com/track/3qLPnTQYkTObObPgncJQyS",
-      "duration": 258812,
-      "previewUrl": ""
-    },
-    {
-      "id": "5qhdsxLOjEMIXz9iBjb8L7",
-      "name": "優しさの理由",
-      "artist": "ChouCho",
-      "album": "flyleaf",
-      "albumArt": "https://i.scdn.co/image/ab67616d0000b2730fe217732e8e7c884d2d4c57",
-      "playedAt": "2026-12-16T00:32:21.519Z",
-      "spotifyUrl": "https://open.spotify.com/track/5qhdsxLOjEMIXz9iBjb8L7",
-      "duration": 254226,
-      "previewUrl": ""
-    },
-    {
-      "id": "24OQcVtprM1PLCeNQ1eOlF",
-      "name": "白金ディスコ",
-      "artist": "物語シリーズ",
-      "album": "歌物語 Special Edition",
-      "albumArt": "https://i.scdn.co/image/ab67616d0000b2735e1df8ec8f6466df02ca9864",
-      "playedAt": "2026-12-16T00:28:06.734Z",
-      "spotifyUrl": "https://open.spotify.com/track/24OQcVtprM1PLCeNQ1eOlF",
-      "duration": 256573,
-      "previewUrl": ""
-    },
-    {
-      "id": "4CRlCx97B4wmJw2YxoS1xB",
-      "name": "ワンダー・スターター - TVアニメ「シャインポスト」",
-      "artist": "鈴代紗弓, 蟹沢萌子, 夏吉ゆうこ, 長谷川里桃, 中川梨花",
-      "album": "ワンダー・スターター (TVアニメ「シャインポスト」)",
-      "albumArt": "https://i.scdn.co/image/ab67616d0000b2738dc59326adfa6b9588a9b2b5",
-      "playedAt": "2026-12-16T00:23:49.700Z",
-      "spotifyUrl": "https://open.spotify.com/track/4CRlCx97B4wmJw2YxoS1xB",
-      "duration": 229093,
-      "previewUrl": ""
-    },
-    {
-      "id": "7ebceNRVeFRFpd4qLENYpO",
-      "name": "名前のない怪物",
-      "artist": "EGOIST",
-      "album": "名前のない怪物",
-      "albumArt": "https://i.scdn.co/image/ab67616d0000b273b35137a75245e101759a6a66",
-      "playedAt": "2026-12-16T00:20:00.120Z",
-      "spotifyUrl": "https://open.spotify.com/track/7ebceNRVeFRFpd4qLENYpO",
-      "duration": 317266,
-      "previewUrl": ""
-    },
-    {
-      "id": "6x7SB38tuekpu4xpH9OIPY",
-      "name": "地球儀 - Spinning Globe",
-      "artist": "Kenshi Yonezu",
-      "album": "地球儀 - Spinning Globe",
-      "albumArt": "https://i.scdn.co/image/ab67616d0000b2732d701db43f9a93a214fa4404",
-      "playedAt": "2026-12-16T00:14:42.302Z",
-      "spotifyUrl": "https://open.spotify.com/track/6x7SB38tuekpu4xpH9OIPY",
-      "duration": 273437,
-      "previewUrl": ""
-    },
-    {
-      "id": "10mTwOZfJJZGrqB8LhbkEk",
-      "name": "午夜の待ち合わせ",
-      "artist": "Hello Sleepwalkers",
-      "album": "Masked Monkey Awakening",
-      "albumArt": "https://i.scdn.co/image/ab67616d0000b2738347797defb7882d05758eca",
-      "playedAt": "2026-12-16T00:10:08.390Z",
-      "spotifyUrl": "https://open.spotify.com/track/10mTwOZfJJZGrqB8LhbkEk",
-      "duration": 170640,
-      "previewUrl": ""
-    },
-    {
-      "id": "53Uy2m8yielFV4bkGBybhZ",
-      "name": "全力☆Summer!",
-      "artist": "angela",
-      "album": "Beyond",
-      "albumArt": "https://i.scdn.co/image/ab67616d0000b273c19ab45ebe6bf64b2faf2324",
-      "playedAt": "2026-12-15T12:12:04.452Z",
-      "spotifyUrl": "https://open.spotify.com/track/53Uy2m8yielFV4bkGBybhZ",
-      "duration": 233893,
-      "previewUrl": ""
-    },
-    {
-      "id": "51q2qbwme9kvgKcLjfvuYw",
-      "name": "Re:birth - ～2025 ver.～",
-      "artist": "Acid Black Cherry",
-      "album": "『２０１２』",
-      "albumArt": "https://i.scdn.co/image/ab67616d0000b2739d864c776e09dfc301438797",
-      "playedAt": "2026-12-15T11:58:40.669Z",
-      "spotifyUrl": "https://open.spotify.com/track/51q2qbwme9kvgKcLjfvuYw",
-      "duration": 263133,
-      "previewUrl": ""
-    },
-    {
-      "id": "2YZa7FpeKe423Wvme0yKNf",
-      "name": "いますぐ輪廻",
-      "artist": "NAKISO",
-      "album": "いますぐ輪廻",
-      "albumArt": "https://i.scdn.co/image/ab67616d0000b27342f821a5480cf2b8248db543",
-      "playedAt": "2026-12-15T11:31:52.208Z",
-      "spotifyUrl": "https://open.spotify.com/track/2YZa7FpeKe423Wvme0yKNf",
-      "duration": 122482,
-      "previewUrl": ""
-    },
-    {
-      "id": "0m9QPTZzjtqCWY9Jg8poHc",
-      "name": "ヴァンパイア",
-      "artist": "DECO*27",
-      "album": "ヴァンパイア",
-      "albumArt": "https://i.scdn.co/image/ab67616d0000b2738d8d73b427590bc1a6ae8c99",
-      "playedAt": "2026-12-15T11:26:51.912Z",
-      "spotifyUrl": "https://open.spotify.com/track/0m9QPTZzjtqCWY9Jg8poHc",
-      "duration": 178235,
-      "previewUrl": ""
-    },
-    {
-      "id": "5XsPjGw1ADBcVU0i7mwNb1",
-      "name": "Campus mode!!",
-      "artist": "初星学園",
-      "album": "Campus mode!!",
-      "albumArt": "https://i.scdn.co/image/ab67616d0000b27307a3ffd81272310aa692fdf9",
-      "playedAt": "2026-12-15T11:18:54.755Z",
-      "spotifyUrl": "https://open.spotify.com/track/5XsPjGw1ADBcVU0i7mwNb1",
-      "duration": 260015,
-      "previewUrl": ""
-    },
-    {
-      "id": "6Diwp8VlEBl8fuv7HnnLF4",
-      "name": "TOMORROW",
-      "artist": "Machico",
-      "album": "TVアニメ『この素晴らしい世界に祝福を! 2』オープニング・テーマ「TOMORROW」",
-      "albumArt": "https://i.scdn.co/image/ab67616d0000b2735a30fc95c84433a035f34b05",
-      "playedAt": "2026-12-15T10:52:31.691Z",
-      "spotifyUrl": "https://open.spotify.com/track/6Diwp8VlEBl8fuv7HnnLF4",
-      "duration": 275533,
-      "previewUrl": ""
-    },
-    {
-      "id": "6lcqXYjDSGxx69DurXx0rF",
-      "name": "ループザルーム (feat. 初音ミク)",
-      "artist": "ルシノ, Hatsune Miku",
-      "album": "ループザルーム / ランベントアリア",
-      "albumArt": "https://i.scdn.co/image/ab67616d0000b2735e9036a7fbc0a7888ebc70af",
-      "playedAt": "2026-12-15T10:39:29.344Z",
-      "spotifyUrl": "https://open.spotify.com/track/6lcqXYjDSGxx69DurXx0rF",
-      "duration": 134071,
-      "previewUrl": ""
-    },
-    {
-      "id": "5zc1HxKqQjGf9j46p1JM5P",
-      "name": "混沌ブギ",
-      "artist": "jon-YAKITORY",
-      "album": "混沌ブギ",
-      "albumArt": "https://i.scdn.co/image/ab67616d0000b273f67164b541f3d1dcbd971b2a",
-      "playedAt": "2026-12-15T10:37:14.542Z",
-      "spotifyUrl": "https://open.spotify.com/track/5zc1HxKqQjGf9j46p1JM5P",
-      "duration": 154421,
       "previewUrl": ""
     }
   ],
