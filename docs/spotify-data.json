@@ -1,6 +1,28 @@
 {
-  "lastUpdated": "2026-12-18T11:44:59.475Z",
+  "lastUpdated": "2026-12-18T17:04:11.733Z",
   "tracks": [
+    {
+      "id": "7l8CkFFxcbH09wwBzq4XWi",
+      "name": "ZERO!!",
+      "artist": "栗林みな実",
+      "album": "ZERO!!",
+      "albumArt": "https://i.scdn.co/image/ab67616d0000b273035cfff33da7425490325c2f",
+      "playedAt": "2026-12-18T11:38:31.061Z",
+      "spotifyUrl": "https://open.spotify.com/track/7l8CkFFxcbH09wwBzq4XWi",
+      "duration": 243826,
+      "previewUrl": ""
+    },
+    {
+      "id": "1WdkBwAsdznWw9xM69KmvR",
+      "name": "ブルーバード",
+      "artist": "Ikimonogakari",
+      "album": "My song Your song",
+      "albumArt": "https://i.scdn.co/image/ab67616d0000b273d4be0946ba3b18ec00d76266",
+      "playedAt": "2026-12-18T11:34:26.696Z",
+      "spotifyUrl": "https://open.spotify.com/track/1WdkBwAsdznWw9xM69KmvR",
+      "duration": 218400,
+      "previewUrl": ""
+    },
     {
       "id": "5vKeKeMQEOVVHvWoboCWdK",
       "name": "おどる ひかり",
@@ -274,28 +296,6 @@
       "playedAt": "2026-12-17T01:28:47.007Z",
       "spotifyUrl": "https://open.spotify.com/track/3yfqSUWxFvZELEM4PmlwIR",
       "duration": 284200,
-      "previewUrl": ""
-    },
-    {
-      "id": "4xhsWYTOGcal8zt0J161CU",
-      "name": "Lovin On Me",
-      "artist": "Jack Harlow",
-      "album": "Lovin On Me",
-      "albumArt": "https://i.scdn.co/image/ab67616d0000b2733a5390aae0708eefa335b4bf",
-      "playedAt": "2026-12-17T01:24:02.312Z",
-      "spotifyUrl": "https://open.spotify.com/track/4xhsWYTOGcal8zt0J161CU",
-      "duration": 138411,
-      "previewUrl": ""
-    },
-    {
-      "id": "722tgOgdIbNe3BEyLnejw4",
-      "name": "Black Skinhead",
-      "artist": "Kanye West",
-      "album": "Yeezus",
-      "albumArt": "https://i.scdn.co/image/ab67616d0000b2731dacfbc31cc873d132958af9",
-      "playedAt": "2026-12-17T01:21:43.394Z",
-      "spotifyUrl": "https://open.spotify.com/track/722tgOgdIbNe3BEyLnejw4",
-      "duration": 188013,
       "previewUrl": ""
     }
   ],
