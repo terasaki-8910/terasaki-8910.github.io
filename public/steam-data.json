@@ -1,12 +1,20 @@
 {
-  "lastUpdated": "2026-12-18T21:50:15.629Z",
+  "lastUpdated": "2026-12-19T04:54:10.453Z",
   "player": {
     "personaname": "masa669a",
     "avatarUrl": "https://avatars.steamstatic.com/3bfbc1d2795d6c6c4e7bfd5f05132fa8010d68c8_full.jpg",
     "profileUrl": "https://steamcommunity.com/id/modadadadaaaagnsb/"
   },
   "ownedGamesCount": 52,
-  "recentlyPlayed": [],
+  "recentlyPlayed": [
+    {
+      "appid": 2060160,
+      "name": "The Farmer Was Replaced",
+      "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/2060160/c5e5f32afc4cc79cc7a92bf174375367509e2866.jpg",
+      "playtime2weeksMinutes": 57,
+      "playtimeForeverMinutes": 57
+    }
+  ],
   "library": [
     {
       "appid": 1449850,
@@ -97,6 +105,12 @@
       "name": "Red Dead Redemption 2",
       "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/1174180/5106abd9c1187a97f23295a0ba9470c94804ec6c.jpg",
       "playtimeForeverMinutes": 58
+    },
+    {
+      "appid": 2060160,
+      "name": "The Farmer Was Replaced",
+      "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/2060160/c5e5f32afc4cc79cc7a92bf174375367509e2866.jpg",
+      "playtimeForeverMinutes": 57
     },
     {
       "appid": 4000,
@@ -297,12 +311,6 @@
       "playtimeForeverMinutes": 0
     },
     {
-      "appid": 2060160,
-      "name": "The Farmer Was Replaced",
-      "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/2060160/c5e5f32afc4cc79cc7a92bf174375367509e2866.jpg",
-      "playtimeForeverMinutes": 0
-    },
-    {
       "appid": 2071500,
       "name": "Islands of Insight",
       "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/2071500/292b5774c6f5bed57f796635d47d0fde74441b9b.jpg",
@@ -456,7 +464,7 @@
           "description": null,
           "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1623730/31f82fc3fe2150c4edb78788d0817c59692866ab.jpg",
           "unlockedAt": "2024-01-28T06:05:33.000Z",
-          "percent": 73
+          "percent": 72.9
         },
         {
           "name": "Skilled Pal Tamer",
@@ -507,7 +515,7 @@
           "description": "Awarded for earning 1,000,000 zenny. Heavy with impressively intricate goldwork.",
           "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1446780/8b4dcd36433002cc0ab4bb43214c93335a372ca7.jpg",
           "unlockedAt": "2023-07-11T08:19:25.000Z",
-          "percent": 42.8
+          "percent": 42.9
         },
         {
           "name": "Kamura Amulet",
