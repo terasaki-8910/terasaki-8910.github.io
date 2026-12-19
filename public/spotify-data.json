@@ -1,6 +1,17 @@
 {
-  "lastUpdated": "2026-12-18T17:04:11.733Z",
+  "lastUpdated": "2026-12-19T03:01:01.809Z",
   "tracks": [
+    {
+      "id": "0xvgkFHZV5odJFYOrRpAUO",
+      "name": "帰り道",
+      "artist": "物語シリーズ",
+      "album": "歌物語 Special Edition",
+      "albumArt": "https://i.scdn.co/image/ab67616d0000b2735e1df8ec8f6466df02ca9864",
+      "playedAt": "2026-12-18T12:15:48.035Z",
+      "spotifyUrl": "https://open.spotify.com/track/0xvgkFHZV5odJFYOrRpAUO",
+      "duration": 246826,
+      "previewUrl": ""
+    },
     {
       "id": "7l8CkFFxcbH09wwBzq4XWi",
       "name": "ZERO!!",
@@ -285,17 +296,6 @@
       "playedAt": "2026-12-17T01:31:51.976Z",
       "spotifyUrl": "https://open.spotify.com/track/3zkyus0njMCL6phZmNNEeN",
       "duration": 174246,
-      "previewUrl": ""
-    },
-    {
-      "id": "3yfqSUWxFvZELEM4PmlwIR",
-      "name": "The Real Slim Shady",
-      "artist": "Eminem",
-      "album": "The Marshall Mathers LP",
-      "albumArt": "https://i.scdn.co/image/ab67616d0000b273dbb3dd82da45b7d7f31b1b42",
-      "playedAt": "2026-12-17T01:28:47.007Z",
-      "spotifyUrl": "https://open.spotify.com/track/3yfqSUWxFvZELEM4PmlwIR",
-      "duration": 284200,
       "previewUrl": ""
     }
   ],
