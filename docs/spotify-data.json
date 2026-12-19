@@ -1,15 +1,246 @@
 {
-  "lastUpdated": "2026-12-19T03:01:01.809Z",
+  "lastUpdated": "2026-12-19T11:12:50.438Z",
   "tracks": [
+    {
+      "id": "6FfgsAZ4s1D6X7jKNpw7lt",
+      "name": "ATL",
+      "artist": "La Mano 1.9, Gazo, La Rvfleuze",
+      "album": "ATL",
+      "albumArt": "https://i.scdn.co/image/ab67616d0000b2738aaf780aa1288b4ea0d320f2",
+      "playedAt": "2026-12-19T08:20:04.605Z",
+      "spotifyUrl": "https://open.spotify.com/track/6FfgsAZ4s1D6X7jKNpw7lt",
+      "duration": 163465,
+      "previewUrl": ""
+    },
+    {
+      "id": "5FwGzt0KrXX35IzIJWyqgK",
+      "name": "Clean Run",
+      "artist": "J Hus",
+      "album": "Moonlight / Clean Run",
+      "albumArt": "https://i.scdn.co/image/ab67616d0000b2734bbf0975859cf21adb0f3ab9",
+      "playedAt": "2026-12-19T08:16:21.102Z",
+      "spotifyUrl": "https://open.spotify.com/track/5FwGzt0KrXX35IzIJWyqgK",
+      "duration": 167248,
+      "previewUrl": ""
+    },
+    {
+      "id": "0xQsGakPk9wUzWNQEmut53",
+      "name": "Chérie coco",
+      "artist": "Leto",
+      "album": "Chérie coco",
+      "albumArt": "https://i.scdn.co/image/ab67616d0000b273f79f33a9823775d3a25a488d",
+      "playedAt": "2026-12-19T08:13:31.403Z",
+      "spotifyUrl": "https://open.spotify.com/track/0xQsGakPk9wUzWNQEmut53",
+      "duration": 144000,
+      "previewUrl": ""
+    },
+    {
+      "id": "1Lcyj6MiHG3oDttzwrFH9g",
+      "name": "bluza taty",
+      "artist": "OKI, Dawid Podsiadło, bvdy47",
+      "album": "REKLAMACJA'47",
+      "albumArt": "https://i.scdn.co/image/ab67616d0000b273fc8d68c55d334486819484c5",
+      "playedAt": "2026-12-19T08:11:06.885Z",
+      "spotifyUrl": "https://open.spotify.com/track/1Lcyj6MiHG3oDttzwrFH9g",
+      "duration": 187199,
+      "previewUrl": ""
+    },
+    {
+      "id": "4uLodgH5AnP3mgXMyZHPDO",
+      "name": "omw",
+      "artist": "Light",
+      "album": "Romeo II",
+      "albumArt": "https://i.scdn.co/image/ab67616d0000b27391bd401f07fbf2c4e189ef16",
+      "playedAt": "2026-12-19T08:07:01.161Z",
+      "spotifyUrl": "https://open.spotify.com/track/4uLodgH5AnP3mgXMyZHPDO",
+      "duration": 244000,
+      "previewUrl": ""
+    },
+    {
+      "id": "1yGJ40k7HLF3odITZPoQs4",
+      "name": "MON BÉBÉ",
+      "artist": "RnBoi",
+      "album": "MON BÉBÉ",
+      "albumArt": "https://i.scdn.co/image/ab67616d0000b273deb7071c9722a7c10a26ed6b",
+      "playedAt": "2026-12-19T08:02:56.653Z",
+      "spotifyUrl": "https://open.spotify.com/track/1yGJ40k7HLF3odITZPoQs4",
+      "duration": 130500,
+      "previewUrl": ""
+    },
+    {
+      "id": "6YMpahiSpx07rAyYZdxL7i",
+      "name": "MON BÉBÉ - Live au Centre Pompidou",
+      "artist": "RnBoi",
+      "album": "MON BÉBÉ (Live au Centre Pompidou)",
+      "albumArt": "https://i.scdn.co/image/ab6742d3000053b78ed66d855bba5931d7f80390",
+      "playedAt": "2026-12-19T08:01:53.960Z",
+      "spotifyUrl": "https://open.spotify.com/track/6YMpahiSpx07rAyYZdxL7i",
+      "duration": 177400,
+      "previewUrl": ""
+    },
+    {
+      "id": "4YBAKTFyO7E5cqkIoAmtqZ",
+      "name": "AUTORITÀ",
+      "artist": "Geolier",
+      "album": "TUTTO È POSSIBILE - ATTO II",
+      "albumArt": "https://i.scdn.co/image/ab67616d0000b273f3a372869f049effdc61ccbf",
+      "playedAt": "2026-12-19T08:00:45.761Z",
+      "spotifyUrl": "https://open.spotify.com/track/4YBAKTFyO7E5cqkIoAmtqZ",
+      "duration": 183597,
+      "previewUrl": ""
+    },
+    {
+      "id": "4kVLd059k0S5WGNo8ULoZh",
+      "name": "Making Promises",
+      "artist": "Lithe",
+      "album": "Making Promises",
+      "albumArt": "https://i.scdn.co/image/ab67616d0000b273e1d0ebd0516f87eb7a35d805",
+      "playedAt": "2026-12-19T07:57:41.362Z",
+      "spotifyUrl": "https://open.spotify.com/track/4kVLd059k0S5WGNo8ULoZh",
+      "duration": 144000,
+      "previewUrl": ""
+    },
+    {
+      "id": "3oTuTpF1F3A7rEC6RKsMRz",
+      "name": "Raindance (feat. Tems)",
+      "artist": "Dave, Tems",
+      "album": "The Boy Who Played the Harp",
+      "albumArt": "https://i.scdn.co/image/ab67616d0000b273fecaa7826bb0cbe139a8cb83",
+      "playedAt": "2026-12-19T07:55:17.111Z",
+      "spotifyUrl": "https://open.spotify.com/track/3oTuTpF1F3A7rEC6RKsMRz",
+      "duration": 219743,
+      "previewUrl": ""
+    },
+    {
+      "id": "2fQpJcpE7EoVLVi7qoRcwQ",
+      "name": "Moonlight",
+      "artist": "J Hus",
+      "album": "Moonlight / Clean Run",
+      "albumArt": "https://i.scdn.co/image/ab67616d0000b2734bbf0975859cf21adb0f3ab9",
+      "playedAt": "2026-12-19T07:51:30.111Z",
+      "spotifyUrl": "https://open.spotify.com/track/2fQpJcpE7EoVLVi7qoRcwQ",
+      "duration": 200477,
+      "previewUrl": ""
+    },
+    {
+      "id": "15EbINtnOI4c2jPXXskywy",
+      "name": "MOTION (feat. Juicy J)",
+      "artist": "CORTIS, Juicy J",
+      "album": "MOTION (feat. Juicy J)",
+      "albumArt": "https://i.scdn.co/image/ab67616d0000b273eca615c30cc2bba6191d1544",
+      "playedAt": "2026-12-19T07:48:09.156Z",
+      "spotifyUrl": "https://open.spotify.com/track/15EbINtnOI4c2jPXXskywy",
+      "duration": 157306,
+      "previewUrl": ""
+    },
+    {
+      "id": "3WIV7gukpFbj7YotPoUVb2",
+      "name": "NOW OR NEVER II",
+      "artist": "Tkandz, Lil Baby",
+      "album": "NOW OR NEVER II",
+      "albumArt": "https://i.scdn.co/image/ab67616d0000b2739f0c549149cdbfed92d1713b",
+      "playedAt": "2026-12-19T07:45:31.306Z",
+      "spotifyUrl": "https://open.spotify.com/track/3WIV7gukpFbj7YotPoUVb2",
+      "duration": 158357,
+      "previewUrl": ""
+    },
+    {
+      "id": "7umWv57SsTnh1P4FFTa8bg",
+      "name": "RockWave",
+      "artist": "EsDeeKid",
+      "album": "RockWave",
+      "albumArt": "https://i.scdn.co/image/ab67616d0000b2730b9c3f8b8888c0ce5cd9ccad",
+      "playedAt": "2026-12-19T07:42:52.434Z",
+      "spotifyUrl": "https://open.spotify.com/track/7umWv57SsTnh1P4FFTa8bg",
+      "duration": 134265,
+      "previewUrl": ""
+    },
+    {
+      "id": "33XUHrCbrAW6me9ewdCZip",
+      "name": "WAGWAN",
+      "artist": "Central Cee",
+      "album": "ALL ROADS LEAD HOME",
+      "albumArt": "https://i.scdn.co/image/ab67616d0000b27310f5b59ee71a232bc0681445",
+      "playedAt": "2026-12-19T07:40:37.652Z",
+      "spotifyUrl": "https://open.spotify.com/track/33XUHrCbrAW6me9ewdCZip",
+      "duration": 127000,
+      "previewUrl": ""
+    },
+    {
+      "id": "7LyhTlyFkFJdGkpBoENPX6",
+      "name": "PRINCE OF THE SCENE",
+      "artist": "Nemzzz",
+      "album": "PRINCE OF THE SCENE",
+      "albumArt": "https://i.scdn.co/image/ab67616d0000b273e19b243d602943844cf3af4c",
+      "playedAt": "2026-12-19T07:38:30.203Z",
+      "spotifyUrl": "https://open.spotify.com/track/7LyhTlyFkFJdGkpBoENPX6",
+      "duration": 116073,
+      "previewUrl": ""
+    },
+    {
+      "id": "4NVCbTM616gB2f1H8AJ8bZ",
+      "name": "Mistletoe",
+      "artist": "Justin Bieber",
+      "album": "Under The Mistletoe (Deluxe Edition)",
+      "albumArt": "https://i.scdn.co/image/ab67616d0000b27373e63ed1715cf90a7b1d530e",
+      "playedAt": "2026-12-19T07:36:07.444Z",
+      "spotifyUrl": "https://open.spotify.com/track/4NVCbTM616gB2f1H8AJ8bZ",
+      "duration": 182946,
+      "previewUrl": ""
+    },
+    {
+      "id": "11ee0ncSoqAmWJWge8mEgF",
+      "name": "チューリングラブ",
+      "artist": "NANAOAKARI, Sou",
+      "album": "七転七起",
+      "albumArt": "https://i.scdn.co/image/ab67616d0000b27306a439be7821b3c0e6811d5b",
+      "playedAt": "2026-12-19T07:32:33.947Z",
+      "spotifyUrl": "https://open.spotify.com/track/11ee0ncSoqAmWJWge8mEgF",
+      "duration": 222493,
+      "previewUrl": ""
+    },
+    {
+      "id": "1Yk45PoADktIxOGO5cPpeC",
+      "name": "STYX HELIX",
+      "artist": "MYTH & ROID",
+      "album": "eYe's",
+      "albumArt": "https://i.scdn.co/image/ab67616d0000b2733d7e98bc7ea6f696a78b9525",
+      "playedAt": "2026-12-19T07:30:49.917Z",
+      "spotifyUrl": "https://open.spotify.com/track/1Yk45PoADktIxOGO5cPpeC",
+      "duration": 289573,
+      "previewUrl": ""
+    },
     {
       "id": "0xvgkFHZV5odJFYOrRpAUO",
       "name": "帰り道",
       "artist": "物語シリーズ",
       "album": "歌物語 Special Edition",
       "albumArt": "https://i.scdn.co/image/ab67616d0000b2735e1df8ec8f6466df02ca9864",
-      "playedAt": "2026-12-18T12:15:48.035Z",
+      "playedAt": "2026-12-19T07:25:59.838Z",
       "spotifyUrl": "https://open.spotify.com/track/0xvgkFHZV5odJFYOrRpAUO",
       "duration": 246826,
+      "previewUrl": ""
+    },
+    {
+      "id": "6LIpqsMbsfc8I7F0dsFXsv",
+      "name": "テトリス",
+      "artist": "柊マグネタイト",
+      "album": "テトリス",
+      "albumArt": "https://i.scdn.co/image/ab67616d0000b2734349a5931dff5a37c5bff39f",
+      "playedAt": "2026-12-19T03:10:23.867Z",
+      "spotifyUrl": "https://open.spotify.com/track/6LIpqsMbsfc8I7F0dsFXsv",
+      "duration": 142588,
+      "previewUrl": ""
+    },
+    {
+      "id": "0cKzdSLtXsDr71IwIFsFom",
+      "name": "ちっちゃな私",
+      "artist": "マサラダ",
+      "album": "ちっちゃな私",
+      "albumArt": "https://i.scdn.co/image/ab67616d0000b273e383956831d273035f68c267",
+      "playedAt": "2026-12-19T03:08:00.777Z",
+      "spotifyUrl": "https://open.spotify.com/track/0cKzdSLtXsDr71IwIFsFom",
+      "duration": 229970,
       "previewUrl": ""
     },
     {
@@ -68,17 +299,6 @@
       "previewUrl": ""
     },
     {
-      "id": "0cKzdSLtXsDr71IwIFsFom",
-      "name": "ちっちゃな私",
-      "artist": "マサラダ",
-      "album": "ちっちゃな私",
-      "albumArt": "https://i.scdn.co/image/ab67616d0000b273e383956831d273035f68c267",
-      "playedAt": "2026-12-18T11:11:04.382Z",
-      "spotifyUrl": "https://open.spotify.com/track/0cKzdSLtXsDr71IwIFsFom",
-      "duration": 229970,
-      "previewUrl": ""
-    },
-    {
       "id": "7ejV5C1FCdNRRpasay9auU",
       "name": "ロスト・デリュージョン",
       "artist": "フロクロ",
@@ -110,194 +330,7 @@
       "spotifyUrl": "https://open.spotify.com/track/7996vwXg0kRNxpIfa4zNEm",
       "duration": 141871,
       "previewUrl": ""
-    },
-    {
-      "id": "17OQVshtovwVo2vk6tuzwn",
-      "name": "ライアーダンサー",
-      "artist": "マサラダ",
-      "album": "ライアーダンサー",
-      "albumArt": "https://i.scdn.co/image/ab67616d0000b27330d7cea1e497fd66b9e525e8",
-      "playedAt": "2026-12-18T06:39:14.281Z",
-      "spotifyUrl": "https://open.spotify.com/track/17OQVshtovwVo2vk6tuzwn",
-      "duration": 242459,
-      "previewUrl": ""
-    },
-    {
-      "id": "43CMcyGeImlZjy1oN0NVNG",
-      "name": "モエチャッカファイア",
-      "artist": "issey",
-      "album": "モエチャッカファイア",
-      "albumArt": "https://i.scdn.co/image/ab67616d0000b2732c3840e66768368e20042fe6",
-      "playedAt": "2026-12-18T03:39:39.810Z",
-      "spotifyUrl": "https://open.spotify.com/track/43CMcyGeImlZjy1oN0NVNG",
-      "duration": 155981,
-      "previewUrl": ""
-    },
-    {
-      "id": "1YXot2MLAG9sttepCtBRM7",
-      "name": "踊り子",
-      "artist": "Vaundy",
-      "album": "replica",
-      "albumArt": "https://i.scdn.co/image/ab67616d0000b273e0c3a68b9981c2e7b25f9737",
-      "playedAt": "2026-12-18T03:37:03.306Z",
-      "spotifyUrl": "https://open.spotify.com/track/1YXot2MLAG9sttepCtBRM7",
-      "duration": 229328,
-      "previewUrl": ""
-    },
-    {
-      "id": "4MW6Ub6yhcptOm4rK8h9aH",
-      "name": "ぴ",
-      "artist": "NANAOAKARI",
-      "album": "ぴ",
-      "albumArt": "https://i.scdn.co/image/ab67616d0000b273adffc1f50e1727bf745dd661",
-      "playedAt": "2026-12-17T16:16:50.257Z",
-      "spotifyUrl": "https://open.spotify.com/track/4MW6Ub6yhcptOm4rK8h9aH",
-      "duration": 216026,
-      "previewUrl": ""
-    },
-    {
-      "id": "58Y4UreKmwFWo5kt7WhPIb",
-      "name": "匿名M (feat. 初音ミク & ARuFa)",
-      "artist": "PinocchioP, Hatsune Miku, ARuFa",
-      "album": "匿名M (feat. 初音ミク & ARuFa)",
-      "albumArt": "https://i.scdn.co/image/ab67616d0000b2730f58babbcd8bf8afa974f592",
-      "playedAt": "2026-12-17T05:29:02.679Z",
-      "spotifyUrl": "https://open.spotify.com/track/58Y4UreKmwFWo5kt7WhPIb",
-      "duration": 158997,
-      "previewUrl": ""
-    },
-    {
-      "id": "3oSxiGDZr2AbJLu2PzAQuY",
-      "name": "Maple Treeway (Mario Kart Wii)",
-      "artist": "The Consouls, PitTan",
-      "album": "Maple Treeway (Mario Kart Wii)",
-      "albumArt": "https://i.scdn.co/image/ab67616d0000b2733a326d29f92010679662ab31",
-      "playedAt": "2026-12-17T05:17:53.035Z",
-      "spotifyUrl": "https://open.spotify.com/track/3oSxiGDZr2AbJLu2PzAQuY",
-      "duration": 221538,
-      "previewUrl": ""
-    },
-    {
-      "id": "7okzFlIjgHdb8cwy5u6upP",
-      "name": "Apocalypse",
-      "artist": "Jesper Kyd",
-      "album": "Hitman: Blood Money",
-      "albumArt": "https://i.scdn.co/image/ab67616d0000b2730617af302a400b7ab98a2dc6",
-      "playedAt": "2026-12-17T05:14:10.998Z",
-      "spotifyUrl": "https://open.spotify.com/track/7okzFlIjgHdb8cwy5u6upP",
-      "duration": 271336,
-      "previewUrl": ""
-    },
-    {
-      "id": "4PO8fERDL1d1FQA7uHg8il",
-      "name": "Among Us",
-      "artist": "Sembari +",
-      "album": "Among Us",
-      "albumArt": "https://i.scdn.co/image/ab67616d0000b2734814fa62fdae4482b26e2d21",
-      "playedAt": "2026-12-17T05:09:38.899Z",
-      "spotifyUrl": "https://open.spotify.com/track/4PO8fERDL1d1FQA7uHg8il",
-      "duration": 90508,
-      "previewUrl": ""
-    },
-    {
-      "id": "3zuOoqvVzxEzXi0D0Ma4SM",
-      "name": "Alpha",
-      "artist": "C418",
-      "album": "Minecraft - Volume Beta",
-      "albumArt": "https://i.scdn.co/image/ab67616d0000b273c918a500a7d16e0cc57bc068",
-      "playedAt": "2026-12-17T05:08:07.899Z",
-      "spotifyUrl": "https://open.spotify.com/track/3zuOoqvVzxEzXi0D0Ma4SM",
-      "duration": 603000,
-      "previewUrl": ""
-    },
-    {
-      "id": "7tBvAWJ1TAyoZzgEuaSbby",
-      "name": "Sheik's Theme",
-      "artist": "Amy Turk",
-      "album": "Sheik's Theme",
-      "albumArt": "https://i.scdn.co/image/ab67616d0000b27358d8138f3b0a76a17b13e325",
-      "playedAt": "2026-12-17T04:58:04.427Z",
-      "spotifyUrl": "https://open.spotify.com/track/7tBvAWJ1TAyoZzgEuaSbby",
-      "duration": 61145,
-      "previewUrl": ""
-    },
-    {
-      "id": "27n2Ml0MHUSEMJXq1GoCH7",
-      "name": "めいあいへるぷゆー?",
-      "artist": "Stand-Up! Hearts (天音、虹香、舞波和音)",
-      "album": "アニソンMIXラボラトリー ～セカンド レポート～",
-      "albumArt": "https://i.scdn.co/image/ab67616d0000b273861563c40f9cc141786fe84b",
-      "playedAt": "2026-12-17T04:57:02.830Z",
-      "spotifyUrl": "https://open.spotify.com/track/27n2Ml0MHUSEMJXq1GoCH7",
-      "duration": 209733,
-      "previewUrl": ""
-    },
-    {
-      "id": "6UN73IYd0hZxLi8wFPMQij",
-      "name": "Players",
-      "artist": "Coi Leray",
-      "album": "Players",
-      "albumArt": "https://i.scdn.co/image/ab67616d0000b2735626453d29a0124dea22fb1b",
-      "playedAt": "2026-12-17T02:09:16.481Z",
-      "spotifyUrl": "https://open.spotify.com/track/6UN73IYd0hZxLi8wFPMQij",
-      "duration": 139560,
-      "previewUrl": ""
-    },
-    {
-      "id": "70TGNwQDvF5b6GQWlYPr8p",
-      "name": "BAND4BAND (feat. Lil Baby)",
-      "artist": "Central Cee, Lil Baby",
-      "album": "CAN'T RUSH GREATNESS",
-      "albumArt": "https://i.scdn.co/image/ab67616d0000b27358513cbc1bba4cd4c5f472ce",
-      "playedAt": "2026-12-17T02:06:56.378Z",
-      "spotifyUrl": "https://open.spotify.com/track/70TGNwQDvF5b6GQWlYPr8p",
-      "duration": 140720,
-      "previewUrl": ""
-    },
-    {
-      "id": "27NovPIUIRrOZoCHxABJwK",
-      "name": "INDUSTRY BABY (feat. Jack Harlow)",
-      "artist": "Lil Nas X, Jack Harlow",
-      "album": "INDUSTRY BABY (feat. Jack Harlow)",
-      "albumArt": "https://i.scdn.co/image/ab67616d0000b2738a09f10b028a8bb55bfed9b8",
-      "playedAt": "2026-12-17T02:04:35.151Z",
-      "spotifyUrl": "https://open.spotify.com/track/27NovPIUIRrOZoCHxABJwK",
-      "duration": 212000,
-      "previewUrl": ""
-    },
-    {
-      "id": "35FZOpWTDoUSQFR7tLR7ks",
-      "name": "丘にいる",
-      "artist": "Kabanagu",
-      "album": "図の図",
-      "albumArt": "https://i.scdn.co/image/ab67616d0000b273a41280f8395c3226ee240e23",
-      "playedAt": "2026-12-17T01:46:42.644Z",
-      "spotifyUrl": "https://open.spotify.com/track/35FZOpWTDoUSQFR7tLR7ks",
-      "duration": 149130,
-      "previewUrl": ""
-    },
-    {
-      "id": "2Zb7wnGUnNPCas2E0wWSQ5",
-      "name": "Ni**as In Paris",
-      "artist": "JAŸ-Z, Kanye West",
-      "album": "Watch The Throne (Deluxe)",
-      "albumArt": "https://i.scdn.co/image/ab67616d0000b27370cf055d00ab1ec0290d3d5a",
-      "playedAt": "2026-12-17T01:46:11.359Z",
-      "spotifyUrl": "https://open.spotify.com/track/2Zb7wnGUnNPCas2E0wWSQ5",
-      "duration": 219333,
-      "previewUrl": ""
-    },
-    {
-      "id": "3zkyus0njMCL6phZmNNEeN",
-      "name": "LET GO",
-      "artist": "Central Cee",
-      "album": "LET GO",
-      "albumArt": "https://i.scdn.co/image/ab67616d0000b273a34b1f605e894e688b3184f2",
-      "playedAt": "2026-12-17T01:31:51.976Z",
-      "spotifyUrl": "https://open.spotify.com/track/3zkyus0njMCL6phZmNNEeN",
-      "duration": 174246,
-      "previewUrl": ""
     }
   ],
-  "total": 27
+  "total": 30
 }
