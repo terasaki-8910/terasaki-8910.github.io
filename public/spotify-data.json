@@ -1,6 +1,28 @@
 {
-  "lastUpdated": "2026-12-19T16:13:41.999Z",
+  "lastUpdated": "2026-12-20T02:47:09.951Z",
   "tracks": [
+    {
+      "id": "7guT1V4QGvfUafWOX8NiYI",
+      "name": "微熱魔",
+      "artist": "ZUTOMAYO",
+      "album": "微熱魔",
+      "albumArt": "https://i.scdn.co/image/ab67616d0000b273596712b3538ad8a806c2d9d2",
+      "playedAt": "2026-12-19T23:42:13.703Z",
+      "spotifyUrl": "https://open.spotify.com/track/7guT1V4QGvfUafWOX8NiYI",
+      "duration": 216700,
+      "previewUrl": ""
+    },
+    {
+      "id": "0NHu2Lo9MWkvhOggEy1bYg",
+      "name": "BOW AND ARROW",
+      "artist": "Kenshi Yonezu",
+      "album": "BOW AND ARROW",
+      "albumArt": "https://i.scdn.co/image/ab67616d0000b2736b66f3cca868c6b7688f76d9",
+      "playedAt": "2026-12-19T14:43:38.332Z",
+      "spotifyUrl": "https://open.spotify.com/track/0NHu2Lo9MWkvhOggEy1bYg",
+      "duration": 175727,
+      "previewUrl": ""
+    },
     {
       "id": "59hVbgr8rfYkDbHfr8RcGI",
       "name": "IRIS OUT",
@@ -307,28 +329,6 @@
       "playedAt": "2026-12-19T07:40:37.652Z",
       "spotifyUrl": "https://open.spotify.com/track/33XUHrCbrAW6me9ewdCZip",
       "duration": 127000,
-      "previewUrl": ""
-    },
-    {
-      "id": "7LyhTlyFkFJdGkpBoENPX6",
-      "name": "PRINCE OF THE SCENE",
-      "artist": "Nemzzz",
-      "album": "PRINCE OF THE SCENE",
-      "albumArt": "https://i.scdn.co/image/ab67616d0000b273e19b243d602943844cf3af4c",
-      "playedAt": "2026-12-19T07:38:30.203Z",
-      "spotifyUrl": "https://open.spotify.com/track/7LyhTlyFkFJdGkpBoENPX6",
-      "duration": 116073,
-      "previewUrl": ""
-    },
-    {
-      "id": "4NVCbTM616gB2f1H8AJ8bZ",
-      "name": "Mistletoe",
-      "artist": "Justin Bieber",
-      "album": "Under The Mistletoe (Deluxe Edition)",
-      "albumArt": "https://i.scdn.co/image/ab67616d0000b27373e63ed1715cf90a7b1d530e",
-      "playedAt": "2026-12-19T07:36:07.444Z",
-      "spotifyUrl": "https://open.spotify.com/track/4NVCbTM616gB2f1H8AJ8bZ",
-      "duration": 182946,
       "previewUrl": ""
     }
   ],
