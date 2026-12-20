@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T22:28:26.431Z",
+  "generatedAt": "2026-12-20T22:41:25.816Z",
   "user": "masatoT",
   "watched": [
     {
@@ -293,36 +293,6 @@
     {
       "type": "show",
       "kind": "drama",
-      "trakt": 1388,
-      "tmdb": 1396,
-      "slug": "breaking-bad",
-      "year": 2008,
-      "released": "2008-01-20",
-      "traktTitle": "Breaking Bad",
-      "details": {
-        "poster": "/anFx9aTOOYqgS3v7x3R84Kz67ly.jpg",
-        "genres": [
-          "ドラマ",
-          "犯罪"
-        ],
-        "overview": "家族に金を残したい―。ガンで余命宣告された冴えない高校の化学教師が、元教え子と組みドラッグ精製と売買に手を染める。",
-        "overviewLang": "ja",
-        "title": "ブレイキング・バッド",
-        "originalTitle": "Breaking Bad",
-        "runtime": null,
-        "releaseDate": "2008-01-20",
-        "seasons": 5,
-        "episodes": 62
-      },
-      "plays": 0,
-      "lastWatchedAt": null,
-      "recordedOrder": null,
-      "rating": 8,
-      "ratedAt": "2026-10-05T01:45:22.000Z"
-    },
-    {
-      "type": "show",
-      "kind": "drama",
       "trakt": 5882,
       "tmdb": 5920,
       "slug": "the-mentalist",
@@ -345,8 +315,8 @@
         "seasons": 7,
         "episodes": 151
       },
-      "plays": 23,
-      "lastWatchedAt": "2026-10-05T02:59:00.000Z",
+      "plays": 0,
+      "lastWatchedAt": null,
       "recordedOrder": null,
       "rating": 8,
       "ratedAt": "2026-10-05T02:59:49.000Z"
@@ -408,8 +378,8 @@
         "seasons": 5,
         "episodes": 73
       },
-      "plays": 1,
-      "lastWatchedAt": "2026-11-27T05:28:00.000Z",
+      "plays": 0,
+      "lastWatchedAt": null,
       "recordedOrder": null,
       "rating": 9,
       "ratedAt": "2026-11-27T05:29:01.000Z"
@@ -506,37 +476,6 @@
       "recordedOrder": null,
       "rating": 8,
       "ratedAt": "2026-11-26T04:31:50.000Z"
-    },
-    {
-      "type": "show",
-      "kind": "drama",
-      "trakt": 1393,
-      "tmdb": 1402,
-      "slug": "the-walking-dead",
-      "year": 2010,
-      "released": "2010-10-31",
-      "traktTitle": "The Walking Dead",
-      "details": {
-        "poster": "/oc09SywjXI331Y6ep8LIq8SIuqV.jpg",
-        "genres": [
-          "Action & Adventure",
-          "ドラマ",
-          "Sci-Fi & Fantasy"
-        ],
-        "overview": "ある日死者が次々と蘇り、死者に噛まれると死に至りゾンビとなってしまう現象が世界で大量発生した未来が舞台である。生き残った人々は成すすべも無くただ社会文明が崩壊してくなか、必死に生きていく。元保安官リックとその家族もまた生き残るための戦いを続けていく。",
-        "overviewLang": "ja",
-        "title": "ウォーキング・デッド",
-        "originalTitle": "The Walking Dead",
-        "runtime": null,
-        "releaseDate": "2010-10-31",
-        "seasons": 11,
-        "episodes": 177
-      },
-      "plays": 9,
-      "lastWatchedAt": "2026-10-11T12:01:00.000Z",
-      "recordedOrder": null,
-      "rating": null,
-      "ratedAt": null
     },
     {
       "type": "show",
@@ -710,8 +649,8 @@
         "seasons": 6,
         "episodes": 202
       },
-      "plays": 152,
-      "lastWatchedAt": "2026-10-05T13:35:00.000Z",
+      "plays": 0,
+      "lastWatchedAt": null,
       "recordedOrder": null,
       "rating": 10,
       "ratedAt": "2026-10-05T13:36:30.000Z"
@@ -1221,7 +1160,7 @@
         "episodes": 12
       },
       "plays": 12,
-      "lastWatchedAt": "2026-12-16T17:29:00.000Z",
+      "lastWatchedAt": "2026-12-20T14:24:00.000Z",
       "recordedOrder": null,
       "rating": 6,
       "ratedAt": "2026-11-27T05:27:09.000Z"
@@ -1348,6 +1287,38 @@
     {
       "type": "show",
       "kind": "anime",
+      "trakt": 156244,
+      "tmdb": 96402,
+      "slug": "bofuri-i-don-t-want-to-get-hurt-so-i-ll-max-out-my-defense",
+      "year": 2020,
+      "released": "2020-01-08",
+      "traktTitle": "BOFURI: I Don’t Want to Get Hurt, so I’ll Max Out My Defense.",
+      "details": {
+        "poster": "/33t9rt31ZKzi97VE9wjEd0whKHq.jpg",
+        "genres": [
+          "アニメーション",
+          "Action & Adventure",
+          "コメディ",
+          "Sci-Fi & Fantasy"
+        ],
+        "overview": "人気のVRMMO「NewWorld Online」に超大型新人現る!? あらゆる攻撃を無効化し、致死毒スキルでモンスターもプレイヤーも徹底蹂躙！ 異常な戦いぶりから「歩く要塞」とも「ラスボス」とも呼ばれるそのプレイヤーの正体は、ただの美少女初心者だった！ 何を隠そうこのメイプルは、友人のサリーに勧められてゲームをスタートさせたばかり。ゲーム知識に乏しく、ステータスポイントをVIT（防御力）に極振りしてしまい、最初はザコモンスターにすら翻弄される始末だったが……。痛っ......くない!? モンスターにどつき回されてもダメージゼロ、さらには運良く一撃必殺のカウンタースキルまで手に入れてしまう！ ひと癖もふた癖もある仲間たちも加わり、ますます成長していくメイプル。ノーダメージな大冒険が幕を開ける！",
+        "overviewLang": "ja",
+        "title": "痛いのは嫌なので防御力に極振りしたいと思います。",
+        "originalTitle": "痛いのは嫌なので防御力に極振りしたいと思います。",
+        "runtime": 24,
+        "releaseDate": "2020-01-08",
+        "seasons": 2,
+        "episodes": 24
+      },
+      "plays": 1,
+      "lastWatchedAt": "2026-12-20T06:21:00.000Z",
+      "recordedOrder": null,
+      "rating": null,
+      "ratedAt": null
+    },
+    {
+      "type": "show",
+      "kind": "anime",
       "trakt": 158594,
       "tmdb": 95479,
       "slug": "jujutsu-kaisen",
@@ -1375,6 +1346,37 @@
       "recordedOrder": null,
       "rating": 9,
       "ratedAt": "2026-11-13T11:34:25.000Z"
+    },
+    {
+      "type": "show",
+      "kind": "anime",
+      "trakt": 179526,
+      "tmdb": 123446,
+      "slug": "the-great-jahy-will-not-be-defeated",
+      "year": 2021,
+      "released": "2021-08-01",
+      "traktTitle": "The Great Jahy Will Not Be Defeated!",
+      "details": {
+        "poster": "/4C8Eek9rDJB5Sfz6qlcYQFbcoYX.jpg",
+        "genres": [
+          "アニメーション",
+          "コメディ",
+          "Sci-Fi & Fantasy"
+        ],
+        "overview": "魔界で、魔王につぐNo.2の地位を誇っていたジャヒー様。魔族たちからは恐れられ、わがまま言いたい放題、ぜいたくしたい放題、我が世の春を謳歌していた──はずが、魔法 少女の襲撃を受けて、人間界にふっ飛ばされてしまった。魔力の源である魔石を砕かれ、権力も美貌もどこへやら。ちんまりかわいい姿に落ちぶれてしまう。貧乏暮らしを強いられ、風呂なし4畳半住まいで、居酒屋バイトの日々。同情も家賃の催促もふっ飛ばして、野望は大きく「魔界復興」だ！",
+        "overviewLang": "ja",
+        "title": "ジャヒー様はくじけない！",
+        "originalTitle": "ジャヒー様はくじけない！",
+        "runtime": 24,
+        "releaseDate": "2021-08-01",
+        "seasons": 1,
+        "episodes": 20
+      },
+      "plays": 1,
+      "lastWatchedAt": "2026-12-20T03:34:00.000Z",
+      "recordedOrder": null,
+      "rating": null,
+      "ratedAt": null
     },
     {
       "type": "movie",
@@ -1490,7 +1492,7 @@
         "episodes": 13
       },
       "plays": 13,
-      "lastWatchedAt": "2026-12-09T16:04:00.000Z",
+      "lastWatchedAt": "2026-12-20T04:43:00.000Z",
       "recordedOrder": null,
       "rating": 10,
       "ratedAt": "2026-12-03T09:25:59.000Z"
@@ -1859,38 +1861,39 @@
         "seasons": 1,
         "episodes": 12
       },
-      "plays": 1,
-      "lastWatchedAt": "2026-12-19T16:00:00.000Z",
+      "plays": 12,
+      "lastWatchedAt": "2026-12-20T13:28:00.000Z",
       "recordedOrder": null,
-      "rating": null,
-      "ratedAt": null
+      "rating": 6,
+      "ratedAt": "2026-12-20T13:29:06.000Z"
     },
     {
       "type": "show",
       "kind": "anime",
-      "trakt": 207030,
-      "tmdb": 223564,
-      "slug": "the-100-girlfriends-who-really-really-really-really-really-love-you",
-      "year": 2023,
-      "released": "2023-10-08",
-      "traktTitle": "The 100 Girlfriends Who Really, Really, Really, Really, REALLY Love You",
+      "trakt": 206949,
+      "tmdb": 229443,
+      "slug": "tis-time-for-torture-princess",
+      "year": 2024,
+      "released": "2024-01-09",
+      "traktTitle": "Tis Time for \"Torture,\" Princess",
       "details": {
-        "poster": "/fOfFcOays1whjqBOEkEznVgyhVi.jpg",
+        "poster": "/k85CRo3kUuRavFPZX1VuUUvQaaD.jpg",
         "genres": [
           "アニメーション",
-          "コメディ"
+          "コメディ",
+          "Sci-Fi & Fantasy"
         ],
-        "overview": "中学で失恋100回を達成した愛城恋太郎は、高校でこそ彼女を!と願い訪れた神社で、現れた恋の神様から「高校で出会う運命の人は100人いる」と告げられる。しかし神様いわく、運命の人と出会った人間は、その相手と愛し合って幸せになれなければ死んでしまうという・・・・・・。次々に待ち受ける運命の人との出会いーどうする恋太郎? どうなる100人の彼女!?",
+        "overview": "国王軍と魔王軍が衝突を始め、幾年月──。\n\n戦禍を生き抜き、多くの成果を上げてきた国王軍の王女にして第三騎士団騎士団長である“姫”と、意思を持ち姫に仕える聖剣“エクス”。2人は魔王軍に捕えられ、固く冷たい監獄の中に囚われていた。\n\nある日、姫の前に現れた魔王軍最高位拷問官トーチャー・トルチュールは王国の秘密を聞き出そうと姫に囁く…\n\n「姫様“拷問”の時間です」\n\nいよいよ、魔王軍による凄惨な“拷問”が姫を襲う。姫は、“拷問”に耐え王国の秘密を守り切ることができるのだろうか……。",
         "overviewLang": "ja",
-        "title": "君のことが大大大大大好きな100人の彼女",
-        "originalTitle": "君のことが大大大大大好きな100人の彼女",
-        "runtime": 23,
-        "releaseDate": "2023-10-08",
+        "title": "姫様“拷問”の時間です",
+        "originalTitle": "姫様“拷問”の時間です",
+        "runtime": 24,
+        "releaseDate": "2024-01-09",
         "seasons": 1,
-        "episodes": 36
+        "episodes": 24
       },
-      "plays": 1,
-      "lastWatchedAt": "2026-11-27T05:30:00.000Z",
+      "plays": 2,
+      "lastWatchedAt": "2026-12-20T13:31:00.000Z",
       "recordedOrder": null,
       "rating": null,
       "ratedAt": null
@@ -1991,6 +1994,37 @@
     {
       "type": "show",
       "kind": "anime",
+      "trakt": 194536,
+      "tmdb": 196950,
+      "slug": "witch-hat-atelier",
+      "year": 2026,
+      "released": "2026-04-06",
+      "traktTitle": "Witch Hat Atelier",
+      "details": {
+        "poster": "/1qGSBnrANHLX8C7KqGuPDCylns2.jpg",
+        "genres": [
+          "アニメーション",
+          "ドラマ",
+          "Sci-Fi & Fantasy"
+        ],
+        "overview": "「魔法」――、それは世界に溢れていて人々の生活を豊かにする、なくてはならない便利な“奇跡”。けれど、 “魔法をかけることが出来るのは魔法使いだけ”。魔法をかける瞬間を見てはならないのがこの世界の掟。小さな村で母親の手伝いをしながら暮らす少女・ココは、それでも幼い頃から魔法使いへの憧れを抱き続けていた。ある日、村を訪れた魔法使いの青年・キーフリーが魔法を使うところを覗き見てしまい、大きな秘密を知ることになる。\n\nそれは、特別な道具で魔法陣を描けば、本当は誰にでも魔法が使えるという、魔法使い達が隠した「絶対の秘密」だった――。壮麗で幻想的な世界の裏に影を落とす、大人達が口を閉ざした魔法の歴史。「知らざる者ふつうの子 」として生まれ、キーフリーの弟子として魔法を学ぶことになったココは、アトリエの仲間と共に探求と成長を重ねていく中で、秘密多き魔法使いの世界へと足を踏み入れていく。――これは、絶望を知り、希望へと手を伸ばす、子供たちの物語。",
+        "overviewLang": "ja",
+        "title": "とんがり帽子のアトリエ",
+        "originalTitle": "とんがり帽子のアトリエ",
+        "runtime": 24,
+        "releaseDate": "2026-04-06",
+        "seasons": 1,
+        "episodes": 13
+      },
+      "plays": 1,
+      "lastWatchedAt": "2026-12-20T13:55:00.000Z",
+      "recordedOrder": null,
+      "rating": null,
+      "ratedAt": null
+    },
+    {
+      "type": "show",
+      "kind": "anime",
       "trakt": 315787,
       "tmdb": 312949,
       "slug": "chainsmoker-cat",
@@ -2014,7 +2048,7 @@
         "episodes": 12
       },
       "plays": 12,
-      "lastWatchedAt": "2026-12-16T15:09:00.000Z",
+      "lastWatchedAt": "2026-12-20T04:17:00.000Z",
       "recordedOrder": null,
       "rating": 8,
       "ratedAt": "2026-11-10T23:10:58.000Z"
@@ -2076,6 +2110,36 @@
       "recordedOrder": 14563548411,
       "rating": 6,
       "ratedAt": "2026-10-23T09:24:59.000Z"
+    },
+    {
+      "type": "show",
+      "kind": "anime",
+      "trakt": 276103,
+      "tmdb": 283938,
+      "slug": "even-the-student-council-has-its-holes",
+      "year": 2026,
+      "released": "2026-10-04",
+      "traktTitle": "Even the Student Council Has Its Holes!",
+      "details": {
+        "poster": "/n7C1Y1GnZ23IKVblNwiYVrymA4N.jpg",
+        "genres": [
+          "アニメーション",
+          "コメディ"
+        ],
+        "overview": "私立藤成学園高等部１年の水之江梅は国語の成績は抜群な一方、理系科目は進級に響くほど壊滅的。内申点をあげるため生徒会の役員となるもののそこにはカリスマむっつり、怖くて優しい清楚な会計、生意気可愛い男の子、小っちゃな捨て猫庶務など、何やら変わった子たちが勢揃いでドタバタな毎日が待ち受けていた！",
+        "overviewLang": "ja",
+        "title": "生徒会にも穴はある！",
+        "originalTitle": "生徒会にも穴はある！",
+        "runtime": 24,
+        "releaseDate": "2026-10-04",
+        "seasons": 1,
+        "episodes": 12
+      },
+      "plays": 1,
+      "lastWatchedAt": "2026-12-20T11:31:00.000Z",
+      "recordedOrder": null,
+      "rating": null,
+      "ratedAt": null
     }
   ],
   "watchlist": [
@@ -2440,6 +2504,62 @@
       "rating": null
     },
     {
+      "type": "show",
+      "kind": "anime",
+      "trakt": 39055,
+      "tmdb": 39218,
+      "slug": "puella-magi-madoka-magica",
+      "year": 2011,
+      "released": "2011-01-07",
+      "traktTitle": "Puella Magi Madoka Magica",
+      "details": {
+        "poster": "/qYPUVIhKYirbmVrdEJBZ3ZYpTeE.jpg",
+        "genres": [
+          "アニメーション",
+          "ドラマ",
+          "Sci-Fi & Fantasy"
+        ],
+        "overview": "大好きな家族がいて、親友がいて、時には笑い、時には泣く。見滝原中学校に通う中学二年生・鹿目まどかも、そんな日常の中で暮らす一人。ある日、彼女に不思議な出会いが訪れる。それは、彼女の運命を変えてしまうような出会い――それは、新たなる魔法少女物語の始まり――",
+        "overviewLang": "ja",
+        "title": "魔法少女まどか☆マギカ",
+        "originalTitle": "魔法少女まどか☆マギカ",
+        "runtime": 25,
+        "releaseDate": "2011-01-07",
+        "seasons": 1,
+        "episodes": 12
+      },
+      "listedAt": "2026-11-27T05:26:24.000Z",
+      "rating": null
+    },
+    {
+      "type": "show",
+      "kind": "anime",
+      "trakt": 39055,
+      "tmdb": 39218,
+      "slug": "puella-magi-madoka-magica",
+      "year": 2011,
+      "released": "2011-01-07",
+      "traktTitle": "Puella Magi Madoka Magica",
+      "details": {
+        "poster": "/qYPUVIhKYirbmVrdEJBZ3ZYpTeE.jpg",
+        "genres": [
+          "アニメーション",
+          "ドラマ",
+          "Sci-Fi & Fantasy"
+        ],
+        "overview": "大好きな家族がいて、親友がいて、時には笑い、時には泣く。見滝原中学校に通う中学二年生・鹿目まどかも、そんな日常の中で暮らす一人。ある日、彼女に不思議な出会いが訪れる。それは、彼女の運命を変えてしまうような出会い――それは、新たなる魔法少女物語の始まり――",
+        "overviewLang": "ja",
+        "title": "魔法少女まどか☆マギカ",
+        "originalTitle": "魔法少女まどか☆マギカ",
+        "runtime": 25,
+        "releaseDate": "2011-01-07",
+        "seasons": 1,
+        "episodes": 12
+      },
+      "listedAt": "2026-11-27T05:26:24.000Z",
+      "rating": null
+    },
+    {
       "type": "movie",
       "kind": "movie",
       "trakt": 126922,
@@ -2655,6 +2775,64 @@
         "episodes": 25
       },
       "listedAt": "2026-11-27T05:28:41.000Z",
+      "rating": null
+    },
+    {
+      "type": "show",
+      "kind": "anime",
+      "trakt": 122649,
+      "tmdb": 74185,
+      "slug": "girls-last-tour",
+      "year": 2017,
+      "released": "2017-10-06",
+      "traktTitle": "Girls' Last Tour",
+      "details": {
+        "poster": "/dI1EtwlBqQL3hb20AF7RLHe11Rn.jpg",
+        "genres": [
+          "アニメーション",
+          "Action & Adventure",
+          "謎",
+          "Sci-Fi & Fantasy"
+        ],
+        "overview": "繁栄と栄華を極めた人間たちの文明が崩壊してから長い年月が過ぎた。生き物のほとんどが死に絶え、全てが終わってしまった世界。残されたのは廃墟となった巨大都市と朽ち果てた機械だけ。いつ世界は終わってしまったのか、なぜ世界は終わってしまったのか、そんなことを疑問にさえ思わなくなった終わりの世界で、ふたりぼっちになってしまった少女、チトとユーリ。ふたりは今日も延々と続く廃墟の中を、愛車ケッテンクラートに乗って、あてもなく彷徨う。",
+        "overviewLang": "ja",
+        "title": "少女終末旅行",
+        "originalTitle": "少女終末旅行",
+        "runtime": 25,
+        "releaseDate": "2017-10-06",
+        "seasons": 1,
+        "episodes": 12
+      },
+      "listedAt": "2026-11-27T05:28:21.000Z",
+      "rating": null
+    },
+    {
+      "type": "show",
+      "kind": "anime",
+      "trakt": 122649,
+      "tmdb": 74185,
+      "slug": "girls-last-tour",
+      "year": 2017,
+      "released": "2017-10-06",
+      "traktTitle": "Girls' Last Tour",
+      "details": {
+        "poster": "/dI1EtwlBqQL3hb20AF7RLHe11Rn.jpg",
+        "genres": [
+          "アニメーション",
+          "Action & Adventure",
+          "謎",
+          "Sci-Fi & Fantasy"
+        ],
+        "overview": "繁栄と栄華を極めた人間たちの文明が崩壊してから長い年月が過ぎた。生き物のほとんどが死に絶え、全てが終わってしまった世界。残されたのは廃墟となった巨大都市と朽ち果てた機械だけ。いつ世界は終わってしまったのか、なぜ世界は終わってしまったのか、そんなことを疑問にさえ思わなくなった終わりの世界で、ふたりぼっちになってしまった少女、チトとユーリ。ふたりは今日も延々と続く廃墟の中を、愛車ケッテンクラートに乗って、あてもなく彷徨う。",
+        "overviewLang": "ja",
+        "title": "少女終末旅行",
+        "originalTitle": "少女終末旅行",
+        "runtime": 25,
+        "releaseDate": "2017-10-06",
+        "seasons": 1,
+        "episodes": 12
+      },
+      "listedAt": "2026-11-27T05:28:21.000Z",
       "rating": null
     },
     {
@@ -2992,62 +3170,6 @@
     {
       "type": "show",
       "kind": "anime",
-      "trakt": 206949,
-      "tmdb": 229443,
-      "slug": "tis-time-for-torture-princess",
-      "year": 2024,
-      "released": "2024-01-09",
-      "traktTitle": "Tis Time for \"Torture,\" Princess",
-      "details": {
-        "poster": "/k85CRo3kUuRavFPZX1VuUUvQaaD.jpg",
-        "genres": [
-          "アニメーション",
-          "コメディ",
-          "Sci-Fi & Fantasy"
-        ],
-        "overview": "国王軍と魔王軍が衝突を始め、幾年月──。\n\n戦禍を生き抜き、多くの成果を上げてきた国王軍の王女にして第三騎士団騎士団長である“姫”と、意思を持ち姫に仕える聖剣“エクス”。2人は魔王軍に捕えられ、固く冷たい監獄の中に囚われていた。\n\nある日、姫の前に現れた魔王軍最高位拷問官トーチャー・トルチュールは王国の秘密を聞き出そうと姫に囁く…\n\n「姫様“拷問”の時間です」\n\nいよいよ、魔王軍による凄惨な“拷問”が姫を襲う。姫は、“拷問”に耐え王国の秘密を守り切ることができるのだろうか……。",
-        "overviewLang": "ja",
-        "title": "姫様“拷問”の時間です",
-        "originalTitle": "姫様“拷問”の時間です",
-        "runtime": 24,
-        "releaseDate": "2024-01-09",
-        "seasons": 1,
-        "episodes": 24
-      },
-      "listedAt": "2026-11-27T05:28:28.000Z",
-      "rating": null
-    },
-    {
-      "type": "show",
-      "kind": "anime",
-      "trakt": 206949,
-      "tmdb": 229443,
-      "slug": "tis-time-for-torture-princess",
-      "year": 2024,
-      "released": "2024-01-09",
-      "traktTitle": "Tis Time for \"Torture,\" Princess",
-      "details": {
-        "poster": "/k85CRo3kUuRavFPZX1VuUUvQaaD.jpg",
-        "genres": [
-          "アニメーション",
-          "コメディ",
-          "Sci-Fi & Fantasy"
-        ],
-        "overview": "国王軍と魔王軍が衝突を始め、幾年月──。\n\n戦禍を生き抜き、多くの成果を上げてきた国王軍の王女にして第三騎士団騎士団長である“姫”と、意思を持ち姫に仕える聖剣“エクス”。2人は魔王軍に捕えられ、固く冷たい監獄の中に囚われていた。\n\nある日、姫の前に現れた魔王軍最高位拷問官トーチャー・トルチュールは王国の秘密を聞き出そうと姫に囁く…\n\n「姫様“拷問”の時間です」\n\nいよいよ、魔王軍による凄惨な“拷問”が姫を襲う。姫は、“拷問”に耐え王国の秘密を守り切ることができるのだろうか……。",
-        "overviewLang": "ja",
-        "title": "姫様“拷問”の時間です",
-        "originalTitle": "姫様“拷問”の時間です",
-        "runtime": 24,
-        "releaseDate": "2024-01-09",
-        "seasons": 1,
-        "episodes": 24
-      },
-      "listedAt": "2026-11-27T05:28:28.000Z",
-      "rating": null
-    },
-    {
-      "type": "show",
-      "kind": "anime",
       "trakt": 217583,
       "tmdb": 238846,
       "slug": "brave-bang-bravern",
@@ -3375,62 +3497,6 @@
         "releaseDate": "2025-10-17"
       },
       "listedAt": "2026-12-02T09:11:04.000Z",
-      "rating": null
-    },
-    {
-      "type": "show",
-      "kind": "anime",
-      "trakt": 194536,
-      "tmdb": 196950,
-      "slug": "witch-hat-atelier",
-      "year": 2026,
-      "released": "2026-04-06",
-      "traktTitle": "Witch Hat Atelier",
-      "details": {
-        "poster": "/1qGSBnrANHLX8C7KqGuPDCylns2.jpg",
-        "genres": [
-          "アニメーション",
-          "ドラマ",
-          "Sci-Fi & Fantasy"
-        ],
-        "overview": "「魔法」――、それは世界に溢れていて人々の生活を豊かにする、なくてはならない便利な“奇跡”。けれど、 “魔法をかけることが出来るのは魔法使いだけ”。魔法をかける瞬間を見てはならないのがこの世界の掟。小さな村で母親の手伝いをしながら暮らす少女・ココは、それでも幼い頃から魔法使いへの憧れを抱き続けていた。ある日、村を訪れた魔法使いの青年・キーフリーが魔法を使うところを覗き見てしまい、大きな秘密を知ることになる。\n\nそれは、特別な道具で魔法陣を描けば、本当は誰にでも魔法が使えるという、魔法使い達が隠した「絶対の秘密」だった――。壮麗で幻想的な世界の裏に影を落とす、大人達が口を閉ざした魔法の歴史。「知らざる者ふつうの子 」として生まれ、キーフリーの弟子として魔法を学ぶことになったココは、アトリエの仲間と共に探求と成長を重ねていく中で、秘密多き魔法使いの世界へと足を踏み入れていく。――これは、絶望を知り、希望へと手を伸ばす、子供たちの物語。",
-        "overviewLang": "ja",
-        "title": "とんがり帽子のアトリエ",
-        "originalTitle": "とんがり帽子のアトリエ",
-        "runtime": 24,
-        "releaseDate": "2026-04-06",
-        "seasons": 1,
-        "episodes": 13
-      },
-      "listedAt": "2026-11-27T05:43:58.000Z",
-      "rating": null
-    },
-    {
-      "type": "show",
-      "kind": "anime",
-      "trakt": 194536,
-      "tmdb": 196950,
-      "slug": "witch-hat-atelier",
-      "year": 2026,
-      "released": "2026-04-06",
-      "traktTitle": "Witch Hat Atelier",
-      "details": {
-        "poster": "/1qGSBnrANHLX8C7KqGuPDCylns2.jpg",
-        "genres": [
-          "アニメーション",
-          "ドラマ",
-          "Sci-Fi & Fantasy"
-        ],
-        "overview": "「魔法」――、それは世界に溢れていて人々の生活を豊かにする、なくてはならない便利な“奇跡”。けれど、 “魔法をかけることが出来るのは魔法使いだけ”。魔法をかける瞬間を見てはならないのがこの世界の掟。小さな村で母親の手伝いをしながら暮らす少女・ココは、それでも幼い頃から魔法使いへの憧れを抱き続けていた。ある日、村を訪れた魔法使いの青年・キーフリーが魔法を使うところを覗き見てしまい、大きな秘密を知ることになる。\n\nそれは、特別な道具で魔法陣を描けば、本当は誰にでも魔法が使えるという、魔法使い達が隠した「絶対の秘密」だった――。壮麗で幻想的な世界の裏に影を落とす、大人達が口を閉ざした魔法の歴史。「知らざる者ふつうの子 」として生まれ、キーフリーの弟子として魔法を学ぶことになったココは、アトリエの仲間と共に探求と成長を重ねていく中で、秘密多き魔法使いの世界へと足を踏み入れていく。――これは、絶望を知り、希望へと手を伸ばす、子供たちの物語。",
-        "overviewLang": "ja",
-        "title": "とんがり帽子のアトリエ",
-        "originalTitle": "とんがり帽子のアトリエ",
-        "runtime": 24,
-        "releaseDate": "2026-04-06",
-        "seasons": 1,
-        "episodes": 13
-      },
-      "listedAt": "2026-11-27T05:43:58.000Z",
       "rating": null
     }
   ]
