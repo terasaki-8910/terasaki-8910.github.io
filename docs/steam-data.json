@@ -1,18 +1,39 @@
 {
-  "lastUpdated": "2026-12-21T05:14:38.086Z",
+  "lastUpdated": "2026-12-21T14:54:04.501Z",
   "player": {
     "personaname": "masa669a",
     "avatarUrl": "https://avatars.steamstatic.com/3bfbc1d2795d6c6c4e7bfd5f05132fa8010d68c8_full.jpg",
     "profileUrl": "https://steamcommunity.com/id/modadadadaaaagnsb/"
   },
-  "ownedGamesCount": 52,
+  "ownedGamesCount": 61,
   "recentlyPlayed": [
+    {
+      "appid": 227300,
+      "name": "Euro Truck Simulator 2",
+      "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/227300/adc18a4fc9adc0330144b76d61cbda68bb2394a0.jpg",
+      "playtime2weeksMinutes": 110,
+      "playtimeForeverMinutes": 110
+    },
+    {
+      "appid": 3101040,
+      "name": "Magical Girl Witch Trials (魔法少女ノ魔女裁判)",
+      "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/3101040/8a8cabc19943234faa0a59154775897858e66897.jpg",
+      "playtime2weeksMinutes": 71,
+      "playtimeForeverMinutes": 71
+    },
     {
       "appid": 2060160,
       "name": "The Farmer Was Replaced",
       "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/2060160/c5e5f32afc4cc79cc7a92bf174375367509e2866.jpg",
       "playtime2weeksMinutes": 57,
       "playtimeForeverMinutes": 57
+    },
+    {
+      "appid": 1659040,
+      "name": "HITMAN World of Assassination",
+      "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/1659040/552be1d38866afd1c33f682323d325130e7d0ce6.jpg",
+      "playtime2weeksMinutes": 17,
+      "playtimeForeverMinutes": 17
     }
   ],
   "library": [
@@ -89,6 +110,18 @@
       "playtimeForeverMinutes": 114
     },
     {
+      "appid": 227300,
+      "name": "Euro Truck Simulator 2",
+      "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/227300/adc18a4fc9adc0330144b76d61cbda68bb2394a0.jpg",
+      "playtimeForeverMinutes": 110
+    },
+    {
+      "appid": 3101040,
+      "name": "Magical Girl Witch Trials",
+      "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/3101040/8a8cabc19943234faa0a59154775897858e66897.jpg",
+      "playtimeForeverMinutes": 71
+    },
+    {
       "appid": 1954420,
       "name": "[Riichi City] × [Kaiji: Against All Rules] Collab Confirmed!",
       "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/1954420/cde6b957e499f7ee89401d9fcfaaf313d314fe9f.jpg",
@@ -111,6 +144,12 @@
       "name": "The Farmer Was Replaced",
       "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/2060160/c5e5f32afc4cc79cc7a92bf174375367509e2866.jpg",
       "playtimeForeverMinutes": 57
+    },
+    {
+      "appid": 1659040,
+      "name": "HITMAN World of Assassination",
+      "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/1659040/552be1d38866afd1c33f682323d325130e7d0ce6.jpg",
+      "playtimeForeverMinutes": 17
     },
     {
       "appid": 4000,
@@ -158,12 +197,6 @@
       "appid": 205930,
       "name": "Hitman: Sniper Challenge",
       "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/205930/756d0ca797b4c8a1340dd73bf49b0bb0656a1802.jpg",
-      "playtimeForeverMinutes": 0
-    },
-    {
-      "appid": 227300,
-      "name": "Euro Truck Simulator 2",
-      "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/227300/adc18a4fc9adc0330144b76d61cbda68bb2394a0.jpg",
       "playtimeForeverMinutes": 0
     },
     {
@@ -257,6 +290,18 @@
       "playtimeForeverMinutes": 0
     },
     {
+      "appid": 960170,
+      "name": "DJMAX RESPECT V",
+      "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/960170/52d095b3a62f3add88003a24b53083e1444fe8e8.jpg",
+      "playtimeForeverMinutes": 0
+    },
+    {
+      "appid": 997010,
+      "name": "Police Simulator: Patrol Officers",
+      "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/997010/c70e222d018ee6aa2571d1c41b7c928f20dfc00f.jpg",
+      "playtimeForeverMinutes": 0
+    },
+    {
       "appid": 1035510,
       "name": "Ultimate Zombie Defense",
       "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/1035510/19ea5aca745585e84592011e0856661304167466.jpg",
@@ -281,6 +326,12 @@
       "playtimeForeverMinutes": 0
     },
     {
+      "appid": 1336490,
+      "name": "Against the Storm",
+      "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/1336490/44ec53399bb08097ee5a348b722b2bfecc04a97c.jpg",
+      "playtimeForeverMinutes": 0
+    },
+    {
       "appid": 1426210,
       "name": "It Takes Two",
       "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/1426210/6b15f6d81c4fc52056f4928b363b7fac591a945b.jpg",
@@ -290,6 +341,12 @@
       "appid": 1455900,
       "name": "Plunder Panic",
       "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/1455900/8356fd47e11e23ecd2f3f345e6ee5e864005ef15.jpg",
+      "playtimeForeverMinutes": 0
+    },
+    {
+      "appid": 1462040,
+      "name": "FINAL FANTASY VII REMAKE INTERGRADE",
+      "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/1462040/3cf19bc8fa3bc953d68a9b46b0a7555839188da0.jpg",
       "playtimeForeverMinutes": 0
     },
     {
@@ -323,9 +380,27 @@
       "playtimeForeverMinutes": 0
     },
     {
+      "appid": 2909400,
+      "name": "FINAL FANTASY VII REBIRTH",
+      "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/2909400/3dacad0a047962a94501d9d028c095993c48ce8b.jpg",
+      "playtimeForeverMinutes": 0
+    },
+    {
       "appid": 3240220,
       "name": "Grand Theft Auto V Enhanced",
       "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/3240220/8355a7bbdb704f727bfba80ec56bc7228991338e.jpg",
+      "playtimeForeverMinutes": 0
+    },
+    {
+      "appid": 3717330,
+      "name": "Yakuza Kiwami",
+      "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/3717330/d25d88f8f212dbedaca783ffa19c3dd7c13f7ebc.jpg",
+      "playtimeForeverMinutes": 0
+    },
+    {
+      "appid": 3717340,
+      "name": "Yakuza Kiwami 2",
+      "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/3717340/9c8c6983afaee85ad983fa8bd9d61a530b226e23.jpg",
       "playtimeForeverMinutes": 0
     }
   ],
@@ -457,7 +532,7 @@
           "description": "Caught 90 kinds of Pals",
           "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1623730/1e563b90a76ab22e938ddac69e039311cd129ab8.jpg",
           "unlockedAt": "2024-02-02T11:36:25.000Z",
-          "percent": 45.2
+          "percent": 45.1
         },
         {
           "name": "Hillside Sovereign",
@@ -486,21 +561,21 @@
           "description": null,
           "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/990080/92b36c71d5eed910a58979f776c1d70a93ab117b.jpg",
           "unlockedAt": "2026-09-13T13:09:22.000Z",
-          "percent": 22.7
+          "percent": 22.8
         },
         {
           "name": "A Keen Sense of Spell",
           "description": null,
           "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/990080/c54dcf12698edd975e71c525185854c635f60941.jpg",
           "unlockedAt": "2026-09-12T08:21:27.000Z",
-          "percent": 70.6
+          "percent": 70.7
         },
         {
           "name": "Troll with the Punches",
           "description": null,
           "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/990080/5c9e26c4941ae4fc98c6eaf3c023e3a18dc2df51.jpg",
           "unlockedAt": "2026-09-12T04:30:37.000Z",
-          "percent": 76.2
+          "percent": 76.3
         }
       ]
     },
