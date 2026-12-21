@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-20T02:47:09.951Z",
+  "lastUpdated": "2026-12-21T03:02:37.492Z",
   "tracks": [
     {
       "id": "7guT1V4QGvfUafWOX8NiYI",
@@ -7,9 +7,86 @@
       "artist": "ZUTOMAYO",
       "album": "微熱魔",
       "albumArt": "https://i.scdn.co/image/ab67616d0000b273596712b3538ad8a806c2d9d2",
-      "playedAt": "2026-12-19T23:42:13.703Z",
+      "playedAt": "2026-12-21T02:57:33.391Z",
       "spotifyUrl": "https://open.spotify.com/track/7guT1V4QGvfUafWOX8NiYI",
       "duration": 216700,
+      "previewUrl": ""
+    },
+    {
+      "id": "12usPU2WnqgCHAW1EK2dfd",
+      "name": "青のすみか",
+      "artist": "Tatsuya Kitani",
+      "album": "青のすみか",
+      "albumArt": "https://i.scdn.co/image/ab67616d0000b27387d3383ad8d19ab88aa83a4a",
+      "playedAt": "2026-12-21T02:48:50.271Z",
+      "spotifyUrl": "https://open.spotify.com/track/12usPU2WnqgCHAW1EK2dfd",
+      "duration": 196466,
+      "previewUrl": ""
+    },
+    {
+      "id": "7lFzS8uBjpXckGjQQcpJrW",
+      "name": "不可逆リプレイス - Fukagyaku Replace",
+      "artist": "MY FIRST STORY",
+      "album": "ANTITHESE",
+      "albumArt": "https://i.scdn.co/image/ab67616d0000b273a7c40bdda1c31a91cb8bd474",
+      "playedAt": "2026-12-21T02:37:13.083Z",
+      "spotifyUrl": "https://open.spotify.com/track/7lFzS8uBjpXckGjQQcpJrW",
+      "duration": 233733,
+      "previewUrl": ""
+    },
+    {
+      "id": "2ZT6eELxeETGamaiXu6vmk",
+      "name": "more than words",
+      "artist": "Hitsujibungaku",
+      "album": "more than words",
+      "albumArt": "https://i.scdn.co/image/ab67616d0000b273a896d95ee294f8fe78766a4c",
+      "playedAt": "2026-12-21T02:37:03.109Z",
+      "spotifyUrl": "https://open.spotify.com/track/2ZT6eELxeETGamaiXu6vmk",
+      "duration": 289720,
+      "previewUrl": ""
+    },
+    {
+      "id": "1430GkKh9OD6jtKNV7pu0Q",
+      "name": "クラクラ",
+      "artist": "Ado",
+      "album": "クラクラ",
+      "albumArt": "https://i.scdn.co/image/ab67616d0000b273988b821c5941355480bffdb6",
+      "playedAt": "2026-12-21T02:29:32.461Z",
+      "spotifyUrl": "https://open.spotify.com/track/1430GkKh9OD6jtKNV7pu0Q",
+      "duration": 191105,
+      "previewUrl": ""
+    },
+    {
+      "id": "3khEEPRyBeOUabbmOPJzAG",
+      "name": "KICK BACK",
+      "artist": "Kenshi Yonezu",
+      "album": "KICK BACK",
+      "albumArt": "https://i.scdn.co/image/ab67616d0000b273173fe2bb0d2a222613d80d86",
+      "playedAt": "2026-12-21T02:24:49.162Z",
+      "spotifyUrl": "https://open.spotify.com/track/3khEEPRyBeOUabbmOPJzAG",
+      "duration": 193495,
+      "previewUrl": ""
+    },
+    {
+      "id": "0kdqcbwei4MDWFEX5f33yG",
+      "name": "Bling-Bang-Bang-Born",
+      "artist": "Creepy Nuts",
+      "album": "Bling-Bang-Bang-Born",
+      "albumArt": "https://i.scdn.co/image/ab67616d0000b273c0d48f302d8baffa763cc9cb",
+      "playedAt": "2026-12-21T00:58:16.445Z",
+      "spotifyUrl": "https://open.spotify.com/track/0kdqcbwei4MDWFEX5f33yG",
+      "duration": 168135,
+      "previewUrl": ""
+    },
+    {
+      "id": "1di1C0QI6Y92yZPYn6XYAZ",
+      "name": "シルエット",
+      "artist": "KANA-BOON",
+      "album": "TIME",
+      "albumArt": "https://i.scdn.co/image/ab67616d0000b27364be01336a8f917538a60b74",
+      "playedAt": "2026-12-19T23:48:46.075Z",
+      "spotifyUrl": "https://open.spotify.com/track/1di1C0QI6Y92yZPYn6XYAZ",
+      "duration": 240133,
       "previewUrl": ""
     },
     {
@@ -98,17 +175,6 @@
       "playedAt": "2026-12-19T13:59:03.599Z",
       "spotifyUrl": "https://open.spotify.com/track/6YRbYPBqvwosSDIak2jkS7",
       "duration": 204776,
-      "previewUrl": ""
-    },
-    {
-      "id": "3khEEPRyBeOUabbmOPJzAG",
-      "name": "KICK BACK",
-      "artist": "Kenshi Yonezu",
-      "album": "KICK BACK",
-      "albumArt": "https://i.scdn.co/image/ab67616d0000b273173fe2bb0d2a222613d80d86",
-      "playedAt": "2026-12-19T13:55:32.774Z",
-      "spotifyUrl": "https://open.spotify.com/track/3khEEPRyBeOUabbmOPJzAG",
-      "duration": 193495,
       "previewUrl": ""
     },
     {
@@ -263,72 +329,6 @@
       "playedAt": "2026-12-19T07:57:41.362Z",
       "spotifyUrl": "https://open.spotify.com/track/4kVLd059k0S5WGNo8ULoZh",
       "duration": 144000,
-      "previewUrl": ""
-    },
-    {
-      "id": "3oTuTpF1F3A7rEC6RKsMRz",
-      "name": "Raindance (feat. Tems)",
-      "artist": "Dave, Tems",
-      "album": "The Boy Who Played the Harp",
-      "albumArt": "https://i.scdn.co/image/ab67616d0000b273fecaa7826bb0cbe139a8cb83",
-      "playedAt": "2026-12-19T07:55:17.111Z",
-      "spotifyUrl": "https://open.spotify.com/track/3oTuTpF1F3A7rEC6RKsMRz",
-      "duration": 219743,
-      "previewUrl": ""
-    },
-    {
-      "id": "2fQpJcpE7EoVLVi7qoRcwQ",
-      "name": "Moonlight",
-      "artist": "J Hus",
-      "album": "Moonlight / Clean Run",
-      "albumArt": "https://i.scdn.co/image/ab67616d0000b2734bbf0975859cf21adb0f3ab9",
-      "playedAt": "2026-12-19T07:51:30.111Z",
-      "spotifyUrl": "https://open.spotify.com/track/2fQpJcpE7EoVLVi7qoRcwQ",
-      "duration": 200477,
-      "previewUrl": ""
-    },
-    {
-      "id": "15EbINtnOI4c2jPXXskywy",
-      "name": "MOTION (feat. Juicy J)",
-      "artist": "CORTIS, Juicy J",
-      "album": "MOTION (feat. Juicy J)",
-      "albumArt": "https://i.scdn.co/image/ab67616d0000b273eca615c30cc2bba6191d1544",
-      "playedAt": "2026-12-19T07:48:09.156Z",
-      "spotifyUrl": "https://open.spotify.com/track/15EbINtnOI4c2jPXXskywy",
-      "duration": 157306,
-      "previewUrl": ""
-    },
-    {
-      "id": "3WIV7gukpFbj7YotPoUVb2",
-      "name": "NOW OR NEVER II",
-      "artist": "Tkandz, Lil Baby",
-      "album": "NOW OR NEVER II",
-      "albumArt": "https://i.scdn.co/image/ab67616d0000b2739f0c549149cdbfed92d1713b",
-      "playedAt": "2026-12-19T07:45:31.306Z",
-      "spotifyUrl": "https://open.spotify.com/track/3WIV7gukpFbj7YotPoUVb2",
-      "duration": 158357,
-      "previewUrl": ""
-    },
-    {
-      "id": "7umWv57SsTnh1P4FFTa8bg",
-      "name": "RockWave",
-      "artist": "EsDeeKid",
-      "album": "RockWave",
-      "albumArt": "https://i.scdn.co/image/ab67616d0000b2730b9c3f8b8888c0ce5cd9ccad",
-      "playedAt": "2026-12-19T07:42:52.434Z",
-      "spotifyUrl": "https://open.spotify.com/track/7umWv57SsTnh1P4FFTa8bg",
-      "duration": 134265,
-      "previewUrl": ""
-    },
-    {
-      "id": "33XUHrCbrAW6me9ewdCZip",
-      "name": "WAGWAN",
-      "artist": "Central Cee",
-      "album": "ALL ROADS LEAD HOME",
-      "albumArt": "https://i.scdn.co/image/ab67616d0000b27310f5b59ee71a232bc0681445",
-      "playedAt": "2026-12-19T07:40:37.652Z",
-      "spotifyUrl": "https://open.spotify.com/track/33XUHrCbrAW6me9ewdCZip",
-      "duration": 127000,
       "previewUrl": ""
     }
   ],
