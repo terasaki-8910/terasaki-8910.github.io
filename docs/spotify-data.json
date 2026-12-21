@@ -1,6 +1,127 @@
 {
-  "lastUpdated": "2026-12-21T03:02:37.492Z",
+  "lastUpdated": "2026-12-21T13:46:51.210Z",
   "tracks": [
+    {
+      "id": "6J3pPfXLujwsWQpvR6XMgC",
+      "name": "PPPP (feat. Hatsune Miku, Kasane Teto)",
+      "artist": "TAK, Hatsune Miku, Kasane Teto",
+      "album": "PPPP",
+      "albumArt": "https://i.scdn.co/image/ab67616d0000b273e2acdafe9b0c10beeda9a277",
+      "playedAt": "2026-12-21T08:46:31.236Z",
+      "spotifyUrl": "https://open.spotify.com/track/6J3pPfXLujwsWQpvR6XMgC",
+      "duration": 154835,
+      "previewUrl": ""
+    },
+    {
+      "id": "6qvi967J3JJtvRiOmTkFpc",
+      "name": "ギフト",
+      "artist": "Masayoshi Oishi",
+      "album": "ギフト",
+      "albumArt": "https://i.scdn.co/image/ab67616d0000b273f8f8ecd10b507d127e1057e0",
+      "playedAt": "2026-12-21T08:36:24.256Z",
+      "spotifyUrl": "https://open.spotify.com/track/6qvi967J3JJtvRiOmTkFpc",
+      "duration": 194543,
+      "previewUrl": ""
+    },
+    {
+      "id": "0kdqcbwei4MDWFEX5f33yG",
+      "name": "Bling-Bang-Bang-Born",
+      "artist": "Creepy Nuts",
+      "album": "Bling-Bang-Bang-Born",
+      "albumArt": "https://i.scdn.co/image/ab67616d0000b273c0d48f302d8baffa763cc9cb",
+      "playedAt": "2026-12-21T06:19:47.564Z",
+      "spotifyUrl": "https://open.spotify.com/track/0kdqcbwei4MDWFEX5f33yG",
+      "duration": 168135,
+      "previewUrl": ""
+    },
+    {
+      "id": "5eY7692tmgHB9dbmq6wa2M",
+      "name": "晴る",
+      "artist": "ヨルシカ",
+      "album": "晴る",
+      "albumArt": "https://i.scdn.co/image/ab67616d0000b2735e763f5fcb87919a7ae96f8b",
+      "playedAt": "2026-12-21T06:05:45.750Z",
+      "spotifyUrl": "https://open.spotify.com/track/5eY7692tmgHB9dbmq6wa2M",
+      "duration": 270705,
+      "previewUrl": ""
+    },
+    {
+      "id": "5ic62hKqeDhZsa9l6YQxzJ",
+      "name": "メズマライザー (feat. 初音ミク&重音テト)",
+      "artist": "32ki, Hatsune Miku, 重音テト",
+      "album": "メズマライザー",
+      "albumArt": "https://i.scdn.co/image/ab67616d0000b27321333eb66e3cf9f3818e789f",
+      "playedAt": "2026-12-21T06:00:25.956Z",
+      "spotifyUrl": "https://open.spotify.com/track/5ic62hKqeDhZsa9l6YQxzJ",
+      "duration": 156972,
+      "previewUrl": ""
+    },
+    {
+      "id": "1ZHW3AtyVC6ApxK6uaoXH1",
+      "name": "死んだ!",
+      "artist": "Masayoshi Oishi",
+      "album": "ユニバース",
+      "albumArt": "https://i.scdn.co/image/ab67616d0000b2733006d457f2632dc8bb26a361",
+      "playedAt": "2026-12-21T05:26:58.179Z",
+      "spotifyUrl": "https://open.spotify.com/track/1ZHW3AtyVC6ApxK6uaoXH1",
+      "duration": 221652,
+      "previewUrl": ""
+    },
+    {
+      "id": "34zA61bvQ1belavYEEcKXu",
+      "name": "碧い砲撃",
+      "artist": "Masayoshi Oishi",
+      "album": "ギフト",
+      "albumArt": "https://i.scdn.co/image/ab67616d0000b273f8f8ecd10b507d127e1057e0",
+      "playedAt": "2026-12-21T05:23:15.978Z",
+      "spotifyUrl": "https://open.spotify.com/track/34zA61bvQ1belavYEEcKXu",
+      "duration": 232264,
+      "previewUrl": ""
+    },
+    {
+      "id": "7z0HnNeAREuJmRvQtpQIz0",
+      "name": "ようこそジャパリパークへ",
+      "artist": "Doubutsu Biscuits, PPP",
+      "album": "ようこそジャパリパークへ",
+      "albumArt": "https://i.scdn.co/image/ab67616d0000b273c2723e2f88cb5d92281455e4",
+      "playedAt": "2026-12-21T04:45:05.429Z",
+      "spotifyUrl": "https://open.spotify.com/track/7z0HnNeAREuJmRvQtpQIz0",
+      "duration": 204000,
+      "previewUrl": ""
+    },
+    {
+      "id": "2MmgGuQzr0kkiA04lMdPXW",
+      "name": "トウキョウ・シャンディ・ランデヴ",
+      "artist": "MAISONdes, 花譜, ツミキ",
+      "album": "トウキョウ・シャンディ・ランデヴ",
+      "albumArt": "https://i.scdn.co/image/ab67616d0000b2734b37601cedd96a3850d46dfa",
+      "playedAt": "2026-12-21T04:18:44.917Z",
+      "spotifyUrl": "https://open.spotify.com/track/2MmgGuQzr0kkiA04lMdPXW",
+      "duration": 184766,
+      "previewUrl": ""
+    },
+    {
+      "id": "7s2O8rpKRgPWhgqiHmmm4v",
+      "name": "春擬き",
+      "artist": "yanaginagi",
+      "album": "Follow My Tracks",
+      "albumArt": "https://i.scdn.co/image/ab67616d0000b273cf4ddc52c24dc4ce1a00163c",
+      "playedAt": "2026-12-21T04:15:11.221Z",
+      "spotifyUrl": "https://open.spotify.com/track/7s2O8rpKRgPWhgqiHmmm4v",
+      "duration": 271091,
+      "previewUrl": ""
+    },
+    {
+      "id": "7aux5UvnlBDYlrlwoczifW",
+      "name": "Miku",
+      "artist": "Anamanaguchi, Hatsune Miku",
+      "album": "Miku",
+      "albumArt": "https://i.scdn.co/image/ab67616d0000b273154c3562dc92bcd302c72c9c",
+      "playedAt": "2026-12-21T03:45:49.211Z",
+      "spotifyUrl": "https://open.spotify.com/track/7aux5UvnlBDYlrlwoczifW",
+      "duration": 223124,
+      "previewUrl": ""
+    },
     {
       "id": "7guT1V4QGvfUafWOX8NiYI",
       "name": "微熱魔",
@@ -68,17 +189,6 @@
       "previewUrl": ""
     },
     {
-      "id": "0kdqcbwei4MDWFEX5f33yG",
-      "name": "Bling-Bang-Bang-Born",
-      "artist": "Creepy Nuts",
-      "album": "Bling-Bang-Bang-Born",
-      "albumArt": "https://i.scdn.co/image/ab67616d0000b273c0d48f302d8baffa763cc9cb",
-      "playedAt": "2026-12-21T00:58:16.445Z",
-      "spotifyUrl": "https://open.spotify.com/track/0kdqcbwei4MDWFEX5f33yG",
-      "duration": 168135,
-      "previewUrl": ""
-    },
-    {
       "id": "1di1C0QI6Y92yZPYn6XYAZ",
       "name": "シルエット",
       "artist": "KANA-BOON",
@@ -120,17 +230,6 @@
       "playedAt": "2026-12-19T14:31:19.183Z",
       "spotifyUrl": "https://open.spotify.com/track/7ovUcF5uHTBRzUpB6ZOmvt",
       "duration": 213233,
-      "previewUrl": ""
-    },
-    {
-      "id": "5eY7692tmgHB9dbmq6wa2M",
-      "name": "晴る",
-      "artist": "ヨルシカ",
-      "album": "晴る",
-      "albumArt": "https://i.scdn.co/image/ab67616d0000b2735e763f5fcb87919a7ae96f8b",
-      "playedAt": "2026-12-19T14:24:29.098Z",
-      "spotifyUrl": "https://open.spotify.com/track/5eY7692tmgHB9dbmq6wa2M",
-      "duration": 270705,
       "previewUrl": ""
     },
     {
@@ -230,105 +329,6 @@
       "playedAt": "2026-12-19T12:35:23.829Z",
       "spotifyUrl": "https://open.spotify.com/track/0v6VALVPNKB2u9hftgiOBI",
       "duration": 253286,
-      "previewUrl": ""
-    },
-    {
-      "id": "6FfgsAZ4s1D6X7jKNpw7lt",
-      "name": "ATL",
-      "artist": "La Mano 1.9, Gazo, La Rvfleuze",
-      "album": "ATL",
-      "albumArt": "https://i.scdn.co/image/ab67616d0000b2738aaf780aa1288b4ea0d320f2",
-      "playedAt": "2026-12-19T08:20:04.605Z",
-      "spotifyUrl": "https://open.spotify.com/track/6FfgsAZ4s1D6X7jKNpw7lt",
-      "duration": 163465,
-      "previewUrl": ""
-    },
-    {
-      "id": "5FwGzt0KrXX35IzIJWyqgK",
-      "name": "Clean Run",
-      "artist": "J Hus",
-      "album": "Moonlight / Clean Run",
-      "albumArt": "https://i.scdn.co/image/ab67616d0000b2734bbf0975859cf21adb0f3ab9",
-      "playedAt": "2026-12-19T08:16:21.102Z",
-      "spotifyUrl": "https://open.spotify.com/track/5FwGzt0KrXX35IzIJWyqgK",
-      "duration": 167248,
-      "previewUrl": ""
-    },
-    {
-      "id": "0xQsGakPk9wUzWNQEmut53",
-      "name": "Chérie coco",
-      "artist": "Leto",
-      "album": "Chérie coco",
-      "albumArt": "https://i.scdn.co/image/ab67616d0000b273f79f33a9823775d3a25a488d",
-      "playedAt": "2026-12-19T08:13:31.403Z",
-      "spotifyUrl": "https://open.spotify.com/track/0xQsGakPk9wUzWNQEmut53",
-      "duration": 144000,
-      "previewUrl": ""
-    },
-    {
-      "id": "1Lcyj6MiHG3oDttzwrFH9g",
-      "name": "bluza taty",
-      "artist": "OKI, Dawid Podsiadło, bvdy47",
-      "album": "REKLAMACJA'47",
-      "albumArt": "https://i.scdn.co/image/ab67616d0000b273fc8d68c55d334486819484c5",
-      "playedAt": "2026-12-19T08:11:06.885Z",
-      "spotifyUrl": "https://open.spotify.com/track/1Lcyj6MiHG3oDttzwrFH9g",
-      "duration": 187199,
-      "previewUrl": ""
-    },
-    {
-      "id": "4uLodgH5AnP3mgXMyZHPDO",
-      "name": "omw",
-      "artist": "Light",
-      "album": "Romeo II",
-      "albumArt": "https://i.scdn.co/image/ab67616d0000b27391bd401f07fbf2c4e189ef16",
-      "playedAt": "2026-12-19T08:07:01.161Z",
-      "spotifyUrl": "https://open.spotify.com/track/4uLodgH5AnP3mgXMyZHPDO",
-      "duration": 244000,
-      "previewUrl": ""
-    },
-    {
-      "id": "1yGJ40k7HLF3odITZPoQs4",
-      "name": "MON BÉBÉ",
-      "artist": "RnBoi",
-      "album": "MON BÉBÉ",
-      "albumArt": "https://i.scdn.co/image/ab67616d0000b273deb7071c9722a7c10a26ed6b",
-      "playedAt": "2026-12-19T08:02:56.653Z",
-      "spotifyUrl": "https://open.spotify.com/track/1yGJ40k7HLF3odITZPoQs4",
-      "duration": 130500,
-      "previewUrl": ""
-    },
-    {
-      "id": "6YMpahiSpx07rAyYZdxL7i",
-      "name": "MON BÉBÉ - Live au Centre Pompidou",
-      "artist": "RnBoi",
-      "album": "MON BÉBÉ (Live au Centre Pompidou)",
-      "albumArt": "https://i.scdn.co/image/ab6742d3000053b78ed66d855bba5931d7f80390",
-      "playedAt": "2026-12-19T08:01:53.960Z",
-      "spotifyUrl": "https://open.spotify.com/track/6YMpahiSpx07rAyYZdxL7i",
-      "duration": 177400,
-      "previewUrl": ""
-    },
-    {
-      "id": "4YBAKTFyO7E5cqkIoAmtqZ",
-      "name": "AUTORITÀ",
-      "artist": "Geolier",
-      "album": "TUTTO È POSSIBILE - ATTO II",
-      "albumArt": "https://i.scdn.co/image/ab67616d0000b273f3a372869f049effdc61ccbf",
-      "playedAt": "2026-12-19T08:00:45.761Z",
-      "spotifyUrl": "https://open.spotify.com/track/4YBAKTFyO7E5cqkIoAmtqZ",
-      "duration": 183597,
-      "previewUrl": ""
-    },
-    {
-      "id": "4kVLd059k0S5WGNo8ULoZh",
-      "name": "Making Promises",
-      "artist": "Lithe",
-      "album": "Making Promises",
-      "albumArt": "https://i.scdn.co/image/ab67616d0000b273e1d0ebd0516f87eb7a35d805",
-      "playedAt": "2026-12-19T07:57:41.362Z",
-      "spotifyUrl": "https://open.spotify.com/track/4kVLd059k0S5WGNo8ULoZh",
-      "duration": 144000,
       "previewUrl": ""
     }
   ],
