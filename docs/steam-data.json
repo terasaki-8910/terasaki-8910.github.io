@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-22T00:22:08.311Z",
+  "lastUpdated": "2026-12-22T13:50:42.259Z",
   "player": {
     "personaname": "masa669a",
     "avatarUrl": "https://avatars.steamstatic.com/3bfbc1d2795d6c6c4e7bfd5f05132fa8010d68c8_full.jpg",
@@ -18,8 +18,8 @@
       "appid": 3101040,
       "name": "Magical Girl Witch Trials (魔法少女ノ魔女裁判)",
       "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/3101040/8a8cabc19943234faa0a59154775897858e66897.jpg",
-      "playtime2weeksMinutes": 71,
-      "playtimeForeverMinutes": 71
+      "playtime2weeksMinutes": 153,
+      "playtimeForeverMinutes": 153
     },
     {
       "appid": 2060160,
@@ -110,16 +110,16 @@
       "playtimeForeverMinutes": 157
     },
     {
+      "appid": 3101040,
+      "name": "Magical Girl Witch Trials",
+      "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/3101040/8a8cabc19943234faa0a59154775897858e66897.jpg",
+      "playtimeForeverMinutes": 153
+    },
+    {
       "appid": 2584990,
       "name": "Shadowverse: Worlds Beyond",
       "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/2584990/c4e197c8e6dd7a1da1913a93178d4000ee22a73d.jpg",
       "playtimeForeverMinutes": 114
-    },
-    {
-      "appid": 3101040,
-      "name": "Magical Girl Witch Trials",
-      "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/3101040/8a8cabc19943234faa0a59154775897858e66897.jpg",
-      "playtimeForeverMinutes": 71
     },
     {
       "appid": 1954420,
