@@ -1,6 +1,94 @@
 {
-  "lastUpdated": "2026-12-22T22:37:13.062Z",
+  "lastUpdated": "2026-12-23T03:58:12.743Z",
   "tracks": [
+    {
+      "id": "6H0PLsSYMzDOqhLgyOlzIj",
+      "name": "感電",
+      "artist": "Kenshi Yonezu",
+      "album": "STRAY SHEEP",
+      "albumArt": "https://i.scdn.co/image/ab67616d0000b273775e8184725e0fb89337dd9a",
+      "playedAt": "2026-12-23T03:18:35.630Z",
+      "spotifyUrl": "https://open.spotify.com/track/6H0PLsSYMzDOqhLgyOlzIj",
+      "duration": 264533,
+      "previewUrl": ""
+    },
+    {
+      "id": "7Hj7PMdrx3bKse1hhL7qv4",
+      "name": "寄り酔い",
+      "artist": "和ぬか",
+      "album": "青二才",
+      "albumArt": "https://i.scdn.co/image/ab67616d0000b2736fb5000b5b30aa11e721afed",
+      "playedAt": "2026-12-23T03:14:10.629Z",
+      "spotifyUrl": "https://open.spotify.com/track/7Hj7PMdrx3bKse1hhL7qv4",
+      "duration": 219173,
+      "previewUrl": ""
+    },
+    {
+      "id": "1huqzMaPdQkXuOJaLxrC2s",
+      "name": "すずめ",
+      "artist": "RADWIMPS, Toaka",
+      "album": "すずめ",
+      "albumArt": "https://i.scdn.co/image/ab67616d0000b27348d4eaf595967959fc3be747",
+      "playedAt": "2026-12-23T03:10:30.941Z",
+      "spotifyUrl": "https://open.spotify.com/track/1huqzMaPdQkXuOJaLxrC2s",
+      "duration": 236390,
+      "previewUrl": ""
+    },
+    {
+      "id": "0JncJnMiDjLpeYURyhFgch",
+      "name": "365日の紙飛行機",
+      "artist": "AKB48",
+      "album": "サムネイル<Type A>",
+      "albumArt": "https://i.scdn.co/image/ab67616d0000b27371c8a0b9a128451abf918b24",
+      "playedAt": "2026-12-23T03:06:34.042Z",
+      "spotifyUrl": "https://open.spotify.com/track/0JncJnMiDjLpeYURyhFgch",
+      "duration": 283373,
+      "previewUrl": ""
+    },
+    {
+      "id": "5Olqp0fKkKQtu73jTtnPzC",
+      "name": "ウェカピポ",
+      "artist": "SOUL'd OUT",
+      "album": "SOUL'd OUT",
+      "albumArt": "https://i.scdn.co/image/ab67616d0000b273288fac96cc3e1e55d31143c6",
+      "playedAt": "2026-12-23T03:01:50.136Z",
+      "spotifyUrl": "https://open.spotify.com/track/5Olqp0fKkKQtu73jTtnPzC",
+      "duration": 250760,
+      "previewUrl": ""
+    },
+    {
+      "id": "1KKc8f9ZiKFzOeRJJ3SYn7",
+      "name": "STAY TUNE",
+      "artist": "Suchmos",
+      "album": "THE KIDS",
+      "albumArt": "https://i.scdn.co/image/ab67616d0000b27367d40a85b18ed1694d96e16b",
+      "playedAt": "2026-12-23T02:55:09.038Z",
+      "spotifyUrl": "https://open.spotify.com/track/1KKc8f9ZiKFzOeRJJ3SYn7",
+      "duration": 298746,
+      "previewUrl": ""
+    },
+    {
+      "id": "62QKQ1q60ia1JdRq3z5QLe",
+      "name": "KILLA",
+      "artist": "YOASOBI",
+      "album": "KILLA",
+      "albumArt": "https://i.scdn.co/image/ab67616d0000b27349e10cb9f2b289afb288180c",
+      "playedAt": "2026-12-23T00:48:43.647Z",
+      "spotifyUrl": "https://open.spotify.com/track/62QKQ1q60ia1JdRq3z5QLe",
+      "duration": 184584,
+      "previewUrl": ""
+    },
+    {
+      "id": "7F1LtX3kGwhNv51h38epBI",
+      "name": "My Soul, Your Beats! (From \"Angel Beats!\")",
+      "artist": "Kenzie Smith Piano",
+      "album": "Anime Music Collection: Piano Solo, Vol. 11",
+      "albumArt": "https://i.scdn.co/image/ab67616d0000b273d238edba399e697958aeb87e",
+      "playedAt": "2026-12-23T00:45:33.768Z",
+      "spotifyUrl": "https://open.spotify.com/track/7F1LtX3kGwhNv51h38epBI",
+      "duration": 159483,
+      "previewUrl": ""
+    },
     {
       "id": "716HpbfSkMkU7TwQsJlhHT",
       "name": "Sweden",
@@ -241,94 +329,6 @@
       "playedAt": "2026-12-22T09:17:43.147Z",
       "spotifyUrl": "https://open.spotify.com/track/2j1r3ubqqxuoTFaPVnTV1j",
       "duration": 269120,
-      "previewUrl": ""
-    },
-    {
-      "id": "5cBmwNnKGLPRCQWzFS0r0Y",
-      "name": "ALIVE",
-      "artist": "ClariS",
-      "album": "ALIVE",
-      "albumArt": "https://i.scdn.co/image/ab67616d0000b2733ae91357f3bb87980e637bb2",
-      "playedAt": "2026-12-22T09:13:13.348Z",
-      "spotifyUrl": "https://open.spotify.com/track/5cBmwNnKGLPRCQWzFS0r0Y",
-      "duration": 217693,
-      "previewUrl": ""
-    },
-    {
-      "id": "2imEBsXVoLpYTqkTAfycay",
-      "name": "ルミナス",
-      "artist": "ClariS",
-      "album": "SECOND STORY",
-      "albumArt": "https://i.scdn.co/image/ab67616d0000b273d6abe6d9735973246b27bf99",
-      "playedAt": "2026-12-22T08:56:18.447Z",
-      "spotifyUrl": "https://open.spotify.com/track/2imEBsXVoLpYTqkTAfycay",
-      "duration": 251413,
-      "previewUrl": ""
-    },
-    {
-      "id": "5WC7cwyieqthELYOHbwHmu",
-      "name": "星屑のインターリュード",
-      "artist": "fhána",
-      "album": "There Is The Light",
-      "albumArt": "https://i.scdn.co/image/ab67616d0000b273b185f29b396b7a2825f644b1",
-      "playedAt": "2026-12-22T08:50:08.321Z",
-      "spotifyUrl": "https://open.spotify.com/track/5WC7cwyieqthELYOHbwHmu",
-      "duration": 384960,
-      "previewUrl": ""
-    },
-    {
-      "id": "1cz6HgOo4QFpxfrikyEfI1",
-      "name": "ワンダーステラ",
-      "artist": "fhána",
-      "album": "There Is The Light",
-      "albumArt": "https://i.scdn.co/image/ab67616d0000b273b185f29b396b7a2825f644b1",
-      "playedAt": "2026-12-22T08:43:42.722Z",
-      "spotifyUrl": "https://open.spotify.com/track/1cz6HgOo4QFpxfrikyEfI1",
-      "duration": 296225,
-      "previewUrl": ""
-    },
-    {
-      "id": "5qAGB8XaWzp2Y9FkQdwQdd",
-      "name": "divine intervention",
-      "artist": "fhána",
-      "album": "There Is The Light",
-      "albumArt": "https://i.scdn.co/image/ab67616d0000b273b185f29b396b7a2825f644b1",
-      "playedAt": "2026-12-22T08:38:45.922Z",
-      "spotifyUrl": "https://open.spotify.com/track/5qAGB8XaWzp2Y9FkQdwQdd",
-      "duration": 297217,
-      "previewUrl": ""
-    },
-    {
-      "id": "3J13AWtVj8EWWEi1yfNl8J",
-      "name": "青空のラプソディ",
-      "artist": "fhána",
-      "album": "青空のラプソディ 【アニメ盤】",
-      "albumArt": "https://i.scdn.co/image/ab67616d0000b273561d2f47b41a92ed67b759f2",
-      "playedAt": "2026-12-22T08:33:48.418Z",
-      "spotifyUrl": "https://open.spotify.com/track/3J13AWtVj8EWWEi1yfNl8J",
-      "duration": 278000,
-      "previewUrl": ""
-    },
-    {
-      "id": "1EkZL5sZxRiRtesAV7RxJa",
-      "name": "THE BEYOND",
-      "artist": "angela",
-      "album": "THE BEYOND",
-      "albumArt": "https://i.scdn.co/image/ab67616d0000b2731ca213e02d2c1a32657446f4",
-      "playedAt": "2026-12-22T08:29:09.658Z",
-      "spotifyUrl": "https://open.spotify.com/track/1EkZL5sZxRiRtesAV7RxJa",
-      "duration": 282049,
-      "previewUrl": ""
-    },
-    {
-      "id": "1dZCLjbYiPekqdJBYrKiEw",
-      "name": "KINGS",
-      "artist": "angela",
-      "album": "ZERO",
-      "albumArt": "https://i.scdn.co/image/ab67616d0000b27395c566e1cb4cec5fc4194b2a",
-      "playedAt": "2026-12-22T08:24:13.285Z",
-      "spotifyUrl": "https://open.spotify.com/track/1dZCLjbYiPekqdJBYrKiEw",
-      "duration": 318470,
       "previewUrl": ""
     }
   ],
