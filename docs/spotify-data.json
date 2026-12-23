@@ -1,6 +1,17 @@
 {
-  "lastUpdated": "2026-12-23T12:51:41.266Z",
+  "lastUpdated": "2026-12-23T22:24:06.114Z",
   "tracks": [
+    {
+      "id": "53Uy2m8yielFV4bkGBybhZ",
+      "name": "全力☆Summer!",
+      "artist": "angela",
+      "album": "Beyond",
+      "albumArt": "https://i.scdn.co/image/ab67616d0000b273c19ab45ebe6bf64b2faf2324",
+      "playedAt": "2026-12-23T14:43:15.753Z",
+      "spotifyUrl": "https://open.spotify.com/track/53Uy2m8yielFV4bkGBybhZ",
+      "duration": 233893,
+      "previewUrl": ""
+    },
     {
       "id": "1KKc8f9ZiKFzOeRJJ3SYn7",
       "name": "STAY TUNE",
@@ -318,17 +329,6 @@
       "playedAt": "2026-12-22T14:06:26.203Z",
       "spotifyUrl": "https://open.spotify.com/track/034jvsVh9m8f2lRMvNeHWv",
       "duration": 195510,
-      "previewUrl": ""
-    },
-    {
-      "id": "4Xfp9BcKrKYmxJPxn68Yb8",
-      "name": "doodle",
-      "artist": "Zachz Winner",
-      "album": "doodle",
-      "albumArt": "https://i.scdn.co/image/ab67616d0000b27363b7d7daed57882f21ae26d0",
-      "playedAt": "2026-12-22T14:03:10.208Z",
-      "spotifyUrl": "https://open.spotify.com/track/4Xfp9BcKrKYmxJPxn68Yb8",
-      "duration": 73918,
       "previewUrl": ""
     }
   ],
