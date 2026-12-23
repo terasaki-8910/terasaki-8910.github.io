@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-23T13:33:16.870Z",
+  "lastUpdated": "2026-12-23T22:47:27.987Z",
   "player": {
     "personaname": "masa669a",
     "avatarUrl": "https://avatars.steamstatic.com/3bfbc1d2795d6c6c4e7bfd5f05132fa8010d68c8_full.jpg",
@@ -18,15 +18,15 @@
       "appid": 227300,
       "name": "Euro Truck Simulator 2",
       "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/227300/adc18a4fc9adc0330144b76d61cbda68bb2394a0.jpg",
-      "playtime2weeksMinutes": 224,
-      "playtimeForeverMinutes": 224
+      "playtime2weeksMinutes": 429,
+      "playtimeForeverMinutes": 429
     },
     {
       "appid": 990080,
       "name": "Hogwarts Legacy",
       "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/990080/a9ecb94f249768d0ee5ccecbffe8d8c06d9bed59.jpg",
-      "playtime2weeksMinutes": 96,
-      "playtimeForeverMinutes": 641
+      "playtime2weeksMinutes": 166,
+      "playtimeForeverMinutes": 711
     },
     {
       "appid": 2060160,
@@ -39,8 +39,8 @@
       "appid": 1659040,
       "name": "HITMAN World of Assassination",
       "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/1659040/552be1d38866afd1c33f682323d325130e7d0ce6.jpg",
-      "playtime2weeksMinutes": 17,
-      "playtimeForeverMinutes": 17
+      "playtime2weeksMinutes": 29,
+      "playtimeForeverMinutes": 29
     }
   ],
   "library": [
@@ -90,13 +90,19 @@
       "appid": 990080,
       "name": "Hogwarts Legacy",
       "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/990080/a9ecb94f249768d0ee5ccecbffe8d8c06d9bed59.jpg",
-      "playtimeForeverMinutes": 641
+      "playtimeForeverMinutes": 711
     },
     {
       "appid": 3101040,
       "name": "Magical Girl Witch Trials",
       "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/3101040/8a8cabc19943234faa0a59154775897858e66897.jpg",
       "playtimeForeverMinutes": 598
+    },
+    {
+      "appid": 227300,
+      "name": "Euro Truck Simulator 2",
+      "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/227300/adc18a4fc9adc0330144b76d61cbda68bb2394a0.jpg",
+      "playtimeForeverMinutes": 429
     },
     {
       "appid": 1446780,
@@ -109,12 +115,6 @@
       "name": "Wallpaper Engine",
       "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/431960/72edaed9d748c6cf7397ffb1c83f0b837b9ebd9d.jpg",
       "playtimeForeverMinutes": 376
-    },
-    {
-      "appid": 227300,
-      "name": "Euro Truck Simulator 2",
-      "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/227300/adc18a4fc9adc0330144b76d61cbda68bb2394a0.jpg",
-      "playtimeForeverMinutes": 224
     },
     {
       "appid": 1364780,
@@ -156,7 +156,7 @@
       "appid": 1659040,
       "name": "HITMAN World of Assassination",
       "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/1659040/552be1d38866afd1c33f682323d325130e7d0ce6.jpg",
-      "playtimeForeverMinutes": 17
+      "playtimeForeverMinutes": 29
     },
     {
       "appid": 4000,
@@ -575,36 +575,43 @@
           "description": null,
           "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/990080/c54dcf12698edd975e71c525185854c635f60941.jpg",
           "unlockedAt": "2026-09-12T08:21:27.000Z",
-          "percent": 70.6
+          "percent": 70.5
         },
         {
           "name": "Troll with the Punches",
           "description": null,
           "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/990080/5c9e26c4941ae4fc98c6eaf3c023e3a18dc2df51.jpg",
           "unlockedAt": "2026-09-12T04:30:37.000Z",
-          "percent": 76.2
+          "percent": 76.1
         }
       ]
     },
     {
-      "appid": 1446780,
-      "gameName": "MONSTER HUNTER RISE",
-      "unlocked": 2,
-      "total": 100,
+      "appid": 227300,
+      "gameName": "Euro Truck Simulator 2",
+      "unlocked": 3,
+      "total": 114,
       "recentUnlocks": [
         {
-          "name": "Extravagant Cashbox",
-          "description": "Awarded for earning 1,000,000 zenny. Heavy with impressively intricate goldwork.",
-          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1446780/8b4dcd36433002cc0ab4bb43214c93335a372ca7.jpg",
-          "unlockedAt": "2023-07-11T08:19:25.000Z",
-          "percent": 42.8
+          "name": "From the Comfort of Your Home",
+          "description": "Buy a truck online",
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/227300/e93a6b50924c6754bab19e1eaf734696d987964a.jpg",
+          "unlockedAt": "2026-12-23T13:28:59.000Z",
+          "percent": 46.6
         },
         {
-          "name": "Kamura Amulet",
-          "description": "A trinket given to new hunters who have proved themselves capable.",
-          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1446780/01c4593add4173fdfdfcf8e50b6e99438c7895e8.jpg",
-          "unlockedAt": "2023-07-11T08:07:02.000Z",
-          "percent": 86.7
+          "name": "Zzzzz",
+          "description": "Use a rest stop",
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/227300/d60a6f2ae564c92321a8e583aaeda28a85e21bdb.jpg",
+          "unlockedAt": "2026-12-21T14:01:21.000Z",
+          "percent": 66.3
+        },
+        {
+          "name": "Friends Are Always Here to Help You",
+          "description": "Use automatic parking",
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/227300/a55845929f69a62fd6dba53f9f2a695d36223095.jpg",
+          "unlockedAt": "2026-12-21T10:01:26.000Z",
+          "percent": 83.1
         }
       ]
     }
