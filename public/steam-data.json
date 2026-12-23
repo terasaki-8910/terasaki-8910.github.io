@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-23T05:47:57.231Z",
+  "lastUpdated": "2026-12-23T13:33:16.870Z",
   "player": {
     "personaname": "masa669a",
     "avatarUrl": "https://avatars.steamstatic.com/3bfbc1d2795d6c6c4e7bfd5f05132fa8010d68c8_full.jpg",
@@ -18,8 +18,15 @@
       "appid": 227300,
       "name": "Euro Truck Simulator 2",
       "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/227300/adc18a4fc9adc0330144b76d61cbda68bb2394a0.jpg",
-      "playtime2weeksMinutes": 194,
-      "playtimeForeverMinutes": 194
+      "playtime2weeksMinutes": 224,
+      "playtimeForeverMinutes": 224
+    },
+    {
+      "appid": 990080,
+      "name": "Hogwarts Legacy",
+      "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/990080/a9ecb94f249768d0ee5ccecbffe8d8c06d9bed59.jpg",
+      "playtime2weeksMinutes": 96,
+      "playtimeForeverMinutes": 641
     },
     {
       "appid": 2060160,
@@ -80,16 +87,16 @@
       "playtimeForeverMinutes": 860
     },
     {
+      "appid": 990080,
+      "name": "Hogwarts Legacy",
+      "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/990080/a9ecb94f249768d0ee5ccecbffe8d8c06d9bed59.jpg",
+      "playtimeForeverMinutes": 641
+    },
+    {
       "appid": 3101040,
       "name": "Magical Girl Witch Trials",
       "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/3101040/8a8cabc19943234faa0a59154775897858e66897.jpg",
       "playtimeForeverMinutes": 598
-    },
-    {
-      "appid": 990080,
-      "name": "Hogwarts Legacy",
-      "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/990080/a9ecb94f249768d0ee5ccecbffe8d8c06d9bed59.jpg",
-      "playtimeForeverMinutes": 545
     },
     {
       "appid": 1446780,
@@ -107,7 +114,7 @@
       "appid": 227300,
       "name": "Euro Truck Simulator 2",
       "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/227300/adc18a4fc9adc0330144b76d61cbda68bb2394a0.jpg",
-      "playtimeForeverMinutes": 194
+      "playtimeForeverMinutes": 224
     },
     {
       "appid": 1364780,
