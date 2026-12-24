@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-23T22:47:27.987Z",
+  "lastUpdated": "2026-12-24T05:50:59.310Z",
   "player": {
     "personaname": "masa669a",
     "avatarUrl": "https://avatars.steamstatic.com/3bfbc1d2795d6c6c4e7bfd5f05132fa8010d68c8_full.jpg",
@@ -11,8 +11,8 @@
       "appid": 3101040,
       "name": "Magical Girl Witch Trials (魔法少女ノ魔女裁判)",
       "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/3101040/8a8cabc19943234faa0a59154775897858e66897.jpg",
-      "playtime2weeksMinutes": 598,
-      "playtimeForeverMinutes": 598
+      "playtime2weeksMinutes": 643,
+      "playtimeForeverMinutes": 643
     },
     {
       "appid": 227300,
@@ -96,7 +96,7 @@
       "appid": 3101040,
       "name": "Magical Girl Witch Trials",
       "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/3101040/8a8cabc19943234faa0a59154775897858e66897.jpg",
-      "playtimeForeverMinutes": 598
+      "playtimeForeverMinutes": 643
     },
     {
       "appid": 227300,
@@ -539,7 +539,7 @@
           "description": "Caught 90 kinds of Pals",
           "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1623730/1e563b90a76ab22e938ddac69e039311cd129ab8.jpg",
           "unlockedAt": "2024-02-02T11:36:25.000Z",
-          "percent": 45.2
+          "percent": 45.1
         },
         {
           "name": "Hillside Sovereign",
@@ -568,21 +568,21 @@
           "description": null,
           "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/990080/92b36c71d5eed910a58979f776c1d70a93ab117b.jpg",
           "unlockedAt": "2026-09-13T13:09:22.000Z",
-          "percent": 22.7
+          "percent": 22.8
         },
         {
           "name": "A Keen Sense of Spell",
           "description": null,
           "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/990080/c54dcf12698edd975e71c525185854c635f60941.jpg",
           "unlockedAt": "2026-09-12T08:21:27.000Z",
-          "percent": 70.5
+          "percent": 70.7
         },
         {
           "name": "Troll with the Punches",
           "description": null,
           "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/990080/5c9e26c4941ae4fc98c6eaf3c023e3a18dc2df51.jpg",
           "unlockedAt": "2026-09-12T04:30:37.000Z",
-          "percent": 76.1
+          "percent": 76.3
         }
       ]
     },
