@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-24T05:50:59.310Z",
+  "lastUpdated": "2026-12-24T22:43:08.288Z",
   "player": {
     "personaname": "masa669a",
     "avatarUrl": "https://avatars.steamstatic.com/3bfbc1d2795d6c6c4e7bfd5f05132fa8010d68c8_full.jpg",
@@ -18,15 +18,15 @@
       "appid": 227300,
       "name": "Euro Truck Simulator 2",
       "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/227300/adc18a4fc9adc0330144b76d61cbda68bb2394a0.jpg",
-      "playtime2weeksMinutes": 429,
-      "playtimeForeverMinutes": 429
+      "playtime2weeksMinutes": 488,
+      "playtimeForeverMinutes": 488
     },
     {
       "appid": 990080,
       "name": "Hogwarts Legacy",
       "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/990080/a9ecb94f249768d0ee5ccecbffe8d8c06d9bed59.jpg",
-      "playtime2weeksMinutes": 166,
-      "playtimeForeverMinutes": 711
+      "playtime2weeksMinutes": 274,
+      "playtimeForeverMinutes": 820
     },
     {
       "appid": 2060160,
@@ -90,7 +90,7 @@
       "appid": 990080,
       "name": "Hogwarts Legacy",
       "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/990080/a9ecb94f249768d0ee5ccecbffe8d8c06d9bed59.jpg",
-      "playtimeForeverMinutes": 711
+      "playtimeForeverMinutes": 820
     },
     {
       "appid": 3101040,
@@ -102,7 +102,7 @@
       "appid": 227300,
       "name": "Euro Truck Simulator 2",
       "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/227300/adc18a4fc9adc0330144b76d61cbda68bb2394a0.jpg",
-      "playtimeForeverMinutes": 429
+      "playtimeForeverMinutes": 488
     },
     {
       "appid": 1446780,
@@ -539,7 +539,7 @@
           "description": "Caught 90 kinds of Pals",
           "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1623730/1e563b90a76ab22e938ddac69e039311cd129ab8.jpg",
           "unlockedAt": "2024-02-02T11:36:25.000Z",
-          "percent": 45.1
+          "percent": 45.2
         },
         {
           "name": "Hillside Sovereign",
@@ -560,38 +560,45 @@
     {
       "appid": 990080,
       "gameName": "Hogwarts Legacy",
-      "unlocked": 5,
+      "unlocked": 8,
       "total": 45,
       "recentUnlocks": [
         {
-          "name": "The Toast of the Town",
-          "description": null,
-          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/990080/92b36c71d5eed910a58979f776c1d70a93ab117b.jpg",
-          "unlockedAt": "2026-09-13T13:09:22.000Z",
-          "percent": 22.8
+          "name": "A Talent for Spending",
+          "description": "Spend 5 Talent Points",
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/990080/175cc1a73ae03d7bb6d5153467d8012eabaac2aa.jpg",
+          "unlockedAt": "2026-12-24T18:12:28.000Z",
+          "percent": 59.8
         },
         {
-          "name": "A Keen Sense of Spell",
+          "name": "That's a Keeper",
           "description": null,
-          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/990080/c54dcf12698edd975e71c525185854c635f60941.jpg",
-          "unlockedAt": "2026-09-12T08:21:27.000Z",
-          "percent": 70.7
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/990080/862757b287f9430989c4c5f27e71b0053966f3b3.jpg",
+          "unlockedAt": "2026-12-24T18:08:37.000Z",
+          "percent": 54.1
         },
         {
-          "name": "Troll with the Punches",
-          "description": null,
-          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/990080/5c9e26c4941ae4fc98c6eaf3c023e3a18dc2df51.jpg",
-          "unlockedAt": "2026-09-12T04:30:37.000Z",
-          "percent": 76.3
+          "name": "Raising Expectations",
+          "description": "Reach a combo of 100",
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/990080/02a9f3eeba17ae2ab4e42682167ad90160b7dd88.jpg",
+          "unlockedAt": "2026-12-24T17:58:09.000Z",
+          "percent": 26.1
         }
       ]
     },
     {
       "appid": 227300,
       "gameName": "Euro Truck Simulator 2",
-      "unlocked": 3,
+      "unlocked": 4,
       "total": 114,
       "recentUnlocks": [
+        {
+          "name": "Diesel, No Petrol!",
+          "description": "Use a filling station",
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/227300/03bb2fa5f8457019406c34edf4b90f3656b51b1e.jpg",
+          "unlockedAt": "2026-12-24T16:24:53.000Z",
+          "percent": 71
+        },
         {
           "name": "From the Comfort of Your Home",
           "description": "Buy a truck online",
@@ -605,13 +612,6 @@
           "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/227300/d60a6f2ae564c92321a8e583aaeda28a85e21bdb.jpg",
           "unlockedAt": "2026-12-21T14:01:21.000Z",
           "percent": 66.3
-        },
-        {
-          "name": "Friends Are Always Here to Help You",
-          "description": "Use automatic parking",
-          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/227300/a55845929f69a62fd6dba53f9f2a695d36223095.jpg",
-          "unlockedAt": "2026-12-21T10:01:26.000Z",
-          "percent": 83.1
         }
       ]
     }
