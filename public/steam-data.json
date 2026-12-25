@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-25T05:42:16.071Z",
+  "lastUpdated": "2026-12-25T22:43:22.529Z",
   "player": {
     "personaname": "masa669a",
     "avatarUrl": "https://avatars.steamstatic.com/3bfbc1d2795d6c6c4e7bfd5f05132fa8010d68c8_full.jpg",
@@ -11,8 +11,8 @@
       "appid": 3101040,
       "name": "Magical Girl Witch Trials (魔法少女ノ魔女裁判)",
       "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/3101040/8a8cabc19943234faa0a59154775897858e66897.jpg",
-      "playtime2weeksMinutes": 643,
-      "playtimeForeverMinutes": 643
+      "playtime2weeksMinutes": 671,
+      "playtimeForeverMinutes": 671
     },
     {
       "appid": 227300,
@@ -25,8 +25,8 @@
       "appid": 990080,
       "name": "Hogwarts Legacy",
       "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/990080/a9ecb94f249768d0ee5ccecbffe8d8c06d9bed59.jpg",
-      "playtime2weeksMinutes": 274,
-      "playtimeForeverMinutes": 820
+      "playtime2weeksMinutes": 345,
+      "playtimeForeverMinutes": 890
     },
     {
       "appid": 2060160,
@@ -75,6 +75,12 @@
       "playtimeForeverMinutes": 2382
     },
     {
+      "appid": 990080,
+      "name": "Hogwarts Legacy",
+      "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/990080/a9ecb94f249768d0ee5ccecbffe8d8c06d9bed59.jpg",
+      "playtimeForeverMinutes": 890
+    },
+    {
       "appid": 431730,
       "name": "Aseprite",
       "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/431730/da61bd2806f69205a97609dcdd4ca27df3baf800.jpg",
@@ -87,16 +93,10 @@
       "playtimeForeverMinutes": 860
     },
     {
-      "appid": 990080,
-      "name": "Hogwarts Legacy",
-      "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/990080/a9ecb94f249768d0ee5ccecbffe8d8c06d9bed59.jpg",
-      "playtimeForeverMinutes": 820
-    },
-    {
       "appid": 3101040,
       "name": "Magical Girl Witch Trials",
       "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/3101040/8a8cabc19943234faa0a59154775897858e66897.jpg",
-      "playtimeForeverMinutes": 643
+      "playtimeForeverMinutes": 671
     },
     {
       "appid": 227300,
@@ -575,7 +575,7 @@
           "description": null,
           "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/990080/862757b287f9430989c4c5f27e71b0053966f3b3.jpg",
           "unlockedAt": "2026-12-24T18:08:37.000Z",
-          "percent": 54
+          "percent": 54.1
         },
         {
           "name": "Raising Expectations",
