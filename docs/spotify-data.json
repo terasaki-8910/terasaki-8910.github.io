@@ -1,6 +1,17 @@
 {
-  "lastUpdated": "2026-12-24T22:19:10.840Z",
+  "lastUpdated": "2026-12-25T03:49:15.636Z",
   "tracks": [
+    {
+      "id": "1dZCLjbYiPekqdJBYrKiEw",
+      "name": "KINGS",
+      "artist": "angela",
+      "album": "ZERO",
+      "albumArt": "https://i.scdn.co/image/ab67616d0000b27395c566e1cb4cec5fc4194b2a",
+      "playedAt": "2026-12-25T03:43:31.569Z",
+      "spotifyUrl": "https://open.spotify.com/track/1dZCLjbYiPekqdJBYrKiEw",
+      "duration": 318470,
+      "previewUrl": ""
+    },
     {
       "id": "5MVjxslIF7mVtYo75Nk445",
       "name": "廻廻奇譚",
@@ -318,17 +329,6 @@
       "playedAt": "2026-12-24T08:56:04.918Z",
       "spotifyUrl": "https://open.spotify.com/track/3bSVMSV35vwdTnH6amox6o",
       "duration": 237893,
-      "previewUrl": ""
-    },
-    {
-      "id": "0jfGU9W9jZwW6K5Cs3YTmd",
-      "name": "されど日々は",
-      "artist": "OFFICIAL HIGE DANDISM",
-      "album": "エスカパレード",
-      "albumArt": "https://i.scdn.co/image/ab67616d0000b273a45b49dea38f0895cbc86705",
-      "playedAt": "2026-12-24T08:52:06.539Z",
-      "spotifyUrl": "https://open.spotify.com/track/0jfGU9W9jZwW6K5Cs3YTmd",
-      "duration": 274021,
       "previewUrl": ""
     }
   ],
