@@ -1,6 +1,17 @@
 {
-  "lastUpdated": "2026-12-25T22:16:59.031Z",
+  "lastUpdated": "2026-12-26T12:05:03.773Z",
   "tracks": [
+    {
+      "id": "7KbJQTkQbhgaKYOEQGLfvR",
+      "name": "リルラ リルハ",
+      "artist": "Kaela Kimura",
+      "album": "Circle",
+      "albumArt": "https://i.scdn.co/image/ab67616d0000b2737cd7864f3e0f9fcbbfd99af5",
+      "playedAt": "2026-12-25T17:59:43.639Z",
+      "spotifyUrl": "https://open.spotify.com/track/7KbJQTkQbhgaKYOEQGLfvR",
+      "duration": 229826,
+      "previewUrl": ""
+    },
     {
       "id": "5pN2AyWwjzwRoI7gukEVNd",
       "name": "さよーならまたいつか！- Sayonara",
@@ -318,17 +329,6 @@
       "playedAt": "2026-12-24T14:02:36.662Z",
       "spotifyUrl": "https://open.spotify.com/track/6uR92injo4PDzSrOPRFfHt",
       "duration": 253226,
-      "previewUrl": ""
-    },
-    {
-      "id": "2bo9W888RRWGTk9AxmxUJs",
-      "name": "次回予告",
-      "artist": "Tatsuya Kitani",
-      "album": "次回予告",
-      "albumArt": "https://i.scdn.co/image/ab67616d0000b2735f6ac09a95afc25bad67f7d0",
-      "playedAt": "2026-12-24T13:58:22.867Z",
-      "spotifyUrl": "https://open.spotify.com/track/2bo9W888RRWGTk9AxmxUJs",
-      "duration": 188300,
       "previewUrl": ""
     }
   ],
