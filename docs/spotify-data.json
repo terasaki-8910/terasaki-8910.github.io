@@ -1,6 +1,39 @@
 {
-  "lastUpdated": "2026-12-26T12:05:03.773Z",
+  "lastUpdated": "2026-12-26T21:12:41.230Z",
   "tracks": [
+    {
+      "id": "6qvi967J3JJtvRiOmTkFpc",
+      "name": "ギフト",
+      "artist": "Masayoshi Oishi",
+      "album": "ギフト",
+      "albumArt": "https://i.scdn.co/image/ab67616d0000b273f8f8ecd10b507d127e1057e0",
+      "playedAt": "2026-12-26T14:09:46.676Z",
+      "spotifyUrl": "https://open.spotify.com/track/6qvi967J3JJtvRiOmTkFpc",
+      "duration": 194543,
+      "previewUrl": ""
+    },
+    {
+      "id": "7pgo1C8l5AX3pkwktxIklG",
+      "name": "Baqeela (feat. seki＊tree) - Long Version",
+      "artist": "owl*tree, seki*tree",
+      "album": "pvq",
+      "albumArt": "https://i.scdn.co/image/ab67616d0000b27361fbc71db95784f4b302a071",
+      "playedAt": "2026-12-26T14:03:02.206Z",
+      "spotifyUrl": "https://open.spotify.com/track/7pgo1C8l5AX3pkwktxIklG",
+      "duration": 252923,
+      "previewUrl": ""
+    },
+    {
+      "id": "35WLGytCEIVPLBPfhNPhTp",
+      "name": "チョコレイト・ディスコ",
+      "artist": "Perfume",
+      "album": "Perfume The Best \"P Cubed\"",
+      "albumArt": "https://i.scdn.co/image/ab67616d0000b273d9e030ba21efad40e926e390",
+      "playedAt": "2026-12-26T13:56:43.655Z",
+      "spotifyUrl": "https://open.spotify.com/track/35WLGytCEIVPLBPfhNPhTp",
+      "duration": 226506,
+      "previewUrl": ""
+    },
     {
       "id": "7KbJQTkQbhgaKYOEQGLfvR",
       "name": "リルラ リルハ",
@@ -76,17 +109,6 @@
       "playedAt": "2026-12-25T07:00:55.576Z",
       "spotifyUrl": "https://open.spotify.com/track/7tBvAWJ1TAyoZzgEuaSbby",
       "duration": 61145,
-      "previewUrl": ""
-    },
-    {
-      "id": "7pgo1C8l5AX3pkwktxIklG",
-      "name": "Baqeela (feat. seki＊tree) - Long Version",
-      "artist": "owl*tree, seki*tree",
-      "album": "pvq",
-      "albumArt": "https://i.scdn.co/image/ab67616d0000b27361fbc71db95784f4b302a071",
-      "playedAt": "2026-12-25T06:53:17.476Z",
-      "spotifyUrl": "https://open.spotify.com/track/7pgo1C8l5AX3pkwktxIklG",
-      "duration": 252923,
       "previewUrl": ""
     },
     {
@@ -233,17 +255,6 @@
       "previewUrl": ""
     },
     {
-      "id": "6qvi967J3JJtvRiOmTkFpc",
-      "name": "ギフト",
-      "artist": "Masayoshi Oishi",
-      "album": "ギフト",
-      "albumArt": "https://i.scdn.co/image/ab67616d0000b273f8f8ecd10b507d127e1057e0",
-      "playedAt": "2026-12-24T14:35:30.338Z",
-      "spotifyUrl": "https://open.spotify.com/track/6qvi967J3JJtvRiOmTkFpc",
-      "duration": 194543,
-      "previewUrl": ""
-    },
-    {
       "id": "0RZiBrdTiCVCCnFCyr68Nr",
       "name": "ようこそジャパリパークへ",
       "artist": "Masayoshi Oishi",
@@ -318,17 +329,6 @@
       "playedAt": "2026-12-24T14:06:28.462Z",
       "spotifyUrl": "https://open.spotify.com/track/3HOOzsN7ypLG53pyBq9eeL",
       "duration": 231093,
-      "previewUrl": ""
-    },
-    {
-      "id": "6uR92injo4PDzSrOPRFfHt",
-      "name": "シュガーソングとビターステップ",
-      "artist": "UNISON SQUARE GARDEN",
-      "album": "UNISON SQUARE GARDEN The 1st Collection for streaming",
-      "albumArt": "https://i.scdn.co/image/ab67616d0000b2730540b17bee2a0759ef59d90e",
-      "playedAt": "2026-12-24T14:02:36.662Z",
-      "spotifyUrl": "https://open.spotify.com/track/6uR92injo4PDzSrOPRFfHt",
-      "duration": 253226,
       "previewUrl": ""
     }
   ],
