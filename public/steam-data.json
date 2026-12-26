@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-25T22:43:22.529Z",
+  "lastUpdated": "2026-12-26T12:49:34.951Z",
   "player": {
     "personaname": "masa669a",
     "avatarUrl": "https://avatars.steamstatic.com/3bfbc1d2795d6c6c4e7bfd5f05132fa8010d68c8_full.jpg",
@@ -25,8 +25,15 @@
       "appid": 990080,
       "name": "Hogwarts Legacy",
       "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/990080/a9ecb94f249768d0ee5ccecbffe8d8c06d9bed59.jpg",
-      "playtime2weeksMinutes": 345,
-      "playtimeForeverMinutes": 890
+      "playtime2weeksMinutes": 468,
+      "playtimeForeverMinutes": 1013
+    },
+    {
+      "appid": 1659040,
+      "name": "HITMAN World of Assassination",
+      "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/1659040/552be1d38866afd1c33f682323d325130e7d0ce6.jpg",
+      "playtime2weeksMinutes": 149,
+      "playtimeForeverMinutes": 149
     },
     {
       "appid": 2060160,
@@ -34,13 +41,6 @@
       "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/2060160/c5e5f32afc4cc79cc7a92bf174375367509e2866.jpg",
       "playtime2weeksMinutes": 57,
       "playtimeForeverMinutes": 57
-    },
-    {
-      "appid": 1659040,
-      "name": "HITMAN World of Assassination",
-      "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/1659040/552be1d38866afd1c33f682323d325130e7d0ce6.jpg",
-      "playtime2weeksMinutes": 29,
-      "playtimeForeverMinutes": 29
     }
   ],
   "library": [
@@ -78,7 +78,7 @@
       "appid": 990080,
       "name": "Hogwarts Legacy",
       "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/990080/a9ecb94f249768d0ee5ccecbffe8d8c06d9bed59.jpg",
-      "playtimeForeverMinutes": 890
+      "playtimeForeverMinutes": 1013
     },
     {
       "appid": 431730,
@@ -123,6 +123,12 @@
       "playtimeForeverMinutes": 157
     },
     {
+      "appid": 1659040,
+      "name": "HITMAN World of Assassination",
+      "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/1659040/552be1d38866afd1c33f682323d325130e7d0ce6.jpg",
+      "playtimeForeverMinutes": 149
+    },
+    {
       "appid": 2584990,
       "name": "Shadowverse: Worlds Beyond",
       "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/2584990/c4e197c8e6dd7a1da1913a93178d4000ee22a73d.jpg",
@@ -151,12 +157,6 @@
       "name": "The Farmer Was Replaced",
       "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/2060160/c5e5f32afc4cc79cc7a92bf174375367509e2866.jpg",
       "playtimeForeverMinutes": 57
-    },
-    {
-      "appid": 1659040,
-      "name": "HITMAN World of Assassination",
-      "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/1659040/552be1d38866afd1c33f682323d325130e7d0ce6.jpg",
-      "playtimeForeverMinutes": 29
     },
     {
       "appid": 4000,
@@ -568,21 +568,21 @@
           "description": "Spend 5 Talent Points",
           "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/990080/175cc1a73ae03d7bb6d5153467d8012eabaac2aa.jpg",
           "unlockedAt": "2026-12-24T18:12:28.000Z",
-          "percent": 59.8
+          "percent": 59.7
         },
         {
           "name": "That's a Keeper",
           "description": null,
           "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/990080/862757b287f9430989c4c5f27e71b0053966f3b3.jpg",
           "unlockedAt": "2026-12-24T18:08:37.000Z",
-          "percent": 54.1
+          "percent": 54
         },
         {
           "name": "Raising Expectations",
           "description": "Reach a combo of 100",
           "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/990080/02a9f3eeba17ae2ab4e42682167ad90160b7dd88.jpg",
           "unlockedAt": "2026-12-24T17:58:09.000Z",
-          "percent": 26.1
+          "percent": 26
         }
       ]
     },
