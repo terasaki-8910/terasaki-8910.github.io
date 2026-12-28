@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-27T22:03:55.455Z",
+  "lastUpdated": "2026-12-28T16:15:21.646Z",
   "player": {
     "personaname": "masa669a",
     "avatarUrl": "https://avatars.steamstatic.com/3bfbc1d2795d6c6c4e7bfd5f05132fa8010d68c8_full.jpg",
@@ -11,8 +11,8 @@
       "appid": 990080,
       "name": "Hogwarts Legacy",
       "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/990080/a9ecb94f249768d0ee5ccecbffe8d8c06d9bed59.jpg",
-      "playtime2weeksMinutes": 849,
-      "playtimeForeverMinutes": 1393
+      "playtime2weeksMinutes": 1329,
+      "playtimeForeverMinutes": 1873
     },
     {
       "appid": 3101040,
@@ -78,7 +78,7 @@
       "appid": 990080,
       "name": "Hogwarts Legacy",
       "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/990080/a9ecb94f249768d0ee5ccecbffe8d8c06d9bed59.jpg",
-      "playtimeForeverMinutes": 1393
+      "playtimeForeverMinutes": 1873
     },
     {
       "appid": 431730,
@@ -560,29 +560,29 @@
     {
       "appid": 990080,
       "gameName": "Hogwarts Legacy",
-      "unlocked": 9,
+      "unlocked": 11,
       "total": 45,
       "recentUnlocks": [
+        {
+          "name": "Put Down Roots",
+          "description": "Grow every type of plant",
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/990080/f30927a5e6ef0c57e4ddb7f4a0c2b0be902906e5.jpg",
+          "unlockedAt": "2026-12-28T15:59:35.000Z",
+          "percent": 13.7
+        },
+        {
+          "name": "Coasting Along",
+          "description": null,
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/990080/a5ded477f34d9d3df22224e988fc388552f8faa8.jpg",
+          "unlockedAt": "2026-12-28T11:04:09.000Z",
+          "percent": 32.7
+        },
         {
           "name": "Loom for Improvement",
           "description": "Upgrade a piece of gear",
           "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/990080/04816bf65c1156d9477f5e777b91c1bf55468493.jpg",
           "unlockedAt": "2026-12-27T15:39:36.000Z",
-          "percent": 45.4
-        },
-        {
-          "name": "A Talent for Spending",
-          "description": "Spend 5 Talent Points",
-          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/990080/175cc1a73ae03d7bb6d5153467d8012eabaac2aa.jpg",
-          "unlockedAt": "2026-12-24T18:12:28.000Z",
-          "percent": 59.8
-        },
-        {
-          "name": "That's a Keeper",
-          "description": null,
-          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/990080/862757b287f9430989c4c5f27e71b0053966f3b3.jpg",
-          "unlockedAt": "2026-12-24T18:08:37.000Z",
-          "percent": 54.1
+          "percent": 45.5
         }
       ]
     },
