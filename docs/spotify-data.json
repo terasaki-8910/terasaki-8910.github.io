@@ -1,6 +1,127 @@
 {
-  "lastUpdated": "2026-12-27T21:40:12.313Z",
+  "lastUpdated": "2026-12-28T15:03:51.090Z",
   "tracks": [
+    {
+      "id": "33202CSup6OXNVVNDMmGp3",
+      "name": "AREA AREA",
+      "artist": "OZROSAURUS",
+      "album": "ROLLIN' 045",
+      "albumArt": "https://i.scdn.co/image/ab67616d0000b2739690a6b988ee33d72ade67fb",
+      "playedAt": "2026-12-28T14:50:37.492Z",
+      "spotifyUrl": "https://open.spotify.com/track/33202CSup6OXNVVNDMmGp3",
+      "duration": 293333,
+      "previewUrl": ""
+    },
+    {
+      "id": "424ekFg5fk3v0vmf9K85mU",
+      "name": "ココロオドル -original version-",
+      "artist": "nobodyknows+",
+      "album": "Do You Know ?",
+      "albumArt": "https://i.scdn.co/image/ab67616d0000b273ffac2fd7e4233d175253f687",
+      "playedAt": "2026-12-28T14:45:43.672Z",
+      "spotifyUrl": "https://open.spotify.com/track/424ekFg5fk3v0vmf9K85mU",
+      "duration": 251640,
+      "previewUrl": ""
+    },
+    {
+      "id": "4GTYvd1maBkwZ6Tjzb7D75",
+      "name": "韻波句徒",
+      "artist": "CHEHON",
+      "album": "RHYME LIFE",
+      "albumArt": "https://i.scdn.co/image/ab67616d0000b273a9a71a7206ccb03e4a5fdace",
+      "playedAt": "2026-12-28T14:41:31.510Z",
+      "spotifyUrl": "https://open.spotify.com/track/4GTYvd1maBkwZ6Tjzb7D75",
+      "duration": 290426,
+      "previewUrl": ""
+    },
+    {
+      "id": "6aB1hbSvH0xC5ihdi7Weqs",
+      "name": "黙ってやれ",
+      "artist": "Hannya",
+      "album": "IRON SPIRIT",
+      "albumArt": "https://i.scdn.co/image/ab67616d0000b2735af8e2fa38978227450f4e27",
+      "playedAt": "2026-12-28T14:36:40.617Z",
+      "spotifyUrl": "https://open.spotify.com/track/6aB1hbSvH0xC5ihdi7Weqs",
+      "duration": 163893,
+      "previewUrl": ""
+    },
+    {
+      "id": "2gp1JiZdK1X2azoePC3bYi",
+      "name": "やっちゃった",
+      "artist": "Hannya",
+      "album": "THE BEST ALBUM",
+      "albumArt": "https://i.scdn.co/image/ab67616d0000b2736c24c4011ca5121c2fbfe5f6",
+      "playedAt": "2026-12-28T14:33:56.219Z",
+      "spotifyUrl": "https://open.spotify.com/track/2gp1JiZdK1X2azoePC3bYi",
+      "duration": 234126,
+      "previewUrl": ""
+    },
+    {
+      "id": "4BzPdBaXLPzjn3jW2GZCJg",
+      "name": "Subtitle",
+      "artist": "OFFICIAL HIGE DANDISM",
+      "album": "Rejoice",
+      "albumArt": "https://i.scdn.co/image/ab67616d0000b2734996c73ce2bda6b6be4c9ec9",
+      "playedAt": "2026-12-28T13:27:10.065Z",
+      "spotifyUrl": "https://open.spotify.com/track/4BzPdBaXLPzjn3jW2GZCJg",
+      "duration": 304555,
+      "previewUrl": ""
+    },
+    {
+      "id": "5eY7692tmgHB9dbmq6wa2M",
+      "name": "晴る",
+      "artist": "ヨルシカ",
+      "album": "晴る",
+      "albumArt": "https://i.scdn.co/image/ab67616d0000b2735e763f5fcb87919a7ae96f8b",
+      "playedAt": "2026-12-28T13:19:44.059Z",
+      "spotifyUrl": "https://open.spotify.com/track/5eY7692tmgHB9dbmq6wa2M",
+      "duration": 270705,
+      "previewUrl": ""
+    },
+    {
+      "id": "0Jcx9VqsO4t20gYeznW7Uq",
+      "name": "アカシア",
+      "artist": "BUMP OF CHICKEN",
+      "album": "アカシア",
+      "albumArt": "https://i.scdn.co/image/ab67616d0000b27330d0305f07116fcd0c65963b",
+      "playedAt": "2026-12-28T13:12:00.158Z",
+      "spotifyUrl": "https://open.spotify.com/track/0Jcx9VqsO4t20gYeznW7Uq",
+      "duration": 262106,
+      "previewUrl": ""
+    },
+    {
+      "id": "3qLPnTQYkTObObPgncJQyS",
+      "name": "irony",
+      "artist": "ClariS",
+      "album": "BIRTHDAY",
+      "albumArt": "https://i.scdn.co/image/ab67616d0000b273e1d983fdd7ad9a41aa78c010",
+      "playedAt": "2026-12-28T13:07:37.512Z",
+      "spotifyUrl": "https://open.spotify.com/track/3qLPnTQYkTObObPgncJQyS",
+      "duration": 258812,
+      "previewUrl": ""
+    },
+    {
+      "id": "5vKeKeMQEOVVHvWoboCWdK",
+      "name": "おどる ひかり",
+      "artist": "Cody・Lee(李)",
+      "album": "おどる ひかり",
+      "albumArt": "https://i.scdn.co/image/ab67616d0000b27320315dc5e85587b1a833c688",
+      "playedAt": "2026-12-28T13:03:18.162Z",
+      "spotifyUrl": "https://open.spotify.com/track/5vKeKeMQEOVVHvWoboCWdK",
+      "duration": 281296,
+      "previewUrl": ""
+    },
+    {
+      "id": "45YBVp6zMwQZRbUDcPzmMB",
+      "name": "アイネクライネ",
+      "artist": "Kenshi Yonezu",
+      "album": "YANKEE",
+      "albumArt": "https://i.scdn.co/image/ab67616d0000b2734f220d17ad81c943221ce335",
+      "playedAt": "2026-12-27T20:44:42.958Z",
+      "spotifyUrl": "https://open.spotify.com/track/45YBVp6zMwQZRbUDcPzmMB",
+      "duration": 288013,
+      "previewUrl": ""
+    },
     {
       "id": "3HUDCgZgaY3ZVWohToy4LJ",
       "name": "Toca Toca",
@@ -208,127 +329,6 @@
       "playedAt": "2026-12-27T06:12:28.990Z",
       "spotifyUrl": "https://open.spotify.com/track/69lyoI73JEsQr93FXs9CE1",
       "duration": 431426,
-      "previewUrl": ""
-    },
-    {
-      "id": "0DFebZOmQDHxNEHxcCbLBn",
-      "name": "タマシイレボリューション - 2013 Remastered Version",
-      "artist": "Superfly",
-      "album": "Superfly BEST",
-      "albumArt": "https://i.scdn.co/image/ab67616d0000b273382d2951d0d16e788c0bede6",
-      "playedAt": "2026-12-27T06:09:27.831Z",
-      "spotifyUrl": "https://open.spotify.com/track/0DFebZOmQDHxNEHxcCbLBn",
-      "duration": 224826,
-      "previewUrl": ""
-    },
-    {
-      "id": "6megNXGjmim4OitjZnIn9v",
-      "name": "春雷",
-      "artist": "Kenshi Yonezu",
-      "album": "BOOTLEG",
-      "albumArt": "https://i.scdn.co/image/ab67616d0000b2735ee78302fe48134795016cbf",
-      "playedAt": "2026-12-27T06:05:42.514Z",
-      "spotifyUrl": "https://open.spotify.com/track/6megNXGjmim4OitjZnIn9v",
-      "duration": 288887,
-      "previewUrl": ""
-    },
-    {
-      "id": "7lUaEsQVwvNEjaJNcvc1CN",
-      "name": "サウダージ",
-      "artist": "PornoGraffitti",
-      "album": "PORNO GRAFFITTI BEST RED'S",
-      "albumArt": "https://i.scdn.co/image/ab67616d0000b2738770cf0b8d9ddacf4f286688",
-      "playedAt": "2026-12-27T06:00:53.090Z",
-      "spotifyUrl": "https://open.spotify.com/track/7lUaEsQVwvNEjaJNcvc1CN",
-      "duration": 261239,
-      "previewUrl": ""
-    },
-    {
-      "id": "3Ht2iEekMrHRndj0sC5e2X",
-      "name": "カルマ",
-      "artist": "BUMP OF CHICKEN",
-      "album": "orbital period",
-      "albumArt": "https://i.scdn.co/image/ab67616d0000b273b8bf4d447ecc2c7914cb791c",
-      "playedAt": "2026-12-27T05:56:31.394Z",
-      "spotifyUrl": "https://open.spotify.com/track/3Ht2iEekMrHRndj0sC5e2X",
-      "duration": 209973,
-      "previewUrl": ""
-    },
-    {
-      "id": "0UBUg8NU4XJtQqzTPs8Pkr",
-      "name": "三原色",
-      "artist": "YOASOBI",
-      "album": "THE BOOK 2",
-      "albumArt": "https://i.scdn.co/image/ab67616d0000b2739c3625a413a9a79facea38c2",
-      "playedAt": "2026-12-27T05:53:00.898Z",
-      "spotifyUrl": "https://open.spotify.com/track/0UBUg8NU4XJtQqzTPs8Pkr",
-      "duration": 220253,
-      "previewUrl": ""
-    },
-    {
-      "id": "1KKc8f9ZiKFzOeRJJ3SYn7",
-      "name": "STAY TUNE",
-      "artist": "Suchmos",
-      "album": "THE KIDS",
-      "albumArt": "https://i.scdn.co/image/ab67616d0000b27367d40a85b18ed1694d96e16b",
-      "playedAt": "2026-12-27T05:49:20.151Z",
-      "spotifyUrl": "https://open.spotify.com/track/1KKc8f9ZiKFzOeRJJ3SYn7",
-      "duration": 298746,
-      "previewUrl": ""
-    },
-    {
-      "id": "4BzPdBaXLPzjn3jW2GZCJg",
-      "name": "Subtitle",
-      "artist": "OFFICIAL HIGE DANDISM",
-      "album": "Rejoice",
-      "albumArt": "https://i.scdn.co/image/ab67616d0000b2734996c73ce2bda6b6be4c9ec9",
-      "playedAt": "2026-12-27T05:44:04.407Z",
-      "spotifyUrl": "https://open.spotify.com/track/4BzPdBaXLPzjn3jW2GZCJg",
-      "duration": 304555,
-      "previewUrl": ""
-    },
-    {
-      "id": "5eY7692tmgHB9dbmq6wa2M",
-      "name": "晴る",
-      "artist": "ヨルシカ",
-      "album": "晴る",
-      "albumArt": "https://i.scdn.co/image/ab67616d0000b2735e763f5fcb87919a7ae96f8b",
-      "playedAt": "2026-12-27T05:33:11.740Z",
-      "spotifyUrl": "https://open.spotify.com/track/5eY7692tmgHB9dbmq6wa2M",
-      "duration": 270705,
-      "previewUrl": ""
-    },
-    {
-      "id": "6qvi967J3JJtvRiOmTkFpc",
-      "name": "ギフト",
-      "artist": "Masayoshi Oishi",
-      "album": "ギフト",
-      "albumArt": "https://i.scdn.co/image/ab67616d0000b273f8f8ecd10b507d127e1057e0",
-      "playedAt": "2026-12-26T14:09:46.676Z",
-      "spotifyUrl": "https://open.spotify.com/track/6qvi967J3JJtvRiOmTkFpc",
-      "duration": 194543,
-      "previewUrl": ""
-    },
-    {
-      "id": "7pgo1C8l5AX3pkwktxIklG",
-      "name": "Baqeela (feat. seki＊tree) - Long Version",
-      "artist": "owl*tree, seki*tree",
-      "album": "pvq",
-      "albumArt": "https://i.scdn.co/image/ab67616d0000b27361fbc71db95784f4b302a071",
-      "playedAt": "2026-12-26T14:03:02.206Z",
-      "spotifyUrl": "https://open.spotify.com/track/7pgo1C8l5AX3pkwktxIklG",
-      "duration": 252923,
-      "previewUrl": ""
-    },
-    {
-      "id": "35WLGytCEIVPLBPfhNPhTp",
-      "name": "チョコレイト・ディスコ",
-      "artist": "Perfume",
-      "album": "Perfume The Best \"P Cubed\"",
-      "albumArt": "https://i.scdn.co/image/ab67616d0000b273d9e030ba21efad40e926e390",
-      "playedAt": "2026-12-26T13:56:43.655Z",
-      "spotifyUrl": "https://open.spotify.com/track/35WLGytCEIVPLBPfhNPhTp",
-      "duration": 226506,
       "previewUrl": ""
     }
   ],
