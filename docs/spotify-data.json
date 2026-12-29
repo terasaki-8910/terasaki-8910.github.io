@@ -1,6 +1,116 @@
 {
-  "lastUpdated": "2026-12-28T15:03:51.090Z",
+  "lastUpdated": "2026-12-29T14:11:33.147Z",
   "tracks": [
+    {
+      "id": "2g1k9DguVUrZSPIVzcphlQ",
+      "name": "恋は渾沌の隷也",
+      "artist": "Ushirokarahaiyoritai G",
+      "album": "恋は渾沌の隷也",
+      "albumArt": "https://i.scdn.co/image/ab67616d0000b2732f2c2e38759d3898cffd9a61",
+      "playedAt": "2026-12-29T14:04:58.964Z",
+      "spotifyUrl": "https://open.spotify.com/track/2g1k9DguVUrZSPIVzcphlQ",
+      "duration": 238853,
+      "previewUrl": ""
+    },
+    {
+      "id": "7EvzUhU6zpdJxAsjNQZ1gN",
+      "name": "メニメニマニマニ",
+      "artist": "高宮なすの(CV:鳴海杏子)",
+      "album": "メニメニマニマニ",
+      "albumArt": "https://i.scdn.co/image/ab67616d0000b2738c5d5a9becf242b34babda0a",
+      "playedAt": "2026-12-29T13:58:41.160Z",
+      "spotifyUrl": "https://open.spotify.com/track/7EvzUhU6zpdJxAsjNQZ1gN",
+      "duration": 269173,
+      "previewUrl": ""
+    },
+    {
+      "id": "0EbUWbDShy8Uw93gPo1WhG",
+      "name": "とまどい→レシピ",
+      "artist": "みかくにんぐッ!",
+      "album": "とまどい→レシピ",
+      "albumArt": "https://i.scdn.co/image/ab67616d0000b273ff091e1a4f691cdc3df8d871",
+      "playedAt": "2026-12-29T13:48:52.544Z",
+      "spotifyUrl": "https://open.spotify.com/track/0EbUWbDShy8Uw93gPo1WhG",
+      "duration": 272480,
+      "previewUrl": ""
+    },
+    {
+      "id": "4MW6Ub6yhcptOm4rK8h9aH",
+      "name": "ぴ",
+      "artist": "NANAOAKARI",
+      "album": "ぴ",
+      "albumArt": "https://i.scdn.co/image/ab67616d0000b273adffc1f50e1727bf745dd661",
+      "playedAt": "2026-12-29T13:44:19.543Z",
+      "spotifyUrl": "https://open.spotify.com/track/4MW6Ub6yhcptOm4rK8h9aH",
+      "duration": 216026,
+      "previewUrl": ""
+    },
+    {
+      "id": "3DZG4wc2NQbgjR2m8iXpG1",
+      "name": "コネクト",
+      "artist": "ClariS",
+      "album": "BIRTHDAY",
+      "albumArt": "https://i.scdn.co/image/ab67616d0000b273e1d983fdd7ad9a41aa78c010",
+      "playedAt": "2026-12-29T13:37:01.391Z",
+      "spotifyUrl": "https://open.spotify.com/track/3DZG4wc2NQbgjR2m8iXpG1",
+      "duration": 270040,
+      "previewUrl": ""
+    },
+    {
+      "id": "78W4mTLIh4qoLu92W4IQhO",
+      "name": "ライラック",
+      "artist": "Mrs. GREEN APPLE",
+      "album": "ライラック",
+      "albumArt": "https://i.scdn.co/image/ab67616d0000b2732dad118eff6a430b28a457bd",
+      "playedAt": "2026-12-29T13:32:30.981Z",
+      "spotifyUrl": "https://open.spotify.com/track/78W4mTLIh4qoLu92W4IQhO",
+      "duration": 288200,
+      "previewUrl": ""
+    },
+    {
+      "id": "5eY7692tmgHB9dbmq6wa2M",
+      "name": "晴る",
+      "artist": "ヨルシカ",
+      "album": "晴る",
+      "albumArt": "https://i.scdn.co/image/ab67616d0000b2735e763f5fcb87919a7ae96f8b",
+      "playedAt": "2026-12-29T13:27:42.085Z",
+      "spotifyUrl": "https://open.spotify.com/track/5eY7692tmgHB9dbmq6wa2M",
+      "duration": 270705,
+      "previewUrl": ""
+    },
+    {
+      "id": "09J1T3GnieB0DZGSxhfEn2",
+      "name": "猫祭り",
+      "artist": "イロドリミドリ",
+      "album": "推薦",
+      "albumArt": "https://i.scdn.co/image/ab67616d0000b27355626fd3f5fa2640c27f568e",
+      "playedAt": "2026-12-29T13:21:05.970Z",
+      "spotifyUrl": "https://open.spotify.com/track/09J1T3GnieB0DZGSxhfEn2",
+      "duration": 181106,
+      "previewUrl": ""
+    },
+    {
+      "id": "5vKeKeMQEOVVHvWoboCWdK",
+      "name": "おどる ひかり",
+      "artist": "Cody・Lee(李)",
+      "album": "おどる ひかり",
+      "albumArt": "https://i.scdn.co/image/ab67616d0000b27320315dc5e85587b1a833c688",
+      "playedAt": "2026-12-29T13:18:04.386Z",
+      "spotifyUrl": "https://open.spotify.com/track/5vKeKeMQEOVVHvWoboCWdK",
+      "duration": 281296,
+      "previewUrl": ""
+    },
+    {
+      "id": "1o0I5gNnuTDZkcLfWSaLqn",
+      "name": "THE WORLD REVOLVING",
+      "artist": "Toby Fox",
+      "album": "DELTARUNE Chapter 1 オリジナルサウンドトラック",
+      "albumArt": "https://i.scdn.co/image/ab67616d0000b273daecbbfac354d57db6e3972d",
+      "playedAt": "2026-12-29T13:12:00.990Z",
+      "spotifyUrl": "https://open.spotify.com/track/1o0I5gNnuTDZkcLfWSaLqn",
+      "duration": 101052,
+      "previewUrl": ""
+    },
     {
       "id": "33202CSup6OXNVVNDMmGp3",
       "name": "AREA AREA",
@@ -68,17 +178,6 @@
       "previewUrl": ""
     },
     {
-      "id": "5eY7692tmgHB9dbmq6wa2M",
-      "name": "晴る",
-      "artist": "ヨルシカ",
-      "album": "晴る",
-      "albumArt": "https://i.scdn.co/image/ab67616d0000b2735e763f5fcb87919a7ae96f8b",
-      "playedAt": "2026-12-28T13:19:44.059Z",
-      "spotifyUrl": "https://open.spotify.com/track/5eY7692tmgHB9dbmq6wa2M",
-      "duration": 270705,
-      "previewUrl": ""
-    },
-    {
       "id": "0Jcx9VqsO4t20gYeznW7Uq",
       "name": "アカシア",
       "artist": "BUMP OF CHICKEN",
@@ -98,17 +197,6 @@
       "playedAt": "2026-12-28T13:07:37.512Z",
       "spotifyUrl": "https://open.spotify.com/track/3qLPnTQYkTObObPgncJQyS",
       "duration": 258812,
-      "previewUrl": ""
-    },
-    {
-      "id": "5vKeKeMQEOVVHvWoboCWdK",
-      "name": "おどる ひかり",
-      "artist": "Cody・Lee(李)",
-      "album": "おどる ひかり",
-      "albumArt": "https://i.scdn.co/image/ab67616d0000b27320315dc5e85587b1a833c688",
-      "playedAt": "2026-12-28T13:03:18.162Z",
-      "spotifyUrl": "https://open.spotify.com/track/5vKeKeMQEOVVHvWoboCWdK",
-      "duration": 281296,
       "previewUrl": ""
     },
     {
@@ -134,17 +222,6 @@
       "previewUrl": ""
     },
     {
-      "id": "09J1T3GnieB0DZGSxhfEn2",
-      "name": "猫祭り",
-      "artist": "イロドリミドリ",
-      "album": "推薦",
-      "albumArt": "https://i.scdn.co/image/ab67616d0000b27355626fd3f5fa2640c27f568e",
-      "playedAt": "2026-12-27T09:02:55.847Z",
-      "spotifyUrl": "https://open.spotify.com/track/09J1T3GnieB0DZGSxhfEn2",
-      "duration": 181106,
-      "previewUrl": ""
-    },
-    {
       "id": "10mTwOZfJJZGrqB8LhbkEk",
       "name": "午夜の待ち合わせ",
       "artist": "Hello Sleepwalkers",
@@ -164,17 +241,6 @@
       "playedAt": "2026-12-27T08:51:07.942Z",
       "spotifyUrl": "https://open.spotify.com/track/4GceyReXhCtWMobzA65Mt9",
       "duration": 374093,
-      "previewUrl": ""
-    },
-    {
-      "id": "78W4mTLIh4qoLu92W4IQhO",
-      "name": "ライラック",
-      "artist": "Mrs. GREEN APPLE",
-      "album": "ライラック",
-      "albumArt": "https://i.scdn.co/image/ab67616d0000b2732dad118eff6a430b28a457bd",
-      "playedAt": "2026-12-27T08:43:01.494Z",
-      "spotifyUrl": "https://open.spotify.com/track/78W4mTLIh4qoLu92W4IQhO",
-      "duration": 288200,
       "previewUrl": ""
     },
     {
@@ -263,72 +329,6 @@
       "playedAt": "2026-12-27T08:01:42.415Z",
       "spotifyUrl": "https://open.spotify.com/track/5ic62hKqeDhZsa9l6YQxzJ",
       "duration": 156972,
-      "previewUrl": ""
-    },
-    {
-      "id": "4FdpXwtpJfRltvFuTcpNL6",
-      "name": "モス",
-      "artist": "sakanaction",
-      "album": "834.194",
-      "albumArt": "https://i.scdn.co/image/ab67616d0000b2733bffc3038f2ace41272d9952",
-      "playedAt": "2026-12-27T07:49:59.490Z",
-      "spotifyUrl": "https://open.spotify.com/track/4FdpXwtpJfRltvFuTcpNL6",
-      "duration": 245000,
-      "previewUrl": ""
-    },
-    {
-      "id": "5pG8H6NpMISSR6fHfq701c",
-      "name": "Columbia Pictures - Cover Version",
-      "artist": "Cinescore",
-      "album": "The Film Studio Fanfare Collection",
-      "albumArt": "https://i.scdn.co/image/ab67616d0000b273de1d76f43e79b2cbc6c73598",
-      "playedAt": "2026-12-27T06:22:01.319Z",
-      "spotifyUrl": "https://open.spotify.com/track/5pG8H6NpMISSR6fHfq701c",
-      "duration": 24273,
-      "previewUrl": ""
-    },
-    {
-      "id": "6LoV3sIPEFQj7wdY2YiwF1",
-      "name": "Blood Bag - Extended Version",
-      "artist": "Junkie XL",
-      "album": "Mad Max: Fury Road (Original Motion Picture Soundtrack) [Deluxe Version]",
-      "albumArt": "https://i.scdn.co/image/ab67616d0000b27372c2f7f1612b97d7e2825c8b",
-      "playedAt": "2026-12-27T06:21:36.520Z",
-      "spotifyUrl": "https://open.spotify.com/track/6LoV3sIPEFQj7wdY2YiwF1",
-      "duration": 219500,
-      "previewUrl": ""
-    },
-    {
-      "id": "5r7egnfTIQjaKSGREhIky9",
-      "name": "Formula 1 Theme",
-      "artist": "Brian Tyler",
-      "album": "Formula 1 Theme",
-      "albumArt": "https://i.scdn.co/image/ab67616d0000b273873a7854fcfe9fbf1ea1923d",
-      "playedAt": "2026-12-27T06:17:56.522Z",
-      "spotifyUrl": "https://open.spotify.com/track/5r7egnfTIQjaKSGREhIky9",
-      "duration": 194351,
-      "previewUrl": ""
-    },
-    {
-      "id": "2bo9W888RRWGTk9AxmxUJs",
-      "name": "次回予告",
-      "artist": "Tatsuya Kitani",
-      "album": "次回予告",
-      "albumArt": "https://i.scdn.co/image/ab67616d0000b2735f6ac09a95afc25bad67f7d0",
-      "playedAt": "2026-12-27T06:14:23.930Z",
-      "spotifyUrl": "https://open.spotify.com/track/2bo9W888RRWGTk9AxmxUJs",
-      "duration": 188300,
-      "previewUrl": ""
-    },
-    {
-      "id": "69lyoI73JEsQr93FXs9CE1",
-      "name": "純恋歌",
-      "artist": "SHONAN NO KAZE",
-      "album": "純恋歌",
-      "albumArt": "https://i.scdn.co/image/ab67616d0000b2736a6945a7de01a075ecf5ac05",
-      "playedAt": "2026-12-27T06:12:28.990Z",
-      "spotifyUrl": "https://open.spotify.com/track/69lyoI73JEsQr93FXs9CE1",
-      "duration": 431426,
       "previewUrl": ""
     }
   ],
