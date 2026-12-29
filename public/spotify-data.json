@@ -1,6 +1,28 @@
 {
-  "lastUpdated": "2026-12-29T14:11:33.147Z",
+  "lastUpdated": "2026-12-29T22:55:54.372Z",
   "tracks": [
+    {
+      "id": "01HcvUGKvU9Czl4z3A4sQI",
+      "name": "Deep In Abyss - Anime Intro Version",
+      "artist": "Miyu Tomita, Mariye Ise",
+      "album": "Deep In Abyss (Made In Abyss OST)",
+      "albumArt": "https://i.scdn.co/image/ab67616d0000b273a88d6f6d31eebcbba7d1ceb7",
+      "playedAt": "2026-12-29T14:15:03.468Z",
+      "spotifyUrl": "https://open.spotify.com/track/01HcvUGKvU9Czl4z3A4sQI",
+      "duration": 223710,
+      "previewUrl": ""
+    },
+    {
+      "id": "3BIhcWQV2hGRoEXdLL3Fzw",
+      "name": "fantastic dreamer",
+      "artist": "Machico",
+      "album": "SOL",
+      "albumArt": "https://i.scdn.co/image/ab67616d0000b273c07e2e2c5f488e7299b9f73a",
+      "playedAt": "2026-12-29T14:14:34.751Z",
+      "spotifyUrl": "https://open.spotify.com/track/3BIhcWQV2hGRoEXdLL3Fzw",
+      "duration": 243666,
+      "previewUrl": ""
+    },
     {
       "id": "2g1k9DguVUrZSPIVzcphlQ",
       "name": "恋は渾沌の隷也",
@@ -307,28 +329,6 @@
       "playedAt": "2026-12-27T08:11:11.712Z",
       "spotifyUrl": "https://open.spotify.com/track/33XUHrCbrAW6me9ewdCZip",
       "duration": 127000,
-      "previewUrl": ""
-    },
-    {
-      "id": "7LyhTlyFkFJdGkpBoENPX6",
-      "name": "PRINCE OF THE SCENE",
-      "artist": "Nemzzz",
-      "album": "PRINCE OF THE SCENE",
-      "albumArt": "https://i.scdn.co/image/ab67616d0000b273e19b243d602943844cf3af4c",
-      "playedAt": "2026-12-27T08:09:03.983Z",
-      "spotifyUrl": "https://open.spotify.com/track/7LyhTlyFkFJdGkpBoENPX6",
-      "duration": 116073,
-      "previewUrl": ""
-    },
-    {
-      "id": "5ic62hKqeDhZsa9l6YQxzJ",
-      "name": "メズマライザー (feat. 初音ミク&重音テト)",
-      "artist": "32ki, Hatsune Miku, 重音テト",
-      "album": "メズマライザー",
-      "albumArt": "https://i.scdn.co/image/ab67616d0000b27321333eb66e3cf9f3818e789f",
-      "playedAt": "2026-12-27T08:01:42.415Z",
-      "spotifyUrl": "https://open.spotify.com/track/5ic62hKqeDhZsa9l6YQxzJ",
-      "duration": 156972,
       "previewUrl": ""
     }
   ],
