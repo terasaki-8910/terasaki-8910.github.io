@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-29T23:24:47.497Z",
+  "lastUpdated": "2026-12-30T05:58:20.648Z",
   "player": {
     "personaname": "masa669a",
     "avatarUrl": "https://avatars.steamstatic.com/3bfbc1d2795d6c6c4e7bfd5f05132fa8010d68c8_full.jpg",
@@ -568,21 +568,21 @@
           "description": "Stun 10 different enemies using a Mandrake",
           "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/990080/63c8237eef023c8927927260edde6d20fd62d903.jpg",
           "unlockedAt": "2026-12-29T18:37:39.000Z",
-          "percent": 21.5
+          "percent": 21.4
         },
         {
           "name": "The Spell Master",
           "description": "Learn all spells",
           "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/990080/8513ce755ef9da6ba06ed241dad7b4faf5def123.jpg",
           "unlockedAt": "2026-12-28T18:16:31.000Z",
-          "percent": 31.5
+          "percent": 31.3
         },
         {
           "name": "The Defender of Dragons",
           "description": null,
           "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/990080/f61b89ae8fe133a925d319112fae20077fa0dd81.jpg",
           "unlockedAt": "2026-12-28T17:51:33.000Z",
-          "percent": 36.3
+          "percent": 36.1
         }
       ]
     },
