@@ -1,18 +1,18 @@
 {
-  "lastUpdated": "2026-12-30T14:00:25.135Z",
+  "lastUpdated": "2026-12-30T23:53:45.296Z",
   "player": {
     "personaname": "masa669a",
     "avatarUrl": "https://avatars.steamstatic.com/3bfbc1d2795d6c6c4e7bfd5f05132fa8010d68c8_full.jpg",
     "profileUrl": "https://steamcommunity.com/id/modadadadaaaagnsb/"
   },
-  "ownedGamesCount": 61,
+  "ownedGamesCount": 63,
   "recentlyPlayed": [
     {
       "appid": 990080,
       "name": "Hogwarts Legacy",
       "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/990080/a9ecb94f249768d0ee5ccecbffe8d8c06d9bed59.jpg",
-      "playtime2weeksMinutes": 1669,
-      "playtimeForeverMinutes": 2214
+      "playtime2weeksMinutes": 1879,
+      "playtimeForeverMinutes": 2424
     },
     {
       "appid": 3101040,
@@ -41,6 +41,13 @@
       "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/2060160/c5e5f32afc4cc79cc7a92bf174375367509e2866.jpg",
       "playtime2weeksMinutes": 57,
       "playtimeForeverMinutes": 57
+    },
+    {
+      "appid": 960170,
+      "name": "DJMAX RESPECT V",
+      "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/960170/52d095b3a62f3add88003a24b53083e1444fe8e8.jpg",
+      "playtime2weeksMinutes": 32,
+      "playtimeForeverMinutes": 32
     }
   ],
   "library": [
@@ -69,16 +76,16 @@
       "playtimeForeverMinutes": 2794
     },
     {
+      "appid": 990080,
+      "name": "Hogwarts Legacy",
+      "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/990080/a9ecb94f249768d0ee5ccecbffe8d8c06d9bed59.jpg",
+      "playtimeForeverMinutes": 2424
+    },
+    {
       "appid": 1623730,
       "name": "Palworld",
       "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/1623730/f5523077a8f4c923c2e8d8c17794b3319035fa73.jpg",
       "playtimeForeverMinutes": 2382
-    },
-    {
-      "appid": 990080,
-      "name": "Hogwarts Legacy",
-      "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/990080/a9ecb94f249768d0ee5ccecbffe8d8c06d9bed59.jpg",
-      "playtimeForeverMinutes": 2214
     },
     {
       "appid": 3101040,
@@ -159,6 +166,12 @@
       "playtimeForeverMinutes": 57
     },
     {
+      "appid": 960170,
+      "name": "DJMAX RESPECT V",
+      "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/960170/52d095b3a62f3add88003a24b53083e1444fe8e8.jpg",
+      "playtimeForeverMinutes": 32
+    },
+    {
       "appid": 4000,
       "name": "Garry's Mod",
       "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/4000/68078a0db9730232d72798ff40edda3fa38c512c.jpg",
@@ -180,6 +193,12 @@
       "appid": 6900,
       "name": "Hitman: Codename 47",
       "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/6900/e70bdfd4711b79b67d7e7f7cb0fda9bef539254a.jpg",
+      "playtimeForeverMinutes": 0
+    },
+    {
+      "appid": 12210,
+      "name": "Grand Theft Auto IV: The Complete Edition",
+      "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/12210/a3cf6a64c73f991898a9e34681d0db8226eaa191.jpg",
       "playtimeForeverMinutes": 0
     },
     {
@@ -297,12 +316,6 @@
       "playtimeForeverMinutes": 0
     },
     {
-      "appid": 960170,
-      "name": "DJMAX RESPECT V",
-      "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/960170/52d095b3a62f3add88003a24b53083e1444fe8e8.jpg",
-      "playtimeForeverMinutes": 0
-    },
-    {
       "appid": 997010,
       "name": "Police Simulator: Patrol Officers",
       "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/997010/c70e222d018ee6aa2571d1c41b7c928f20dfc00f.jpg",
@@ -408,6 +421,12 @@
       "appid": 3717340,
       "name": "Yakuza Kiwami 2",
       "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/3717340/9c8c6983afaee85ad983fa8bd9d61a530b226e23.jpg",
+      "playtimeForeverMinutes": 0
+    },
+    {
+      "appid": 4150720,
+      "name": "Drunken Goddess Reflux",
+      "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/4150720/304949b6288f749f7902203dd4b67a058766e60e.jpg",
       "playtimeForeverMinutes": 0
     }
   ],
@@ -529,6 +548,35 @@
       ]
     },
     {
+      "appid": 990080,
+      "gameName": "Hogwarts Legacy",
+      "unlocked": 17,
+      "total": 45,
+      "recentUnlocks": [
+        {
+          "name": "The Hallowed Hero",
+          "description": null,
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/990080/0ec46a7165d686e77aded42ed7f674b99a303e4a.jpg",
+          "unlockedAt": "2026-12-30T14:53:38.000Z",
+          "percent": 30.6
+        },
+        {
+          "name": "The Root of the Problem",
+          "description": "Stun 10 different enemies using a Mandrake",
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/990080/63c8237eef023c8927927260edde6d20fd62d903.jpg",
+          "unlockedAt": "2026-12-29T18:37:39.000Z",
+          "percent": 21.3
+        },
+        {
+          "name": "The Spell Master",
+          "description": "Learn all spells",
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/990080/8513ce755ef9da6ba06ed241dad7b4faf5def123.jpg",
+          "unlockedAt": "2026-12-28T18:16:31.000Z",
+          "percent": 31.3
+        }
+      ]
+    },
+    {
       "appid": 1623730,
       "gameName": "Palworld",
       "unlocked": 6,
@@ -554,35 +602,6 @@
           "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1623730/2308a9900f12b3cdf8bc7f1229bc4b2488a4fcb3.jpg",
           "unlockedAt": "2024-01-27T11:11:25.000Z",
           "percent": 62.5
-        }
-      ]
-    },
-    {
-      "appid": 990080,
-      "gameName": "Hogwarts Legacy",
-      "unlocked": 16,
-      "total": 45,
-      "recentUnlocks": [
-        {
-          "name": "The Root of the Problem",
-          "description": "Stun 10 different enemies using a Mandrake",
-          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/990080/63c8237eef023c8927927260edde6d20fd62d903.jpg",
-          "unlockedAt": "2026-12-29T18:37:39.000Z",
-          "percent": 21.4
-        },
-        {
-          "name": "The Spell Master",
-          "description": "Learn all spells",
-          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/990080/8513ce755ef9da6ba06ed241dad7b4faf5def123.jpg",
-          "unlockedAt": "2026-12-28T18:16:31.000Z",
-          "percent": 31.3
-        },
-        {
-          "name": "The Defender of Dragons",
-          "description": null,
-          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/990080/f61b89ae8fe133a925d319112fae20077fa0dd81.jpg",
-          "unlockedAt": "2026-12-28T17:51:33.000Z",
-          "percent": 36.1
         }
       ]
     },
