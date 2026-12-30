@@ -1,6 +1,17 @@
 {
-  "lastUpdated": "2026-12-29T22:55:54.372Z",
+  "lastUpdated": "2026-12-30T23:04:05.341Z",
   "tracks": [
+    {
+      "id": "0NabgCP8SrRWV1fdlVtKlj",
+      "name": "メタモルフォーゼ",
+      "artist": "初星学園, 竹内アンナ, 氷渡香名江",
+      "album": "メタモルフォーゼ",
+      "albumArt": "https://i.scdn.co/image/ab67616d0000b27369da000330850fdc6a8be2e1",
+      "playedAt": "2026-12-29T14:58:30.924Z",
+      "spotifyUrl": "https://open.spotify.com/track/0NabgCP8SrRWV1fdlVtKlj",
+      "duration": 204763,
+      "previewUrl": ""
+    },
     {
       "id": "01HcvUGKvU9Czl4z3A4sQI",
       "name": "Deep In Abyss - Anime Intro Version",
@@ -318,17 +329,6 @@
       "playedAt": "2026-12-27T08:16:12.110Z",
       "spotifyUrl": "https://open.spotify.com/track/0vE1WglBbhmd5wDO49lcih",
       "duration": 270626,
-      "previewUrl": ""
-    },
-    {
-      "id": "33XUHrCbrAW6me9ewdCZip",
-      "name": "WAGWAN",
-      "artist": "Central Cee",
-      "album": "ALL ROADS LEAD HOME",
-      "albumArt": "https://i.scdn.co/image/ab67616d0000b27310f5b59ee71a232bc0681445",
-      "playedAt": "2026-12-27T08:11:11.712Z",
-      "spotifyUrl": "https://open.spotify.com/track/33XUHrCbrAW6me9ewdCZip",
-      "duration": 127000,
       "previewUrl": ""
     }
   ],
