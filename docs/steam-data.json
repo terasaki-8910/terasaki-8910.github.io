@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-30T23:53:45.296Z",
+  "lastUpdated": "2026-12-31T05:59:22.370Z",
   "player": {
     "personaname": "masa669a",
     "avatarUrl": "https://avatars.steamstatic.com/3bfbc1d2795d6c6c4e7bfd5f05132fa8010d68c8_full.jpg",
@@ -558,21 +558,21 @@
           "description": null,
           "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/990080/0ec46a7165d686e77aded42ed7f674b99a303e4a.jpg",
           "unlockedAt": "2026-12-30T14:53:38.000Z",
-          "percent": 30.6
+          "percent": 30.8
         },
         {
           "name": "The Root of the Problem",
           "description": "Stun 10 different enemies using a Mandrake",
           "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/990080/63c8237eef023c8927927260edde6d20fd62d903.jpg",
           "unlockedAt": "2026-12-29T18:37:39.000Z",
-          "percent": 21.3
+          "percent": 21.4
         },
         {
           "name": "The Spell Master",
           "description": "Learn all spells",
           "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/990080/8513ce755ef9da6ba06ed241dad7b4faf5def123.jpg",
           "unlockedAt": "2026-12-28T18:16:31.000Z",
-          "percent": 31.3
+          "percent": 31.4
         }
       ]
     },
