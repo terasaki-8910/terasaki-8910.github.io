@@ -1,6 +1,28 @@
 {
-  "lastUpdated": "2026-12-30T23:04:05.341Z",
+  "lastUpdated": "2026-12-31T13:38:48.702Z",
   "tracks": [
+    {
+      "id": "3vjp8GbStpP9x6WbHUhGsR",
+      "name": "ガヴリールドロップキック",
+      "artist": "ガヴリール(CV:富田美憂), ヴィーネ(CV:大西沙織), サターニャ(CV:大空直美), ラフィエル(CV:花澤香菜)",
+      "album": "TVアニメ「ガヴリールドロップアウト」オープニングテーマ「ガヴリールドロップキック」",
+      "albumArt": "https://i.scdn.co/image/ab67616d0000b273b4766de7726831f95ea3f45a",
+      "playedAt": "2026-12-31T08:15:29.594Z",
+      "spotifyUrl": "https://open.spotify.com/track/3vjp8GbStpP9x6WbHUhGsR",
+      "duration": 214240,
+      "previewUrl": ""
+    },
+    {
+      "id": "56bxyWKituPcwaPsuQ8q8q",
+      "name": "Usagi Flap",
+      "artist": "Nor",
+      "album": "Blue Archive Original Soundtrack (Vol.6～Keeping for the abiding belief～)",
+      "albumArt": "https://i.scdn.co/image/ab67616d0000b273aacfeb79a7e637915e5e4701",
+      "playedAt": "2026-12-30T21:48:13.685Z",
+      "spotifyUrl": "https://open.spotify.com/track/56bxyWKituPcwaPsuQ8q8q",
+      "duration": 126641,
+      "previewUrl": ""
+    },
     {
       "id": "0NabgCP8SrRWV1fdlVtKlj",
       "name": "メタモルフォーゼ",
@@ -307,28 +329,6 @@
       "playedAt": "2026-12-27T08:24:34.692Z",
       "spotifyUrl": "https://open.spotify.com/track/4Ael7H7pDC9VIHeA0CxU4U",
       "duration": 259588,
-      "previewUrl": ""
-    },
-    {
-      "id": "4pRWgq3nGT5tSdeCZggiE7",
-      "name": "Cry Baby",
-      "artist": "OFFICIAL HIGE DANDISM",
-      "album": "Editorial",
-      "albumArt": "https://i.scdn.co/image/ab67616d0000b273a74c526dcf5425e1fe356c92",
-      "playedAt": "2026-12-27T08:20:14.465Z",
-      "spotifyUrl": "https://open.spotify.com/track/4pRWgq3nGT5tSdeCZggiE7",
-      "duration": 241675,
-      "previewUrl": ""
-    },
-    {
-      "id": "0vE1WglBbhmd5wDO49lcih",
-      "name": "lulu.",
-      "artist": "Mrs. GREEN APPLE",
-      "album": "lulu.",
-      "albumArt": "https://i.scdn.co/image/ab67616d0000b2739f3b4070433475c017120dec",
-      "playedAt": "2026-12-27T08:16:12.110Z",
-      "spotifyUrl": "https://open.spotify.com/track/0vE1WglBbhmd5wDO49lcih",
-      "duration": 270626,
       "previewUrl": ""
     }
   ],
