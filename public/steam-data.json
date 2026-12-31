@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-31T05:59:22.370Z",
+  "lastUpdated": "2026-12-31T14:16:49.537Z",
   "player": {
     "personaname": "masa669a",
     "avatarUrl": "https://avatars.steamstatic.com/3bfbc1d2795d6c6c4e7bfd5f05132fa8010d68c8_full.jpg",
@@ -46,8 +46,15 @@
       "appid": 960170,
       "name": "DJMAX RESPECT V",
       "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/960170/52d095b3a62f3add88003a24b53083e1444fe8e8.jpg",
-      "playtime2weeksMinutes": 32,
-      "playtimeForeverMinutes": 32
+      "playtime2weeksMinutes": 46,
+      "playtimeForeverMinutes": 46
+    },
+    {
+      "appid": 4150720,
+      "name": "PUKEY GODDESS SHOT TRICK",
+      "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/4150720/304949b6288f749f7902203dd4b67a058766e60e.jpg",
+      "playtime2weeksMinutes": 1,
+      "playtimeForeverMinutes": 1
     }
   ],
   "library": [
@@ -169,7 +176,13 @@
       "appid": 960170,
       "name": "DJMAX RESPECT V",
       "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/960170/52d095b3a62f3add88003a24b53083e1444fe8e8.jpg",
-      "playtimeForeverMinutes": 32
+      "playtimeForeverMinutes": 46
+    },
+    {
+      "appid": 4150720,
+      "name": "Drunken Goddess Reflux",
+      "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/4150720/304949b6288f749f7902203dd4b67a058766e60e.jpg",
+      "playtimeForeverMinutes": 1
     },
     {
       "appid": 4000,
@@ -422,12 +435,6 @@
       "name": "Yakuza Kiwami 2",
       "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/3717340/9c8c6983afaee85ad983fa8bd9d61a530b226e23.jpg",
       "playtimeForeverMinutes": 0
-    },
-    {
-      "appid": 4150720,
-      "name": "Drunken Goddess Reflux",
-      "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/4150720/304949b6288f749f7902203dd4b67a058766e60e.jpg",
-      "playtimeForeverMinutes": 0
     }
   ],
   "achievements": [
@@ -558,21 +565,21 @@
           "description": null,
           "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/990080/0ec46a7165d686e77aded42ed7f674b99a303e4a.jpg",
           "unlockedAt": "2026-12-30T14:53:38.000Z",
-          "percent": 30.8
+          "percent": 30.6
         },
         {
           "name": "The Root of the Problem",
           "description": "Stun 10 different enemies using a Mandrake",
           "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/990080/63c8237eef023c8927927260edde6d20fd62d903.jpg",
           "unlockedAt": "2026-12-29T18:37:39.000Z",
-          "percent": 21.4
+          "percent": 21.3
         },
         {
           "name": "The Spell Master",
           "description": "Learn all spells",
           "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/990080/8513ce755ef9da6ba06ed241dad7b4faf5def123.jpg",
           "unlockedAt": "2026-12-28T18:16:31.000Z",
-          "percent": 31.4
+          "percent": 31.3
         }
       ]
     },
