@@ -1,6 +1,83 @@
 {
-  "lastUpdated": "2026-12-31T13:38:48.702Z",
+  "lastUpdated": "2026-12-31T22:56:06.657Z",
   "tracks": [
+    {
+      "id": "5YADi8VnCwx5ahhwNdgQaZ",
+      "name": "How Many Boogie",
+      "artist": "SKRYU, WAZGOGG, Fuma no KTR",
+      "album": "わすれもの",
+      "albumArt": "https://i.scdn.co/image/ab67616d0000b27301729ef621de4f62bcdd05b9",
+      "playedAt": "2026-12-31T20:45:35.182Z",
+      "spotifyUrl": "https://open.spotify.com/track/5YADi8VnCwx5ahhwNdgQaZ",
+      "duration": 159047,
+      "previewUrl": ""
+    },
+    {
+      "id": "7996vwXg0kRNxpIfa4zNEm",
+      "name": "目撃！テト31世 (feat. 重音テト & 雨衣)",
+      "artist": "はろける, Teto Kasane, 雨衣",
+      "album": "目撃！テト31世 (feat. 重音テト & 雨衣)",
+      "albumArt": "https://i.scdn.co/image/ab67616d0000b273a53b5e477f41d9e25a2ba1a5",
+      "playedAt": "2026-12-31T20:35:43.775Z",
+      "spotifyUrl": "https://open.spotify.com/track/7996vwXg0kRNxpIfa4zNEm",
+      "duration": 141871,
+      "previewUrl": ""
+    },
+    {
+      "id": "7ejV5C1FCdNRRpasay9auU",
+      "name": "ロスト・デリュージョン",
+      "artist": "フロクロ",
+      "album": "ロスト・デリュージョン",
+      "albumArt": "https://i.scdn.co/image/ab67616d0000b2736ec6aae46f3246ee168c4769",
+      "playedAt": "2026-12-31T20:33:21.176Z",
+      "spotifyUrl": "https://open.spotify.com/track/7ejV5C1FCdNRRpasay9auU",
+      "duration": 186624,
+      "previewUrl": ""
+    },
+    {
+      "id": "0cKzdSLtXsDr71IwIFsFom",
+      "name": "ちっちゃな私",
+      "artist": "マサラダ",
+      "album": "ちっちゃな私",
+      "albumArt": "https://i.scdn.co/image/ab67616d0000b273e383956831d273035f68c267",
+      "playedAt": "2026-12-31T20:30:14.176Z",
+      "spotifyUrl": "https://open.spotify.com/track/0cKzdSLtXsDr71IwIFsFom",
+      "duration": 229970,
+      "previewUrl": ""
+    },
+    {
+      "id": "6J3pPfXLujwsWQpvR6XMgC",
+      "name": "PPPP (feat. Hatsune Miku, Kasane Teto)",
+      "artist": "TAK, Hatsune Miku, Kasane Teto",
+      "album": "PPPP",
+      "albumArt": "https://i.scdn.co/image/ab67616d0000b273e2acdafe9b0c10beeda9a277",
+      "playedAt": "2026-12-31T20:26:23.578Z",
+      "spotifyUrl": "https://open.spotify.com/track/6J3pPfXLujwsWQpvR6XMgC",
+      "duration": 154835,
+      "previewUrl": ""
+    },
+    {
+      "id": "5j7ixaLeGTGSv4DzKs0pCM",
+      "name": "だから僕は音楽を辞めた",
+      "artist": "ヨルシカ",
+      "album": "だから僕は音楽を辞めた",
+      "albumArt": "https://i.scdn.co/image/ab67616d0000b273b1b3b83ffee5925197e7ef2c",
+      "playedAt": "2026-12-31T14:32:26.225Z",
+      "spotifyUrl": "https://open.spotify.com/track/5j7ixaLeGTGSv4DzKs0pCM",
+      "duration": 242912,
+      "previewUrl": ""
+    },
+    {
+      "id": "2t5C9K8bQMCHXG0zdXRI12",
+      "name": "咲き誇れ",
+      "artist": "YOASOBI",
+      "album": "咲き誇れ",
+      "albumArt": "https://i.scdn.co/image/ab67616d0000b27368faa01635ebf2a592fd715c",
+      "playedAt": "2026-12-31T13:57:19.880Z",
+      "spotifyUrl": "https://open.spotify.com/track/2t5C9K8bQMCHXG0zdXRI12",
+      "duration": 246850,
+      "previewUrl": ""
+    },
     {
       "id": "3vjp8GbStpP9x6WbHUhGsR",
       "name": "ガヴリールドロップキック",
@@ -252,83 +329,6 @@
       "playedAt": "2026-12-28T13:07:37.512Z",
       "spotifyUrl": "https://open.spotify.com/track/3qLPnTQYkTObObPgncJQyS",
       "duration": 258812,
-      "previewUrl": ""
-    },
-    {
-      "id": "45YBVp6zMwQZRbUDcPzmMB",
-      "name": "アイネクライネ",
-      "artist": "Kenshi Yonezu",
-      "album": "YANKEE",
-      "albumArt": "https://i.scdn.co/image/ab67616d0000b2734f220d17ad81c943221ce335",
-      "playedAt": "2026-12-27T20:44:42.958Z",
-      "spotifyUrl": "https://open.spotify.com/track/45YBVp6zMwQZRbUDcPzmMB",
-      "duration": 288013,
-      "previewUrl": ""
-    },
-    {
-      "id": "3HUDCgZgaY3ZVWohToy4LJ",
-      "name": "Toca Toca",
-      "artist": "Fly Project",
-      "album": "Toca Toca (Remixes)",
-      "albumArt": "https://i.scdn.co/image/ab67616d0000b27308415ac82c630195babf6a2a",
-      "playedAt": "2026-12-27T13:50:10.147Z",
-      "spotifyUrl": "https://open.spotify.com/track/3HUDCgZgaY3ZVWohToy4LJ",
-      "duration": 165605,
-      "previewUrl": ""
-    },
-    {
-      "id": "10mTwOZfJJZGrqB8LhbkEk",
-      "name": "午夜の待ち合わせ",
-      "artist": "Hello Sleepwalkers",
-      "album": "Masked Monkey Awakening",
-      "albumArt": "https://i.scdn.co/image/ab67616d0000b2738347797defb7882d05758eca",
-      "playedAt": "2026-12-27T08:54:55.108Z",
-      "spotifyUrl": "https://open.spotify.com/track/10mTwOZfJJZGrqB8LhbkEk",
-      "duration": 170640,
-      "previewUrl": ""
-    },
-    {
-      "id": "4GceyReXhCtWMobzA65Mt9",
-      "name": "Yellow Rose",
-      "artist": "鈴代紗弓, 蟹沢萌子, 夏吉ゆうこ, 長谷川里桃, 中川梨花",
-      "album": "SHINEPOST Character Song Collection (TVアニメ「シャインポスト」)",
-      "albumArt": "https://i.scdn.co/image/ab67616d0000b273834f5b87ae6553ea296a05c6",
-      "playedAt": "2026-12-27T08:51:07.942Z",
-      "spotifyUrl": "https://open.spotify.com/track/4GceyReXhCtWMobzA65Mt9",
-      "duration": 374093,
-      "previewUrl": ""
-    },
-    {
-      "id": "2NFgZXeRjcqV91SaBIZ3cI",
-      "name": "飛ぶ時",
-      "artist": "Vaundy",
-      "album": "飛ぶ時 / 飛ぼうよ",
-      "albumArt": "https://i.scdn.co/image/ab67616d0000b273a4e5a5b77fdc74d5d3fe634f",
-      "playedAt": "2026-12-27T08:32:05.997Z",
-      "spotifyUrl": "https://open.spotify.com/track/2NFgZXeRjcqV91SaBIZ3cI",
-      "duration": 252811,
-      "previewUrl": ""
-    },
-    {
-      "id": "1oFqKeepmT5S8BCGqJl7Ar",
-      "name": "革命道中 - On The Way",
-      "artist": "AiNA THE END",
-      "album": "革命道中 - On The Way",
-      "albumArt": "https://i.scdn.co/image/ab67616d0000b2739df9218f742e792bcbd711d3",
-      "playedAt": "2026-12-27T08:27:52.602Z",
-      "spotifyUrl": "https://open.spotify.com/track/1oFqKeepmT5S8BCGqJl7Ar",
-      "duration": 197668,
-      "previewUrl": ""
-    },
-    {
-      "id": "4Ael7H7pDC9VIHeA0CxU4U",
-      "name": "飛ぼうよ",
-      "artist": "yama",
-      "album": "飛ぶ時 / 飛ぼうよ",
-      "albumArt": "https://i.scdn.co/image/ab67616d0000b273a4e5a5b77fdc74d5d3fe634f",
-      "playedAt": "2026-12-27T08:24:34.692Z",
-      "spotifyUrl": "https://open.spotify.com/track/4Ael7H7pDC9VIHeA0CxU4U",
-      "duration": 259588,
       "previewUrl": ""
     }
   ],
