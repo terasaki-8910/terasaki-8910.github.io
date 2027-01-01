@@ -1,18 +1,18 @@
 {
-  "lastUpdated": "2026-12-31T23:24:45.715Z",
+  "lastUpdated": "2027-01-01T06:30:24.279Z",
   "player": {
     "personaname": "masa669a",
     "avatarUrl": "https://avatars.steamstatic.com/3bfbc1d2795d6c6c4e7bfd5f05132fa8010d68c8_full.jpg",
     "profileUrl": "https://steamcommunity.com/id/modadadadaaaagnsb/"
   },
-  "ownedGamesCount": 63,
+  "ownedGamesCount": 64,
   "recentlyPlayed": [
     {
       "appid": 990080,
       "name": "Hogwarts Legacy",
       "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/990080/a9ecb94f249768d0ee5ccecbffe8d8c06d9bed59.jpg",
-      "playtime2weeksMinutes": 1879,
-      "playtimeForeverMinutes": 2424
+      "playtime2weeksMinutes": 2036,
+      "playtimeForeverMinutes": 2580
     },
     {
       "appid": 3101040,
@@ -39,8 +39,8 @@
       "appid": 960170,
       "name": "DJMAX RESPECT V",
       "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/960170/52d095b3a62f3add88003a24b53083e1444fe8e8.jpg",
-      "playtime2weeksMinutes": 96,
-      "playtimeForeverMinutes": 96
+      "playtime2weeksMinutes": 118,
+      "playtimeForeverMinutes": 118
     },
     {
       "appid": 2060160,
@@ -55,6 +55,13 @@
       "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/4150720/304949b6288f749f7902203dd4b67a058766e60e.jpg",
       "playtime2weeksMinutes": 43,
       "playtimeForeverMinutes": 43
+    },
+    {
+      "appid": 3499520,
+      "name": "PianoGlow",
+      "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/3499520/952403353c5a1898d71583484dd419844b6abb45.jpg",
+      "playtime2weeksMinutes": 12,
+      "playtimeForeverMinutes": 12
     }
   ],
   "library": [
@@ -86,7 +93,7 @@
       "appid": 990080,
       "name": "Hogwarts Legacy",
       "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/990080/a9ecb94f249768d0ee5ccecbffe8d8c06d9bed59.jpg",
-      "playtimeForeverMinutes": 2424
+      "playtimeForeverMinutes": 2580
     },
     {
       "appid": 1623730,
@@ -143,16 +150,16 @@
       "playtimeForeverMinutes": 157
     },
     {
+      "appid": 960170,
+      "name": "DJMAX RESPECT V",
+      "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/960170/52d095b3a62f3add88003a24b53083e1444fe8e8.jpg",
+      "playtimeForeverMinutes": 118
+    },
+    {
       "appid": 2584990,
       "name": "Shadowverse: Worlds Beyond",
       "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/2584990/c4e197c8e6dd7a1da1913a93178d4000ee22a73d.jpg",
       "playtimeForeverMinutes": 114
-    },
-    {
-      "appid": 960170,
-      "name": "DJMAX RESPECT V",
-      "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/960170/52d095b3a62f3add88003a24b53083e1444fe8e8.jpg",
-      "playtimeForeverMinutes": 96
     },
     {
       "appid": 1954420,
@@ -183,6 +190,12 @@
       "name": "Drunken Goddess Reflux",
       "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/4150720/304949b6288f749f7902203dd4b67a058766e60e.jpg",
       "playtimeForeverMinutes": 43
+    },
+    {
+      "appid": 3499520,
+      "name": "PianoGlow",
+      "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/3499520/952403353c5a1898d71583484dd419844b6abb45.jpg",
+      "playtimeForeverMinutes": 12
     },
     {
       "appid": 4000,
@@ -557,29 +570,29 @@
     {
       "appid": 990080,
       "gameName": "Hogwarts Legacy",
-      "unlocked": 17,
+      "unlocked": 20,
       "total": 45,
       "recentUnlocks": [
         {
-          "name": "The Hallowed Hero",
+          "name": "The Hero of Hogwarts",
           "description": null,
-          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/990080/0ec46a7165d686e77aded42ed7f674b99a303e4a.jpg",
-          "unlockedAt": "2026-12-30T14:53:38.000Z",
-          "percent": 30.8
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/990080/04b644cf02f1b46cdf1e6b4aa4a6191583e3b22f.jpg",
+          "unlockedAt": "2027-01-01T01:09:56.000Z",
+          "percent": 25.3
         },
         {
-          "name": "The Root of the Problem",
-          "description": "Stun 10 different enemies using a Mandrake",
-          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/990080/63c8237eef023c8927927260edde6d20fd62d903.jpg",
-          "unlockedAt": "2026-12-29T18:37:39.000Z",
-          "percent": 21.4
+          "name": "Grappling with a Graphorn",
+          "description": null,
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/990080/9a1b2adf2df9962839e38a20223b12762d5382eb.jpg",
+          "unlockedAt": "2026-12-31T23:51:11.000Z",
+          "percent": 26.8
         },
         {
-          "name": "The Spell Master",
-          "description": "Learn all spells",
-          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/990080/8513ce755ef9da6ba06ed241dad7b4faf5def123.jpg",
-          "unlockedAt": "2026-12-28T18:16:31.000Z",
-          "percent": 31.4
+          "name": "The One Who Mastered Memories",
+          "description": null,
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/990080/7be13db16e78295760f0cbfaae7371b3dbb7b1bf.jpg",
+          "unlockedAt": "2026-12-31T23:43:49.000Z",
+          "percent": 26.9
         }
       ]
     },
