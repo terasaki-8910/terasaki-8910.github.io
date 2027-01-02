@@ -1,6 +1,17 @@
 {
-  "lastUpdated": "2027-01-01T22:59:11.223Z",
+  "lastUpdated": "2027-01-02T03:59:43.999Z",
   "tracks": [
+    {
+      "id": "5XsPjGw1ADBcVU0i7mwNb1",
+      "name": "Campus mode!!",
+      "artist": "初星学園",
+      "album": "Campus mode!!",
+      "albumArt": "https://i.scdn.co/image/ab67616d0000b27307a3ffd81272310aa692fdf9",
+      "playedAt": "2027-01-02T01:23:04.134Z",
+      "spotifyUrl": "https://open.spotify.com/track/5XsPjGw1ADBcVU0i7mwNb1",
+      "duration": 260015,
+      "previewUrl": ""
+    },
     {
       "id": "7kqv5QwPQPbqrA8kZ29qDp",
       "name": "メニメリ・メモリーズ！",
@@ -120,6 +131,17 @@
       "playedAt": "2027-01-01T05:39:02.171Z",
       "spotifyUrl": "https://open.spotify.com/track/6J3pPfXLujwsWQpvR6XMgC",
       "duration": 154835,
+      "previewUrl": ""
+    },
+    {
+      "id": "4p0uVFAXKUISu8yp9gNtWE",
+      "name": "Billyeoon Goyangi (Do the Dance)",
+      "artist": "ILLIT",
+      "album": "bomb",
+      "albumArt": "https://i.scdn.co/image/ab67616d0000b273f24755716ee6789fa094112c",
+      "playedAt": "2027-01-01T03:01:38.599Z",
+      "spotifyUrl": "https://open.spotify.com/track/4p0uVFAXKUISu8yp9gNtWE",
+      "duration": 188641,
       "previewUrl": ""
     },
     {
@@ -307,28 +329,6 @@
       "playedAt": "2026-12-29T13:21:05.970Z",
       "spotifyUrl": "https://open.spotify.com/track/09J1T3GnieB0DZGSxhfEn2",
       "duration": 181106,
-      "previewUrl": ""
-    },
-    {
-      "id": "5vKeKeMQEOVVHvWoboCWdK",
-      "name": "おどる ひかり",
-      "artist": "Cody・Lee(李)",
-      "album": "おどる ひかり",
-      "albumArt": "https://i.scdn.co/image/ab67616d0000b27320315dc5e85587b1a833c688",
-      "playedAt": "2026-12-29T13:18:04.386Z",
-      "spotifyUrl": "https://open.spotify.com/track/5vKeKeMQEOVVHvWoboCWdK",
-      "duration": 281296,
-      "previewUrl": ""
-    },
-    {
-      "id": "1o0I5gNnuTDZkcLfWSaLqn",
-      "name": "THE WORLD REVOLVING",
-      "artist": "Toby Fox",
-      "album": "DELTARUNE Chapter 1 オリジナルサウンドトラック",
-      "albumArt": "https://i.scdn.co/image/ab67616d0000b273daecbbfac354d57db6e3972d",
-      "playedAt": "2026-12-29T13:12:00.990Z",
-      "spotifyUrl": "https://open.spotify.com/track/1o0I5gNnuTDZkcLfWSaLqn",
-      "duration": 101052,
       "previewUrl": ""
     }
   ],
