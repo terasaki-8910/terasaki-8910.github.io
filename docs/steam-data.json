@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2027-01-01T19:43:47.101Z",
+  "lastUpdated": "2027-01-02T05:51:16.694Z",
   "player": {
     "personaname": "masa669a",
     "avatarUrl": "https://avatars.steamstatic.com/3bfbc1d2795d6c6c4e7bfd5f05132fa8010d68c8_full.jpg",
@@ -48,13 +48,6 @@
       "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/960170/52d095b3a62f3add88003a24b53083e1444fe8e8.jpg",
       "playtime2weeksMinutes": 118,
       "playtimeForeverMinutes": 118
-    },
-    {
-      "appid": 2060160,
-      "name": "The Farmer Was Replaced",
-      "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/2060160/c5e5f32afc4cc79cc7a92bf174375367509e2866.jpg",
-      "playtime2weeksMinutes": 57,
-      "playtimeForeverMinutes": 57
     },
     {
       "appid": 4150720,
